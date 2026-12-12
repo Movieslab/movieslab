@@ -985,6 +985,83 @@ const megumihan               = "https://tse1.mm.bing.net/th?q=Megumi+Han+voice+
 const yukikaneko              = "https://tse1.mm.bing.net/th?q=Yuki+Kaneko+voice+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
 const toshiyukitoyonaga       = "https://tse1.mm.bing.net/th?q=Toshiyuki+Toyonaga+voice+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 
+
+// Supergirl
+const millyalcock             = "https://tse1.mm.bing.net/th?q=Milly+Alcock+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const matthiasschoenaerts     = "https://tse1.mm.bing.net/th?q=Matthias+Schoenaerts+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const everidley               = "https://tse1.mm.bing.net/th?q=Eve+Ridley+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const davidkrumholtz          = "https://tse1.mm.bing.net/th?q=David+Krumholtz+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const emilybeecham            = "https://tse1.mm.bing.net/th?q=Emily+Beecham+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+
+// Wolf Man
+const christopherabbott       = "https://tse1.mm.bing.net/th?q=Christopher+Abbott+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const juliagarner             = "https://tse1.mm.bing.net/th?q=Julia+Garner+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const matildafirth            = "https://tse1.mm.bing.net/th?q=Matilda+Firth+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const samjaeger               = "https://tse1.mm.bing.net/th?q=Sam+Jaeger+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const benedicthardie          = "https://tse1.mm.bing.net/th?q=Benedict+Hardie+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const simonbaker     = "";   // Simon Baker
+const robintunney    = "";   // Robin Tunney
+const timkang        = "";   // Tim Kang
+const owainyeoman    = "";   // Owain Yeoman
+const amandarighetti = ""; 
+
+// Crime 101
+const barrykeoghan            = "https://tse1.mm.bing.net/th?q=Barry+Keoghan+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const nicknolte               = "https://tse1.mm.bing.net/th?q=Nick+Nolte+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const coreyhawkins            = "https://tse1.mm.bing.net/th?q=Corey+Hawkins+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+
+// Birds of Prey
+const maryelizabethwinstead   = "https://tse1.mm.bing.net/th?q=Mary+Elizabeth+Winstead+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const jurneesmollett          = "https://tse1.mm.bing.net/th?q=Jurnee+Smollett+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const rosieperez              = "https://tse1.mm.bing.net/th?q=Rosie+Perez+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const chrismessina            = "https://tse1.mm.bing.net/th?q=Chris+Messina+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const ellajaybasco            = "https://tse1.mm.bing.net/th?q=Ella+Jay+Basco+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const aliwong                 = "https://tse1.mm.bing.net/th?q=Ali+Wong+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const ewanmcgregor            = "https://tse1.mm.bing.net/th?q=Ewan+McGregor+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+
+// Venom: The Last Dance
+const junotemple              = "https://tse1.mm.bing.net/th?q=Juno+Temple+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const rhysifans               = "https://tse1.mm.bing.net/th?q=Rhys+Ifans+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const stephengraham           = "https://tse1.mm.bing.net/th?q=Stephen+Graham+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const peggylu                 = "https://tse1.mm.bing.net/th?q=Peggy+Lu+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+
+// Charlie's Angels
+const ellabalinska            = "https://tse1.mm.bing.net/th?q=Ella+Balinska+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const samclaflin              = "https://tse1.mm.bing.net/th?q=Sam+Claflin+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const noahcentineo            = "https://tse1.mm.bing.net/th?q=Noah+Centineo+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+
+// Evil Dead (2013)
+const janelevy                = "https://tse1.mm.bing.net/th?q=Jane+Levy+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const shilohfernandez         = "https://tse1.mm.bing.net/th?q=Shiloh+Fernandez+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const loutaylorpucci          = "https://tse1.mm.bing.net/th?q=Lou+Taylor+Pucci+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const jessicalucas            = "https://tse1.mm.bing.net/th?q=Jessica+Lucas+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const elizabethblackmore      = "https://tse1.mm.bing.net/th?q=Elizabeth+Blackmore+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+
+// The Hunger Games: The Ballad of Songbirds & Snakes
+const tomblyth                = "https://tse1.mm.bing.net/th?q=Tom+Blyth+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const rachelzegler            = "https://tse1.mm.bing.net/th?q=Rachel+Zegler+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const hunterschafer           = "https://tse1.mm.bing.net/th?q=Hunter+Schafer+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const jasonschwartzman        = "https://tse1.mm.bing.net/th?q=Jason+Schwartzman+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const peterdinklage           = "https://tse1.mm.bing.net/th?q=Peter+Dinklage+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const joshandresrivera        = "https://tse1.mm.bing.net/th?q=Josh+Andres+Rivera+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 const movies = {
 
 
@@ -4731,8 +4808,7 @@ perksofbeingawallflower: {
   pills: ["2012", "1H 42M", "IMDb 7.8", "PG-13"],
   overview:
     "An introvert freshman is taken under the wings of two seniors who welcome him to the real world, helping him navigate friendship, first love and the pain of his past.",
-  language: "Dual Audio (English, Hindi)",
-  caution: "Dual Audio is available when you download the movie",
+  language: "English",
   watchLink: "https://drive.google.com/file/d/1o7B5IZG0XVtmfTosexwpbQ77YfAc_xbs/view?usp=sharing",
 
   accent: "160, 204, 32",
@@ -6864,6 +6940,7 @@ obsession: {
   director: "Curry Barker",
   genres: ["Horror", "Thriller"],
   pills: ["2026", "—", "IMDb 7.8", "R"],
+  rating: "18+",
   overview:
     "Bear, a socially awkward young man, uses a magical \"One Wish Willow\" to make his childhood friend Nikki fall for him. But his reality begins to unravel as Nikki's behavior turns increasingly frightening.",
   language: "Dual Audio (English, Hindi)",
@@ -6925,8 +7002,7 @@ whiplash: {
   pills: ["2014", "1H 47M", "IMDb 8.5", "R"],
   overview:
     "A promising young drummer enrolls at a cut-throat music conservatory, where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student's potential.",
-  language: "Dual Audio (English, Hindi)",
-  caution: "Dual Audio is available when you download the movie",
+  language: "English",
   watchLink: "https://drive.google.com/file/d/1vRGhrLBtEMi7HxnVTe7oyjBbMKapcBIz/view?usp=sharing",
 
   accent: "216, 144, 36",
@@ -6986,8 +7062,7 @@ fury: {
   pills: ["2014", "2H 14M", "IMDb 7.6", "R"],
   overview:
     "April 1945. As the Allies make their final push in the European Theater, a battle-hardened U.S. Army sergeant commands a Sherman tank and its five-man crew on a deadly mission behind enemy lines.",
-  language: "Dual Audio (English, Hindi)",
-  caution: "Dual Audio is available when you download the movie",
+  language: "English",
   watchLink: "https://drive.google.com/file/d/1kMCnPY-637ZvrKhO73r2L24y1Gra7HP_/view?usp=sharing",
 
   accent: "110, 134, 156",
@@ -7041,6 +7116,7 @@ thechangeup: {
   director: "David Dobkin",
   genres: ["Comedy", "Fantasy"],
   pills: ["2011", "1H 52M", "IMDb 6.3", "R"],
+  rating: "18+",
   overview:
     "Dave is a hard-working lawyer and family man, and Mitch is a freewheeling slacker. After a drunken night, the old friends wake up in each other's bodies and have to live each other's lives.",
   language: "Dual Audio (English, Hindi)",
@@ -7641,5 +7717,699 @@ trailers: [
     { name: "Kotone Hanase",   role: "Chika Amabe (voice)",    img: kotonehanase }
   ]
 },
+supergirl: {
+  title: "Supergirl",
+  director: "Craig Gillespie",
+  genres: ["Action", "Adventure", "Sci-Fi"],
+  pills: ["2026", "—", "IMDb —", "PG-13"],
+  overview:
+    "Kara Zor-El, a Kryptonian who grew up far from home, is dragged into a dangerous space adventure alongside an unlikely young ally, in a story of loss, survival and hope that takes her across the galaxy.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1tU9l-zVovGEE6ygUMLrxriQSyES-QhtU/view?usp=drive_link",
 
-};
+  accent: "226, 70, 50",
+  theme: {
+    buttonColor: "#d8362a",
+    buttonGlow: "rgba(232, 60, 44, 0.55)",
+    lineColor: "#f0b020",
+    backHover: "#d8362a",
+    castHover: "#f0b020",
+    cardHover: "#f0b020",
+    playHover: "#f04c3c",
+    cautionColor: "#f8d070",
+    textColor: "#f4f0ea",
+    castRoleColor: "#a8a0b0",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(8, 6, 20, 0.95) 0%, rgba(8, 6, 20, 0.42) 40%, transparent 65%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(240, 176, 32, 0.22) 0%, transparent 55%), linear-gradient(160deg, #123078 0%, #05061a 100%)",
+    castBackground: "linear-gradient(180deg, #05061a 0%, #0c1a4a 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0c1a4a 0%, #1a3a8a 50%, #6a1c20 100%)"
+  },
+
+  hero: "supergirl.jpg",
+  poster: "supergirl_poster.jpg",
+
+
+trailers: [
+  {
+    id: "YqdAEdkHrwo",
+    alt: "Official Teaser Trailer",
+    thumb: "https://img.youtube.com/vi/YqdAEdkHrwo/hqdefault.jpg"
+  },
+  {
+    id: "s1-pfiVMKAs",
+    alt: "Official Trailer",
+    thumb: "https://img.youtube.com/vi/s1-pfiVMKAs/hqdefault.jpg"
+  }
+],
+
+  cast: [
+    { name: "Milly Alcock",        role: "Kara Zor-El / Supergirl",  img: millyalcock },
+    { name: "Matthias Schoenaerts", role: "Krem of the Yellow Hills", img: matthiasschoenaerts },
+    { name: "Jason Momoa",         role: "Lobo",                      img: jasonmomoa },
+    { name: "Eve Ridley",          role: "Ruthye Marye Knoll",        img: everidley },
+    { name: "David Corenswet",     role: "Clark Kent / Superman",     img: davidcorenswet },
+    { name: "David Krumholtz",     role: "Zor-El",                    img: davidkrumholtz },
+    { name: "Emily Beecham",       role: "Alura",                     img: emilybeecham }
+  ]
+},
+
+wolfman: {
+  title: "Wolf Man",
+  director: "Leigh Whannell",
+  genres: ["Horror", "Thriller"],
+  pills: ["2025", "1H 43M", "IMDb —", "R"],
+  overview:
+    "Blake takes his wife and daughter to his late father's remote farmhouse in rural Oregon. When a creature attacks them on the way, Blake is infected and slowly begins to change into something unrecognizable, as his family struggles to survive him.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1Sqk5YOh0_4yfhuuUaNH4b2S-FHhub4JS/view?usp=drive_link",
+
+  accent: "58, 170, 150",
+  theme: {
+    buttonColor: "#a8202a",
+    buttonGlow: "rgba(190, 36, 46, 0.55)",
+    lineColor: "#3ab8a0",
+    backHover: "#a8202a",
+    castHover: "#3ab8a0",
+    cardHover: "#3ab8a0",
+    playHover: "#c82e38",
+    cautionColor: "#86d8c8",
+    textColor: "#e6f2ee",
+    castRoleColor: "#88a49c",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(2, 10, 8, 0.96) 0%, rgba(2, 10, 8, 0.5) 40%, transparent 65%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(168, 32, 42, 0.22) 0%, transparent 55%), linear-gradient(160deg, #123a32 0%, #030a08 100%)",
+    castBackground: "linear-gradient(180deg, #030a08 0%, #0c241f 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0c241f 0%, #174a3e 55%, #4a1418 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1796901606/Teal_Shadows_Behind_Fingers_hbkzlc.png",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1796985634/The_Wolf_House_2018_Poster_ekbcof.jpg",
+
+
+trailers: [
+  {
+    id: "ZZ2xPwXJpLM",
+    alt: "Official Teaser Trailer",
+    thumb: "https://img.youtube.com/vi/ZZ2xPwXJpLM/hqdefault.jpg"
+  },
+  {
+    id: "kAw4PH2IQgo",
+    alt: "Official Trailer",
+    thumb: "https://img.youtube.com/vi/kAw4PH2IQgo/hqdefault.jpg"
+  }
+],
+  cast: [
+    { name: "Christopher Abbott", role: "Blake Lovell",    img: christopherabbott },
+    { name: "Julia Garner",       role: "Charlotte Lovell", img: juliagarner },
+    { name: "Matilda Firth",      role: "Ginger Lovell",   img: matildafirth },
+    { name: "Sam Jaeger",         role: "Grady Lovell",    img: samjaeger },
+    { name: "Benedict Hardie",    role: "Derek Kiel",      img: benedicthardie }
+  ]
+},
+
+
+
+mentalist: {
+  type: "series",
+  title: "The Mentalist",
+  director: "",                              // empty = hides the "A FILM BY" line (a series has no single director)
+  genres: ["Crime", "Drama", "Mystery"],
+  pills: ["2008-2015", "7 Seasons", "IMDb 8.2", "TV-14"],
+  overview:
+    "Patrick Jane, a former celebrity psychic medium, uses his razor-sharp powers of observation to help the California Bureau of Investigation solve crimes, while hunting Red John, the serial killer who murdered his wife and daughter.",
+  language: "English",
+
+
+  // colours taken from the wallpaper (blue-grey wall, charcoal suit, golden hair) and the poster (red title)
+  accent: "216, 20, 30",
+  theme: {
+    buttonColor: "#d8141e",
+    buttonGlow: "rgba(216, 20, 30, 0.45)",
+    lineColor: "#d9a864",
+    backHover: "#d8141e",
+    castHover: "#d9a864",
+    cardHover: "#d9a864",
+    playHover: "#d8141e",
+    cautionColor: "#ff8a8a",
+    textColor: "#e8eef5",
+    castRoleColor: "#9fb3c8",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(10, 13, 18, 0.92) 0%, rgba(27, 36, 48, 0.35) 40%, transparent 65%)",
+    infoBackground: "radial-gradient(ellipse at 88% 12%, rgba(134, 144, 151, 0.28) 0%, transparent 55%), linear-gradient(160deg, #27313d 0%, #141a22 60%, #0a0d12 100%)",
+    castBackground: "linear-gradient(180deg, #0a0d12 0%, #1b2430 100%)",
+    reviewsBackground: "linear-gradient(180deg, #1b2430 0%, #2b3745 60%, #4a5868 100%)",
+    reviewCards: "light"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1796985629/Confident_Gaze_by_the_Grey_Wall_twbmfb.png",                 // the wide wallpaper
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1796985626/948430002766530866_hy7zxb.jpg",        // the tall poster
+
+  // 7 seasons (151 episodes). Paste the Drive link of each episode between its quotes.
+  //  - an episode with "" is shown greyed-out as "coming soon" (not clickable)
+  //  - a season you will NOT upload: delete its whole { name: "Season N" ... } part
+  seasons: [
+    { name: "Season 1", episodes: [
+      "https://drive.google.com/file/d/1y4zi1BpcvVWYikdFN6CUXDhUCuqf6QE-/view?usp=drive_link",   // S1 EP 1
+      "https://drive.google.com/file/d/1S9yhgckleXbUesF52HXpJ1S74RTmfUPq/view?usp=drive_link",   // S1 EP 2
+      "https://drive.google.com/file/d/1IUlZSfG6BBYt69inp39WpW8MMreafpxD/view?usp=drive_link",   // S1 EP 3
+      "https://drive.google.com/file/d/1kQCoFl_-5rGOO9jzIrOhTnQAWzDrImRF/view?usp=drive_link",   // S1 EP 4
+      "https://drive.google.com/file/d/1iCmRUCi4EmfUHieNdbwwz2oYEVqnMnR5/view?usp=drive_link",   // S1 EP 5
+      "https://drive.google.com/file/d/1D5lN1yRYJun6TmeWTMAZDGoNTSizcx1M/view?usp=drive_link",   // S1 EP 6
+      "https://drive.google.com/file/d/1aAHH_DFlAN8pEJx3h9FjbmR568hG0L8a/view?usp=drive_link",   // S1 EP 7
+      "https://drive.google.com/file/d/1I-mzgo9nK1KRIMwks7lodKRNb4Vwi__j/view?usp=drive_link",   // S1 EP 8
+      "https://drive.google.com/file/d/1i7jFTV4OwGmN1wRPef3x6460pAXQYFtT/view?usp=drive_link",   // S1 EP 9
+      "https://drive.google.com/file/d/1MEZyb1XtOBQtSuw69uQ3KB3hrv4MDSY-/view?usp=drive_link",   // S1 EP 10
+      "https://drive.google.com/file/d/10EmFqEpSyfpde0Oz4ZbwPKWp1Qy9anMy/view?usp=drive_link",   // S1 EP 11
+      "https://drive.google.com/file/d/1u1DMRtKsx5ieESB3CX9rbaTif_gM0SkJ/view?usp=drive_link",   // S1 EP 12
+      "https://drive.google.com/file/d/1ez3YHbchoWySqSqedKpT_8x5c2ShvK4x/view?usp=drive_link",   // S1 EP 13
+      "https://drive.google.com/file/d/17XbGH0lRqyai37kjlfk_PhDYX7-Pay2Q/view?usp=drive_link",   // S1 EP 14
+      "https://drive.google.com/file/d/1Ya05H4AkZcdDa8nwvgfoHaZaSBnewknb/view?usp=drive_link",   // S1 EP 15
+      "https://drive.google.com/file/d/1OyrVYF2rRDe-SBSKBgfPly6Nwl0ek5YY/view?usp=drive_link",   // S1 EP 16
+      "https://drive.google.com/file/d/1RfW_EcYIQbB-5FCb7kIdYL-2y4_c2s1A/view?usp=drive_link",   // S1 EP 17
+      "https://drive.google.com/file/d/1ihIevJgYRtMTQcvzD8q3gmDvrXGGN3bk/view?usp=drive_link",   // S1 EP 18
+      "https://drive.google.com/file/d/1cou42nOibhrBmO7i7uIX7Un6s8htp8H9/view?usp=drive_link",   // S1 EP 19
+      "https://drive.google.com/file/d/1_7dc0myS-q5sXg-cA_kE_ESx-Z2wKiM8/view?usp=drive_link",   // S1 EP 20
+      "https://drive.google.com/file/d/1u74ZSN0hE7wDfnXwcrQi7reSrQGgahRz/view?usp=drive_link",   // S1 EP 21
+      "https://drive.google.com/file/d/18jD8QEsWtGdWEm9MiYk0ZKjv4rv5Mc4D/view?usp=drive_link",   // S1 EP 22
+      "https://drive.google.com/file/d/1Gq3QYCkNO9skzcFqW9kzVIA09qGkboFx/view?usp=drive_link",   // S1 EP 23
+    ]},
+
+    { name: "Season 2", episodes: [
+      "",   // S2 EP 1
+      "",   // S2 EP 2
+      "",   // S2 EP 3
+      "",   // S2 EP 4
+      "",   // S2 EP 5
+      "",   // S2 EP 6
+      "",   // S2 EP 7
+      "",   // S2 EP 8
+      "",   // S2 EP 9
+      "",   // S2 EP 10
+      "",   // S2 EP 11
+      "",   // S2 EP 12
+      "",   // S2 EP 13
+      "",   // S2 EP 14
+      "",   // S2 EP 15
+      "",   // S2 EP 16
+      "",   // S2 EP 17
+      "",   // S2 EP 18
+      "",   // S2 EP 19
+      "",   // S2 EP 20
+      "",   // S2 EP 21
+      "",   // S2 EP 22
+      "",   // S2 EP 23
+    ]},
+
+    { name: "Season 3", episodes: [
+      "",   // S3 EP 1
+      "",   // S3 EP 2
+      "",   // S3 EP 3
+      "",   // S3 EP 4
+      "",   // S3 EP 5
+      "",   // S3 EP 6
+      "",   // S3 EP 7
+      "",   // S3 EP 8
+      "",   // S3 EP 9
+      "",   // S3 EP 10
+      "",   // S3 EP 11
+      "",   // S3 EP 12
+      "",   // S3 EP 13
+      "",   // S3 EP 14
+      "",   // S3 EP 15
+      "",   // S3 EP 16
+      "",   // S3 EP 17
+      "",   // S3 EP 18
+      "",   // S3 EP 19
+      "",   // S3 EP 20
+      "",   // S3 EP 21
+      "",   // S3 EP 22
+      "",   // S3 EP 23
+      "",   // S3 EP 24
+    ]},
+
+    { name: "Season 4", episodes: [
+      "",   // S4 EP 1
+      "",   // S4 EP 2
+      "",   // S4 EP 3
+      "",   // S4 EP 4
+      "",   // S4 EP 5
+      "",   // S4 EP 6
+      "",   // S4 EP 7
+      "",   // S4 EP 8
+      "",   // S4 EP 9
+      "",   // S4 EP 10
+      "",   // S4 EP 11
+      "",   // S4 EP 12
+      "",   // S4 EP 13
+      "",   // S4 EP 14
+      "",   // S4 EP 15
+      "",   // S4 EP 16
+      "",   // S4 EP 17
+      "",   // S4 EP 18
+      "",   // S4 EP 19
+      "",   // S4 EP 20
+      "",   // S4 EP 21
+      "",   // S4 EP 22
+      "",   // S4 EP 23
+      "",   // S4 EP 24
+    ]},
+
+    { name: "Season 5", episodes: [
+      "",   // S5 EP 1
+      "",   // S5 EP 2
+      "",   // S5 EP 3
+      "",   // S5 EP 4
+      "",   // S5 EP 5
+      "",   // S5 EP 6
+      "",   // S5 EP 7
+      "",   // S5 EP 8
+      "",   // S5 EP 9
+      "",   // S5 EP 10
+      "",   // S5 EP 11
+      "",   // S5 EP 12
+      "",   // S5 EP 13
+      "",   // S5 EP 14
+      "",   // S5 EP 15
+      "",   // S5 EP 16
+      "",   // S5 EP 17
+      "",   // S5 EP 18
+      "",   // S5 EP 19
+      "",   // S5 EP 20
+      "",   // S5 EP 21
+      "",   // S5 EP 22
+    ]},
+
+    { name: "Season 6", episodes: [
+      "",   // S6 EP 1
+      "",   // S6 EP 2
+      "",   // S6 EP 3
+      "",   // S6 EP 4
+      "",   // S6 EP 5
+      "",   // S6 EP 6
+      "",   // S6 EP 7
+      "",   // S6 EP 8
+      "",   // S6 EP 9
+      "",   // S6 EP 10
+      "",   // S6 EP 11
+      "",   // S6 EP 12
+      "",   // S6 EP 13
+      "",   // S6 EP 14
+      "",   // S6 EP 15
+      "",   // S6 EP 16
+      "",   // S6 EP 17
+      "",   // S6 EP 18
+      "",   // S6 EP 19
+      "",   // S6 EP 20
+      "",   // S6 EP 21
+      "",   // S6 EP 22
+    ]},
+
+    { name: "Season 7", episodes: [
+      "",   // S7 EP 1
+      "",   // S7 EP 2
+      "",   // S7 EP 3
+      "",   // S7 EP 4
+      "",   // S7 EP 5
+      "",   // S7 EP 6
+      "",   // S7 EP 7
+      "",   // S7 EP 8
+      "",   // S7 EP 9
+      "",   // S7 EP 10
+      "",   // S7 EP 11
+      "",   // S7 EP 12
+      "",   // S7 EP 13
+    ]}
+  ],
+
+  cast: [
+    { name: "Simon Baker",     role: "Patrick Jane",   img: simonbaker },
+    { name: "Robin Tunney",    role: "Teresa Lisbon",  img: robintunney },
+    { name: "Tim Kang",        role: "Kimball Cho",    img: timkang },
+    { name: "Owain Yeoman",    role: "Wayne Rigsby",   img: owainyeoman },
+    { name: "Amanda Righetti", role: "Grace Van Pelt", img: amandarighetti }
+  ]
+},
+crime101: {
+  title: "Crime 101",
+  director: "Bart Layton",
+  genres: ["Crime", "Thriller"],
+  pills: ["2026", "2H 19M", "IMDb —", "R"],
+  overview:
+    "A jewel thief whose careful heists along California's Highway 101 have baffled police crosses paths with a disillusioned insurance broker, while a determined detective closes in on the pattern. As the biggest score nears, the line between hunter and hunted begins to blur.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/12RI7GeiCjntKhZcsS4kpmgIP-P-tPos-/view?usp=drive_link",
+
+  accent: "200, 36, 30",
+  theme: {
+    buttonColor: "#c8201e",
+    buttonGlow: "rgba(212, 36, 32, 0.52)",
+    lineColor: "#e8dcc0",
+    backHover: "#c8201e",
+    castHover: "#e8dcc0",
+    cardHover: "#e8dcc0",
+    playHover: "#e03430",
+    cautionColor: "#efe2c0",
+    textColor: "#f6f0e2",
+    castRoleColor: "#a89c88",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(8, 5, 4, 0.96) 0%, rgba(8, 5, 4, 0.55) 42%, transparent 68%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(200, 32, 30, 0.2) 0%, transparent 55%), linear-gradient(160deg, #2a1e18 0%, #080504 100%)",
+    castBackground: "linear-gradient(180deg, #080504 0%, #1a1210 100%)",
+    reviewsBackground: "linear-gradient(180deg, #1a1210 0%, #34241c 55%, #5a1816 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1796985623/1407755_m9ymvc.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1796985624/604889793745229893_ld4xuw.jpg",
+
+ 
+trailers: [
+  {
+    id: "KeEHsuZ4Ja4",
+    alt: "Official Trailer 2",
+    thumb: "https://img.youtube.com/vi/KeEHsuZ4Ja4/hqdefault.jpg"
+  },
+{
+  id: "asprHiU00tE",
+  alt: "Official Multi-Audio Trailer",
+  thumb: "https://img.youtube.com/vi/asprHiU00tE/hqdefault.jpg"
+}
+
+],
+
+
+  cast: [
+    { name: "Chris Hemsworth", role: "Mike Davis",            img: chrishemsworth },
+    { name: "Mark Ruffalo",    role: "Det. Lou Lubesnick",    img: markruffalo },
+    { name: "Halle Berry",     role: "Sharon Colvin",         img: halleberry },
+    { name: "Barry Keoghan",   role: "Ormon",                 img: barrykeoghan },
+    { name: "Monica Barbaro",  role: "Maya",                  img: monicabarbaro },
+    { name: "Nick Nolte",      role: "Money",                 img: nicknolte },
+    { name: "Corey Hawkins",   role: "Tillman",               img: coreyhawkins }
+  ]
+},
+
+birdsofprey: {
+  title: "Birds of Prey",
+  director: "Cathy Yan",
+  genres: ["Action", "Adventure", "Comedy", "Crime"],
+  pills: ["2020", "1H 49M", "IMDb 6.1", "R"],
+  overview:
+    "After splitting with the Joker, Harley Quinn joins superheroes Black Canary, Huntress and Renee Montoya to save a young girl from an evil crime lord.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1nwF9bmaed8MjZ7sEbVQAH9XV615qncX0/view?usp=drive_link",
+
+  accent: "232, 64, 138",
+  theme: {
+    buttonColor: "#e8408a",
+    buttonGlow: "rgba(240, 70, 150, 0.55)",
+    lineColor: "#2ac8a8",
+    backHover: "#e8408a",
+    castHover: "#2ac8a8",
+    cardHover: "#2ac8a8",
+    playHover: "#f85aa0",
+    cautionColor: "#f8e060",
+    textColor: "#f4f0f6",
+    castRoleColor: "#a698b4",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(6, 4, 18, 0.93) 0%, rgba(6, 4, 18, 0.4) 38%, transparent 62%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(232, 64, 138, 0.24) 0%, transparent 55%), linear-gradient(160deg, #0e4a48 0%, #060814 100%)",
+    castBackground: "linear-gradient(180deg, #060814 0%, #0c2a40 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0c2a40 0%, #3a2a70 55%, #7a2a70 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1796901586/wp5498996-birds-of-prey-4k-wallpapers_xrxzvb.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1796901580/522839838006206158_ik1ji1.jpg",
+
+
+trailers: [
+  {
+    id: "kGM4uYZzfu0",
+    alt: "Official Trailer 1",
+    thumb: "https://img.youtube.com/vi/kGM4uYZzfu0/hqdefault.jpg"
+  },
+  {
+    id: "x3HbbzHK5Mc",
+    alt: "Official Trailer 2",
+    thumb: "https://img.youtube.com/vi/x3HbbzHK5Mc/hqdefault.jpg"
+  }
+],
+
+  cast: [
+    { name: "Margot Robbie",          role: "Harley Quinn",                 img: margotrobbie },
+    { name: "Mary Elizabeth Winstead", role: "Helena Bertinelli / Huntress", img: maryelizabethwinstead },
+    { name: "Jurnee Smollett",        role: "Dinah Lance / Black Canary",   img: jurneesmollett },
+    { name: "Rosie Perez",            role: "Renee Montoya",                img: rosieperez },
+    { name: "Chris Messina",          role: "Victor Zsasz",                 img: chrismessina },
+    { name: "Ella Jay Basco",         role: "Cassandra Cain",               img: ellajaybasco },
+    { name: "Ali Wong",               role: "Ellen Yee",                    img: aliwong },
+    { name: "Ewan McGregor",          role: "Roman Sionis / Black Mask",    img: ewanmcgregor }
+  ]
+},
+
+venomthelastdance: {
+  title: "Venom: The Last Dance",
+  director: "Kelly Marcel",
+  genres: ["Action", "Adventure", "Sci-Fi", "Thriller"],
+  pills: ["2024", "1H 49M", "IMDb 5.3", "PG-13"],
+  overview:
+    "Eddie and Venom are on the run. Hunted by both of their worlds and with the net closing in, the duo are forced into a devastating decision that will bring the curtains down on Venom and Eddie's last dance.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/15KNNrQ62Jmx302i_3-vjjePwQez0t2oh/view?usp=drive_link",
+
+  accent: "232, 110, 36",
+  theme: {
+    buttonColor: "#e8661e",
+    buttonGlow: "rgba(244, 116, 36, 0.55)",
+    lineColor: "#6a86b8",
+    backHover: "#e8661e",
+    castHover: "#6a86b8",
+    cardHover: "#6a86b8",
+    playHover: "#f87c30",
+    cautionColor: "#f6b888",
+    textColor: "#eef0f6",
+    castRoleColor: "#939ab0",
+    buttonTextColor: "#111111",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(3, 5, 14, 0.95) 0%, rgba(3, 5, 14, 0.45) 40%, transparent 65%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(232, 102, 30, 0.24) 0%, transparent 55%), linear-gradient(160deg, #18264a 0%, #04060e 100%)",
+    castBackground: "linear-gradient(180deg, #04060e 0%, #0e1630 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0e1630 0%, #1c2a50 55%, #5a2a14 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1796901601/wp14473214-venom-the-last-dance-movie-wallpapers_iad8eo.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1796901586/Venom_3_The_Last_Dance_2024_P%C3%B3ster_Tom_Hardy_No%C3%A9_l9srsb.jpg",
+
+  trailers: [
+    
+{
+  id: "HyIyd9joTTc",
+  alt: "Official Final Trailer",
+  thumb: "https://img.youtube.com/vi/HyIyd9joTTc/hqdefault.jpg"
+},
+  {
+    id: "__2bjWbetsA",
+    alt: "Official Trailer",
+    thumb: "https://img.youtube.com/vi/__2bjWbetsA/hqdefault.jpg"
+  }
+  ],
+
+  cast: [
+    { name: "Tom Hardy",         role: "Eddie Brock / Venom",   img: tomhardy },
+    { name: "Chiwetel Ejiofor",  role: "General Rex Strickland", img: chiwetelejiofor },
+    { name: "Juno Temple",       role: "Dr. Teddy Payne",       img: junotemple },
+    { name: "Rhys Ifans",        role: "Martin",                img: rhysifans },
+    { name: "Stephen Graham",    role: "Detective Mulligan",    img: stephengraham },
+    { name: "Peggy Lu",          role: "Mrs. Chen",             img: peggylu }
+  ]
+},
+
+charliesangels: {
+  title: "Charlie's Angels",
+  director: "Elizabeth Banks",
+  genres: ["Action", "Adventure", "Comedy"],
+  pills: ["2019", "1H 58M", "IMDb 5.3", "PG-13"],
+  overview:
+    "When a young engineer blows the whistle on a dangerous technology, Charlie's Angels are called into action, putting their lives on the line to protect society.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/14hOKeVtoSZ-XqCTBUjzIryLTIzYVITUK/view?usp=sharing",
+
+  accent: "224, 150, 110",
+  theme: {
+    buttonColor: "#d98a60",
+    buttonGlow: "rgba(232, 150, 108, 0.52)",
+    lineColor: "#4aa0e0",
+    backHover: "#d98a60",
+    castHover: "#4aa0e0",
+    cardHover: "#4aa0e0",
+    playHover: "#ea9c72",
+    cautionColor: "#f2c8a8",
+    textColor: "#f2f6fa",
+    castRoleColor: "#92a6bc",
+    buttonTextColor: "#111111",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(4, 12, 28, 0.95) 0%, rgba(4, 12, 28, 0.5) 42%, transparent 68%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(224, 150, 110, 0.22) 0%, transparent 55%), linear-gradient(160deg, #123a72 0%, #040a18 100%)",
+    castBackground: "linear-gradient(180deg, #040a18 0%, #0c2248 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0c2248 0%, #164a8a 55%, #6a3a2a 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797040287/charlie_bdliix.webp",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797039321/Poster___CHARLIE_S_ANGLES_2019_drkmg6.jpg",
+
+
+trailers: [
+  {
+    id: "RSUq4VfWfjE",
+    alt: "Official Trailer - Sony Pictures",
+    thumb: "https://img.youtube.com/vi/RSUq4VfWfjE/hqdefault.jpg"
+  },
+  {
+    id: "d0b0owXWGdo",
+    alt: "Official Trailer - Sony Pictures India",
+    thumb: "https://img.youtube.com/vi/d0b0owXWGdo/hqdefault.jpg"
+  }
+],
+
+
+  cast: [
+    { name: "Kristen Stewart", role: "Sabina Wilson",       img: kristenstewart },
+    { name: "Naomi Scott",     role: "Elena Houghlin",      img: naomiscott },
+    { name: "Ella Balinska",   role: "Jane Kano",           img: ellabalinska },
+    { name: "Elizabeth Banks", role: "Rebekah Bosley",      img: elizabethbanks },
+    { name: "Patrick Stewart", role: "John Bosley",         img: patrickstewart },
+    { name: "Djimon Hounsou",  role: "Edgar Bosley",        img: djimonhounsou },
+    { name: "Sam Claflin",     role: "Alexander Brock",     img: samclaflin },
+    { name: "Noah Centineo",   role: "Langston",            img: noahcentineo }
+  ]
+},
+
+evildead: {
+  title: "Evil Dead",
+  director: "Fede Álvarez",
+  genres: ["Horror", "Supernatural"],
+  pills: ["2013", "1H 31M", "IMDb 6.5", "R"],
+  overview:
+    "Five friends head to a remote cabin, where the discovery of a Book of the Dead unwittingly summons up dormant demons living in the nearby woods, which possess the youngsters one by one.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/15FjBz_Ejbh2S6mQA7r3h7BBQuNVeU-yv/view?usp=drive_link",
+
+  accent: "200, 40, 36",
+  theme: {
+    buttonColor: "#c02a24",
+    buttonGlow: "rgba(212, 38, 32, 0.55)",
+    lineColor: "#b8e8d0",
+    backHover: "#c02a24",
+    castHover: "#b8e8d0",
+    cardHover: "#b8e8d0",
+    playHover: "#dc3a32",
+    cautionColor: "#d4f0e0",
+    textColor: "#f0f2ee",
+    castRoleColor: "#a09690",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(6, 3, 3, 0.96) 0%, rgba(6, 3, 3, 0.5) 42%, transparent 68%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(192, 42, 36, 0.24) 0%, transparent 55%), linear-gradient(160deg, #3a1210 0%, #070303 100%)",
+    castBackground: "linear-gradient(180deg, #070303 0%, #1c0c0a 100%)",
+    reviewsBackground: "linear-gradient(180deg, #1c0c0a 0%, #3a1612 55%, #4a2020 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1796901587/5725631_cfyw1w.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797039339/1134062749955362137_lxakvo.jpg",
+
+
+trailers: [
+  {
+    id: "vTGHA33Xyh4",
+    alt: "Official Trailer",
+    thumb: "https://img.youtube.com/vi/vTGHA33Xyh4/hqdefault.jpg"
+  },
+  {
+    id: "skFEJkKHB9Q",
+    alt: "Red Band Trailer 2",
+    thumb: "https://img.youtube.com/vi/skFEJkKHB9Q/hqdefault.jpg"
+  },
+  {
+    id: "8k9h0yE0XIg",
+    alt: "Scalding Shower - Movie Clip",
+    thumb: "https://img.youtube.com/vi/8k9h0yE0XIg/hqdefault.jpg"
+  }
+],
+  cast: [
+    { name: "Jane Levy",          role: "Mia",     img: janelevy },
+    { name: "Shiloh Fernandez",   role: "David",   img: shilohfernandez },
+    { name: "Lou Taylor Pucci",   role: "Eric",    img: loutaylorpucci },
+    { name: "Jessica Lucas",      role: "Olivia",  img: jessicalucas },
+    { name: "Elizabeth Blackmore", role: "Natalie", img: elizabethblackmore }
+  ]
+},
+
+thehungergamesballad: {
+  title: "The Hunger Games: The Ballad of Songbirds & Snakes",
+  director: "Francis Lawrence",
+  genres: ["Action", "Adventure", "Drama", "Sci-Fi"],
+  pills: ["2023", "2H 37M", "IMDb 7.2", "PG-13"],
+  overview:
+    "Coriolanus Snow mentors and develops feelings for the female District 12 tribute during the 10th Hunger Games, as he fights to secure a future for himself and his family.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1C2_Z24nMfGYez0bGPsr4s0zr1g5Jx8W7/view?usp=drive_link",
+
+  accent: "224, 160, 50",
+  theme: {
+    buttonColor: "#d89a2a",
+    buttonGlow: "rgba(232, 168, 50, 0.52)",
+    lineColor: "#c0382e",
+    backHover: "#d89a2a",
+    castHover: "#c0382e",
+    cardHover: "#c0382e",
+    playHover: "#eaae3c",
+    cautionColor: "#f0cc88",
+    textColor: "#f6eee0",
+    castRoleColor: "#aa9880",
+    buttonTextColor: "#111111",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(12, 6, 3, 0.96) 0%, rgba(12, 6, 3, 0.48) 40%, transparent 66%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(192, 56, 46, 0.22) 0%, transparent 55%), linear-gradient(160deg, #4a2c12 0%, #0c0604 100%)",
+    castBackground: "linear-gradient(180deg, #0c0604 0%, #26160a 100%)",
+    reviewsBackground: "linear-gradient(180deg, #26160a 0%, #4a2c12 55%, #5a1a16 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1796901592/the-hunger-games-3840x2160-13488_fs3nf1.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1796985630/The_Hunger_Games__The_Ballad_of_Songbirds_and_Snakes_2023_l0qj3e.jpg",
+
+
+trailers: [
+  {
+    id: "RDE6Uz73A7g",
+    alt: "Official Trailer",
+    thumb: "https://img.youtube.com/vi/RDE6Uz73A7g/hqdefault.jpg"
+  },
+  {
+    id: "NxW_X4kzeus",
+    alt: "Official Trailer 2",
+    thumb: "https://img.youtube.com/vi/NxW_X4kzeus/hqdefault.jpg"
+  },
+  {
+    id: "kqS5HLMZRvo",
+    alt: "Official Movie Clip - Run",
+    thumb: "https://img.youtube.com/vi/kqS5HLMZRvo/hqdefault.jpg"
+  }
+],
+  cast: [
+    { name: "Tom Blyth",           role: "Coriolanus Snow",          img: tomblyth },
+    { name: "Rachel Zegler",       role: "Lucy Gray Baird",          img: rachelzegler },
+    { name: "Hunter Schafer",      role: "Tigris Snow",              img: hunterschafer },
+    { name: "Jason Schwartzman",   role: "Lucky Flickerman",         img: jasonschwartzman },
+    { name: "Peter Dinklage",      role: "Casca Highbottom",         img: peterdinklage },
+    { name: "Josh Andrés Rivera",  role: "Sejanus Plinth",           img: joshandresrivera },
+    { name: "Viola Davis",         role: "Dr. Volumnia Gaul",        img: violadavis }
+  ]
+},
+}
