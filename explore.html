@@ -90,6 +90,19 @@ a { color: inherit; text-decoration: none; }
 .head h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(44px, 7vw, 88px); line-height: 1; text-transform: uppercase; letter-spacing: 1px; }
 .count { color: var(--accent); font-size: 13px; letter-spacing: 3px; margin-top: 14px; }
 
+/* Movies / Series / Anime tabs */
+.tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 34px; }
+.tab {
+    padding: 18px 10px; background: #1e1e1e; color: var(--text);
+    border: 1px solid transparent; border-radius: 12px;
+    font-size: 17px; font-weight: 600; cursor: pointer; transition: 0.25s;
+}
+.tab small { margin-left: 6px; font-size: 12px; font-weight: 400; color: #8a8a8a; }
+.tab:hover { background: #2a2a2a; }
+.tab.on { background: #333; border-color: rgba(255, 255, 255, 0.25); color: #fff; }
+.tab.on small { color: var(--accent); }
+.tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 22px; }
 .movie { position: relative; display: block; transition: transform 0.3s; }
 .movie:hover { transform: translateY(-6px); }
@@ -118,6 +131,9 @@ a { color: inherit; text-decoration: none; }
     .field label { display: none; }
     .field select { width: 100%; min-width: 0; padding: 9px 30px 9px 12px; font-size: 16px; }
     .page { padding: 28px 5% 70px; }
+    .tab { padding: 14px 6px; font-size: 15px; }
+    .tab small { display: none; }
+    .tabs { gap: 8px; }
 }
 @media (max-width: 640px) {
     .grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
@@ -145,9 +161,14 @@ a { color: inherit; text-decoration: none; }
     </nav>
 
     <main class="page">
+        <div class="tabs" id="tabs" role="tablist">
+            <button type="button" class="tab" role="tab" data-type="movie">Movies<small id="n-movie"></small></button>
+            <button type="button" class="tab" role="tab" data-type="series">Series<small id="n-series"></small></button>
+            <button type="button" class="tab" role="tab" data-type="anime">Anime<small id="n-anime"></small></button>
+        </div>
         <div class="head">
             <span class="script">Everything we have,</span>
-            <h1>All Movies</h1>
+            <h1 id="pageTitle">All Movies</h1>
             <div class="count" id="count"></div>
         </div>
         <div class="grid" id="grid"></div>
@@ -177,31 +198,66 @@ a { color: inherit; text-decoration: none; }
             grid.appendChild(el("div", "empty", "The movie list could not be loaded. Keep movies.js in the same folder as this page, then press F12 and read the red error in the Console."));
         } else {
             // newest first
-            var keys = Object.keys(movies).sort(function (a, b) {
+            var allKeys = Object.keys(movies).sort(function (a, b) {
                 return (parseInt(movies[b].pills && movies[b].pills[0], 10) || 0) -
                        (parseInt(movies[a].pills && movies[a].pills[0], 10) || 0);
             });
-            function yearOf(k) { return (movies[k].pills && movies[k].pills[0]) || ""; }
 
-            // build the filter lists from the real movies
-            var genreCount = {}, years = {};
-            keys.forEach(function (k) {
-                (movies[k].genres || []).forEach(function (g) { genreCount[g] = (genreCount[g] || 0) + 1; });
-                if (yearOf(k)) years[yearOf(k)] = true;
+            // which tab does a title belong to?  Anime (genre "Anime") > Series (type "series") > Movies
+            function catOf(k) {
+                var m = movies[k];
+                if ((m.genres || []).indexOf("Anime") !== -1) return "anime";
+                if (m.type === "series") return "series";
+                return "movie";
+            }
+            // first 4 digits of the first pill: "2016" -> 2016, "2008-2015" -> 2008
+            function yearOf(k) {
+                var t = (movies[k].pills && movies[k].pills[0]) || "";
+                var mm = String(t).match(/\d{4}/);
+                return mm ? mm[0] : "";
+            }
+            function yearLabel(k) { return (movies[k].pills && movies[k].pills[0]) || ""; }
+
+            var LABELS = { movie: "All Movies", series: "All Series", anime: "All Anime" };
+            var NOUN = { movie: "MOVIE", series: "SERIES", anime: "ANIME" };
+            var NOUNS = { movie: "MOVIES", series: "SERIES", anime: "ANIME" };
+
+            var tabKeys = { movie: [], series: [], anime: [] };
+            allKeys.forEach(function (k) { tabKeys[catOf(k)].push(k); });
+            ["movie", "series", "anime"].forEach(function (t) {
+                document.getElementById("n-" + t).textContent = tabKeys[t].length;
             });
+
+            var q = new URLSearchParams(location.search);
+            var tab = q.get("type");
+            if (!tabKeys[tab]) tab = "movie";
+            var keys = tabKeys[tab];
+
             function opt(sel, value, label) {
                 var o = document.createElement("option");
                 o.value = value; o.textContent = label; sel.appendChild(o);
             }
-            opt(genreSel, "", "All genres");
-            Object.keys(genreCount).sort().forEach(function (g) { opt(genreSel, g, g + " (" + genreCount[g] + ")"); });
-            opt(yearSel, "", "All years");
-            Object.keys(years).sort(function (a, b) { return b - a; }).forEach(function (y) { opt(yearSel, y, y); });
 
-            // start from the address:  explore.html?genre=Action&year=2023
-            var q = new URLSearchParams(location.search);
-            if (q.get("genre") && genreCount[q.get("genre")]) genreSel.value = q.get("genre");
-            if (q.get("year") && years[q.get("year")]) yearSel.value = q.get("year");
+            // build the genre / year lists from the titles of the current tab only
+            var genreCount, years;
+            function buildFilters(keepG, keepY) {
+                genreCount = {}; years = {};
+                keys.forEach(function (k) {
+                    (movies[k].genres || []).forEach(function (g) {
+                        if (g === "Anime" && tab === "anime") return;   // every title here is anime
+                        genreCount[g] = (genreCount[g] || 0) + 1;
+                    });
+                    if (yearOf(k)) years[yearOf(k)] = true;
+                });
+                genreSel.textContent = ""; yearSel.textContent = "";
+                opt(genreSel, "", "All genres");
+                Object.keys(genreCount).sort().forEach(function (g) { opt(genreSel, g, g + " (" + genreCount[g] + ")"); });
+                opt(yearSel, "", "All years");
+                Object.keys(years).sort(function (a, b) { return b - a; }).forEach(function (y) { opt(yearSel, y, y); });
+                if (keepG && genreCount[keepG]) genreSel.value = keepG;
+                if (keepY && years[keepY]) yearSel.value = keepY;
+            }
+            buildFilters(q.get("genre"), q.get("year"));
 
             function render() {
                 var g = genreSel.value, y = yearSel.value;
@@ -210,17 +266,27 @@ a { color: inherit; text-decoration: none; }
                     return (!g || (m.genres || []).indexOf(g) !== -1) && (!y || yearOf(k) === y);
                 });
                 resetBtn.hidden = !(g || y);
-                countEl.textContent = list.length + (list.length === 1 ? " MOVIE" : " MOVIES") +
+                document.getElementById("pageTitle").textContent = LABELS[tab];
+                document.querySelectorAll(".tab").forEach(function (b) {
+                    var on = b.dataset.type === tab;
+                    b.classList.toggle("on", on);
+                    b.setAttribute("aria-selected", on ? "true" : "false");
+                });
+                countEl.textContent = list.length + " " + (list.length === 1 ? NOUN[tab] : NOUNS[tab]) +
                     (g ? " · " + g.toUpperCase() : "") + (y ? " · " + y : "");
 
                 grid.textContent = "";
                 if (!list.length) {
-                    var box = el("div", "empty", "No movie matches this genre and year together.");
-                    box.appendChild(document.createElement("br"));
-                    var b = el("button", "", "Clear filters");
-                    b.type = "button";
-                    b.onclick = reset;
-                    box.appendChild(b);
+                    var box = el("div", "empty", keys.length
+                        ? "No title matches this genre and year together."
+                        : "Nothing here yet. Add some to movies.js and they will show up automatically.");
+                    if (keys.length) {
+                        box.appendChild(document.createElement("br"));
+                        var b = el("button", "", "Clear filters");
+                        b.type = "button";
+                        b.onclick = reset;
+                        box.appendChild(b);
+                    }
                     grid.appendChild(box);
                     return;
                 }
@@ -243,7 +309,7 @@ a { color: inherit; text-decoration: none; }
                     }
                     a.appendChild(poster);
                     a.appendChild(el("h3", "", m.title));
-                    a.appendChild(el("div", "sub", [yearOf(key), (m.genres || [])[0]].filter(Boolean).join(" · ")));
+                    a.appendChild(el("div", "sub", [yearLabel(key), (m.genres || [])[0]].filter(Boolean).join(" · ")));
                     card.appendChild(a);
 
                     grid.appendChild(card);
@@ -254,10 +320,20 @@ a { color: inherit; text-decoration: none; }
             function sync() {
                 render();
                 var p = new URLSearchParams();
+                if (tab !== "movie") p.set("type", tab);
                 if (genreSel.value) p.set("genre", genreSel.value);
                 if (yearSel.value) p.set("year", yearSel.value);
                 try { history.replaceState(null, "", p.toString() ? "?" + p : location.pathname); } catch (e) { }
             }
+            document.querySelectorAll(".tab").forEach(function (b) {
+                b.onclick = function () {
+                    if (tab === b.dataset.type) return;
+                    tab = b.dataset.type;
+                    keys = tabKeys[tab];
+                    buildFilters(genreSel.value, yearSel.value);   // keep a filter only if it exists in the new tab
+                    sync();
+                };
+            });
             genreSel.onchange = sync;
             yearSel.onchange = sync;
             resetBtn.onclick = reset;
