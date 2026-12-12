@@ -878,6 +878,72 @@
             box-shadow: 0 10px 20px rgba(var(--accent-rgb), 0.4);
         }
 
+        /* ---------- SERIES: small episode buttons (type: "series" in movies.js) ---------- */
+        .episodes {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 620px;
+        }
+
+        .episodes[hidden] { display: none; }
+
+        .ep-head {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: var(--genre-color);
+        }
+
+        .season-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+        .season-tabs:empty { display: none; }
+
+        .season-tab {
+            padding: 5px 14px;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            border-radius: 999px;
+            background: transparent;
+            color: #fff;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+
+        .season-tab.on {
+            background: var(--btn);
+            border-color: var(--btn);
+        }
+
+        .ep-list { display: flex; flex-wrap: wrap; gap: 8px; }
+
+        .ep-btn {
+            padding: 6px 14px;
+            border: 2px solid var(--btn);
+            border-radius: 999px;
+            background: var(--btn);
+            color: #fff;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        /* episode with no link yet (empty "" in movies.js) */
+        .ep-btn.off {
+            background: transparent;
+            border-color: rgba(255, 255, 255, 0.25);
+            color: rgba(255, 255, 255, 0.4);
+            pointer-events: none;
+        }
+
+        .ep-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 16px var(--btn-glow);
+        }
+
         /* ---------- 18+ rating: red pill + warning popup on "Watch Now" ---------- */
         .pill.age {
             background: #d4121e;
@@ -1199,6 +1265,13 @@
                             <h3 class="language-text" id="language"></h3>
                         </div>
 
+                        <!-- SERIES ONLY: small episode buttons (shown instead of the single Watch Now button) -->
+                        <div class="episodes" id="episodes" hidden>
+                            <div class="ep-head">EPISODES</div>
+                            <div class="season-tabs" id="seasonTabs"></div>
+                            <div class="ep-list" id="epList"></div>
+                        </div>
+
                         <div class="button-group">
                             <a class="watch_now" id="watchBtn" href="#" target="_blank" rel="noopener">▶ Watch Now</a>
                             <p class="caution" id="caution"></p>
@@ -1300,8 +1373,6 @@
         // ===== 1. Find the movie from the URL: movie.html?id=oppenheimer =====
         const movieId = new URLSearchParams(location.search).get('id');
         const movie = (typeof movies !== 'undefined') ? movies[movieId] : null;
-        // a movie whose genres include "Anime" sends the Back button to anime.html
-        const isAnime = !!movie && (movie.genres || []).some(function (g) { return String(g).toLowerCase() === 'anime'; });
 
         const $ = (id) => document.getElementById(id);
 
@@ -1319,7 +1390,6 @@
         // ===== 2. Fill the page with that movie's details =====
         function fillPage(m) {
             document.title = m.title;
-            if (isAnime) { const b = document.querySelector('.back'); if (b) b.href = 'anime.html'; }
 
             // theme colour
             if (m.accent) document.documentElement.style.setProperty('--accent-rgb', m.accent);
@@ -1357,7 +1427,7 @@
             $('overview').textContent = m.overview;
             $('language').textContent = 'Language: ' + m.language;
             $('caution').textContent = m.caution || '';
-            $('watchBtn').href = m.watchLink;
+            $('watchBtn').href = m.watchLink || '#';
 
             m.pills.forEach(function (p) { $('pills').appendChild(el('span', 'pill', p)); });
 
@@ -1365,7 +1435,11 @@
             if (m.rating) {
                 $('pills').appendChild(el('span', m.rating === '18+' ? 'pill age' : 'pill', m.rating));
             }
-            if (m.rating === '18+') setupAgeGate(m.watchLink);
+            if (m.rating === '18+') setupAgeGate();
+            ageGuard($('watchBtn'), m.watchLink);       // 18+ movies ask first; other movies open normally
+
+            // series: small episode buttons instead of the single "Watch Now" button
+            if (m.type === 'series') setupEpisodes(m);
 
             // short cast line: first 4 names + "view more"
             const short = $('castShort');
@@ -1386,8 +1460,9 @@
                 short.appendChild(more);
             }
 
-            // trailers
-            m.trailers.forEach(function (t) {
+            // trailers (a series can leave them out - the row is then hidden)
+            if (!m.trailers || !m.trailers.length) $('trailers').style.display = 'none';
+            (m.trailers || []).forEach(function (t) {
                 const card = el('div', 'card');
                 card.addEventListener('click', function () { openVideo(t.id); });
                 const img = el('img');
@@ -1413,23 +1488,73 @@
             });
         }
 
-        // ===== 18+ warning when "Watch Now" is clicked =====
-        function setupAgeGate(link) {
+        // ===== Series: episode buttons (EP 1, EP 2 ...), with season tabs when there are several seasons =====
+        // movies.js:  episodes: [ "link1", "link2" ]                       (one season)
+        //        or:  seasons: [ { name: "Season 1", episodes: [...] }, ... ]
+        // an episode is either just its link, or { title: "Pilot", link: "..." }
+        function setupEpisodes(m) {
+            const seasons = (m.seasons && m.seasons.length) ? m.seasons : [{ name: '', episodes: m.episodes || [] }];
+            const tabs = $('seasonTabs');
+            const list = $('epList');
+
+            function show(i) {
+                Array.prototype.forEach.call(tabs.children, function (t, k) { t.classList.toggle('on', k === i); });
+                list.textContent = '';
+                seasons[i].episodes.forEach(function (ep, n) {
+                    const link = (typeof ep === 'string') ? ep : ep.link;
+                    const name = (typeof ep === 'object' && ep.title) ? ': ' + ep.title : '';
+                    const a = el('a', link ? 'ep-btn' : 'ep-btn off', '▶ EP ' + (n + 1));
+                    a.title = 'Episode ' + (n + 1) + name + (link ? '' : ' (coming soon)');
+                    if (link) {
+                        a.href = link;
+                        a.target = '_blank';
+                        a.rel = 'noopener';
+                        a.setAttribute('aria-label', 'Watch episode ' + (n + 1) + name);
+                        ageGuard(a, link);             // 18+ series ask before any episode opens
+                    } else {
+                        a.setAttribute('aria-disabled', 'true');   // no link pasted yet: greyed out, not clickable
+                    }
+                    list.appendChild(a);
+                });
+            }
+
+            if (seasons.length > 1) {
+                seasons.forEach(function (s, i) {
+                    const b = el('button', 'season-tab', s.name || ('Season ' + (i + 1)));
+                    b.type = 'button';
+                    b.addEventListener('click', function () { show(i); });
+                    tabs.appendChild(b);
+                });
+            }
+
+            $('watchBtn').style.display = 'none';      // no single Watch Now for a series
+            $('episodes').hidden = false;
+            show(0);
+        }
+
+        // ===== 18+ warning when "Watch Now" (or an episode) is clicked =====
+        let ageGuard = function () { };                // does nothing unless the movie is 18+
+        function setupAgeGate() {
             const box = $('agePopup');
-            const KEY = 'age18_ok';
+            const KEY = 'age18_ok_' + movieId;      // remembered per movie: each 18+ title asks once per visit
             const ok = function () { try { return sessionStorage.getItem(KEY) === '1'; } catch (e) { return false; } };
             const close = function () { box.classList.remove('show'); };
+            let pending = null;                        // the link waiting for the "I am 18+" answer
 
-            $('watchBtn').addEventListener('click', function (e) {
-                e.preventDefault();
-                box.classList.add('show');
-                $('ageYes').focus();
-            });
+            ageGuard = function (a, link) {
+                a.addEventListener('click', function (e) {
+                    if (ok()) return;                  // already confirmed in this visit: open normally
+                    e.preventDefault();
+                    pending = link;
+                    box.classList.add('show');
+                    $('ageYes').focus();
+                });
+            };
 
             $('ageYes').addEventListener('click', function () {
-                // (no longer remembered: asked every time)
+                try { sessionStorage.setItem(KEY, '1'); } catch (e) { }
                 close();
-                window.open(link, '_blank', 'noopener');
+                if (pending) window.open(pending, '_blank', 'noopener');
             });
 
             $('ageNo').addEventListener('click', close);
