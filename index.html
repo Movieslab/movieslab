@@ -731,6 +731,128 @@ body {
 }
 
 /* =========================================================
+   NEWLY ADDED: latest posters on a glowing backdrop
+   Built from the last titles in movies.js. Drag, swipe or use the arrows.
+   ========================================================= */
+.new-section {
+    position: relative; overflow: hidden; padding: 90px 0 80px;
+    background: #05040a;
+    isolation: isolate;
+}
+/* soft drifting colour glows + a faint dot grid */
+.new-section::before {
+    content: ""; position: absolute; inset: -20%; z-index: -2; pointer-events: none;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(229, 113, 48, 0.30), transparent 38%),
+        radial-gradient(circle at 80% 25%, rgba(110, 70, 220, 0.30), transparent 40%),
+        radial-gradient(circle at 55% 85%, rgba(30, 170, 190, 0.22), transparent 42%);
+    filter: blur(30px);
+    animation: newDrift 18s ease-in-out infinite alternate;
+}
+.new-section::after {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1.4px);
+    background-size: 26px 26px;
+    -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 55%, #000 30%, transparent 85%);
+    mask-image: radial-gradient(ellipse 80% 70% at 50% 55%, #000 30%, transparent 85%);
+}
+@keyframes newDrift {
+    from { transform: translate3d(-3%, -2%, 0) scale(1); }
+    to   { transform: translate3d(3%, 3%, 0) scale(1.12); }
+}
+.new-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; padding: 0 5%; margin-bottom: 38px; }
+.new-head .tagline { margin-bottom: 10px; }
+.new-head .title-mix { margin-bottom: 0; }
+.new-head .title-mix .bold { font-size: clamp(36px, 5vw, 70px); }
+.new-ctrl { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+.new-hint { font-size: 12px; letter-spacing: 3px; color: #8a8a8a; margin-right: 6px; }
+.new-arrow {
+    width: 48px; height: 48px; border-radius: 50%; cursor: pointer;
+    background: rgba(255, 255, 255, 0.06); color: #fff; font-size: 26px; line-height: 1;
+    border: 1px solid rgba(255, 255, 255, 0.2); transition: 0.25s;
+}
+.new-arrow:hover:not(:disabled) { background: var(--accent); border-color: var(--accent); color: #111; transform: scale(1.08); }
+.new-arrow:disabled { opacity: 0.3; cursor: default; }
+
+/* the scrolling strip */
+.new-scroll {
+    overflow-x: auto; overflow-y: hidden; scrollbar-width: none; cursor: grab;
+    scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
+    padding: 0 5%; scroll-padding-left: 5%;
+}
+.new-scroll::-webkit-scrollbar { display: none; }
+.new-scroll.drag { cursor: grabbing; scroll-snap-type: none; }
+.new-grid {
+    position: relative; display: flex; align-items: center; gap: clamp(14px, 2vw, 30px); width: max-content; margin: 0 auto;
+    padding: 46px 36px 46px 10px;
+}
+.new-item {
+    position: relative; flex: 0 0 auto; padding-left: clamp(46px, 4.6vw, 70px);
+    scroll-snap-align: start;
+    opacity: 0; transform: translateY(40px);
+    transition: opacity 0.7s ease, transform 0.7s cubic-bezier(.2, .8, .2, 1);
+    transition-delay: calc(var(--i) * 70ms);
+}
+.new-scroll.in .new-item { opacity: 1; transform: none; }
+/* big outlined number peeking out from behind each poster (01 = newest) */
+.new-num {
+    position: absolute; left: 0; bottom: -8px; z-index: 0; pointer-events: none;
+    font-family: var(--font-display); font-size: clamp(64px, 6.6vw, 92px); line-height: 0.9; letter-spacing: -2px;
+    color: transparent; -webkit-text-stroke: 2px rgba(255, 255, 255, 0.35);
+    transition: -webkit-text-stroke-color 0.3s, transform 0.4s;
+}
+.new-card {
+    position: relative; z-index: 1; display: block; width: clamp(110px, 10.5vw, 160px); aspect-ratio: 2 / 3;
+    border-radius: 8px; overflow: hidden; background: var(--bg-soft);
+    border: 3px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.7);
+    transform: rotate(var(--tilt, 0deg));
+    transition: transform 0.4s cubic-bezier(.2, .8, .2, 1), box-shadow 0.4s, border-color 0.3s;
+    -webkit-user-drag: none;
+}
+.new-item:nth-child(odd)  { --tilt: -2.5deg; }
+.new-item:nth-child(even) { --tilt: 2deg; margin-top: 22px; }
+.new-fallback {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 12px;
+    font-family: var(--font-display); font-size: 20px; line-height: 1.1; letter-spacing: 1px; text-transform: uppercase;
+    color: #fff; background: linear-gradient(160deg, #3a2a20, #14100d);
+}
+.new-card img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; user-select: none; }
+.new-card::after {                                    /* light sweep on hover */
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.28) 50%, transparent 65%);
+    transform: translateX(-120%); transition: transform 0.7s;
+}
+.new-item:hover .new-card, .new-card:focus-visible {
+    transform: rotate(0deg) translateY(-14px) scale(1.07);
+    border-color: var(--accent); outline: none;
+    box-shadow: 0 30px 55px rgba(0, 0, 0, 0.85), 0 0 36px rgba(229, 113, 48, 0.45);
+}
+.new-item:hover .new-card::after { transform: translateX(120%); }
+.new-item:hover .new-num { -webkit-text-stroke-color: var(--accent); transform: translateX(-6px); }
+.new-tag {
+    position: absolute; top: 8px; left: 8px; z-index: 2; padding: 3px 9px; border-radius: 4px;
+    font-size: 11px; font-weight: 800; letter-spacing: 2px; background: var(--accent); color: #111;
+}
+.new-tag.age { left: auto; right: 8px; background: #d8141e; color: #fff; letter-spacing: 0.5px; }
+
+@media (max-width: 768px) {
+    .new-section { padding: 60px 0 56px; }
+    .new-head { padding: 0 6%; margin-bottom: 26px; }
+    .new-hint, .new-arrow { display: none; }
+    .new-scroll { padding: 0 6%; scroll-padding-left: 6%; }
+    .new-grid { gap: 18px; padding: 40px 24px 40px 4px; }
+    .new-item { padding-left: 44px; }
+    .new-num { font-size: 62px; }
+    .new-card { width: 108px; }
+    .new-item:nth-child(even) { margin-top: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .new-item { transition: none; opacity: 1; transform: none; }
+    .new-card, .new-card::after { transition: none; }
+}
+
+/* =========================================================
    STUDIOS SECTION (section 3)
    ========================================================= */
 .studios-section {
@@ -941,7 +1063,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
         <div class="nav-right">
             <div class="nav-links" id="navLinks">
                 <a href="#home" class="active" data-section="home">Home</a>
-                <a href="#trending" data-section="trending">Trending</a>
+                <a href="explore.html?type=series">Series</a>
                 <a href="#studios" data-section="studios">Studios</a>
                 <a href="explore.html">Explore</a>
                 <a href="anime.html">Anime</a>
@@ -1033,6 +1155,24 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
         <div class="tr-dots" id="trDots"></div>
     </section>
 
+    <!-- ================= NEWLY ADDED: latest posters, built from movies.js ================= -->
+    <section class="new-section" id="new" hidden>
+        <div class="new-head">
+            <div>
+                <p class="tagline">JUST ARRIVED</p>
+                <h2 class="title-mix"><span class="script">Fresh</span><span class="bold">arrivals.</span></h2>
+            </div>
+            <div class="new-ctrl">
+                <span class="new-hint">DRAG &harr;</span>
+                <button type="button" class="new-arrow" id="newPrev" aria-label="Scroll back">&lsaquo;</button>
+                <button type="button" class="new-arrow" id="newNext" aria-label="Scroll forward">&rsaquo;</button>
+            </div>
+        </div>
+        <div class="new-scroll" id="newScroll">
+            <div class="new-grid" id="newGrid"></div>
+        </div>
+    </section>
+
     <!-- ================= SECTION 3: STUDIOS ================= -->
     <section class="studios-section" id="studios">
         <p class="tagline">STUDIOS</p>
@@ -1103,7 +1243,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
             </div>
             <nav class="foot-links" aria-label="Footer">
                 <a href="#home">Home</a>
-                <a href="#trending">Trending</a>
+                <a href="explore.html?type=series">Series</a>
                 <a href="#studios">Studios</a>
                 <a href="anime.html">Anime</a>
                 <a href="#faq">FAQ</a>
@@ -1321,6 +1461,94 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
     <script src="movies.js"></script>
 
     <script>
+        // "Newly added": the LAST 5 titles in movies.js (anything you add at the bottom shows up first).
+        // Change NEW_COUNT to show more or fewer (5 fits on one row).
+        (function () {
+            var NEW_COUNT = 5;
+            if (typeof movies === "undefined" || !movies) return;
+            var keys = Object.keys(movies).filter(function (k) { return movies[k] && movies[k].poster; });
+            keys = keys.slice(-NEW_COUNT).reverse();        // newest first
+            if (!keys.length) return;
+
+            var scroller = document.getElementById("newScroll");
+            var grid = document.getElementById("newGrid");
+            keys.forEach(function (k, i) {
+                var m = movies[k];
+                var item = document.createElement("div");
+                item.className = "new-item";
+                item.style.setProperty("--i", i);
+
+                var num = document.createElement("span");
+                num.className = "new-num"; num.setAttribute("aria-hidden", "true");
+                num.textContent = (i < 9 ? "0" : "") + (i + 1);
+
+                var a = document.createElement("a");
+                a.className = "new-card";
+                a.href = "movie.html?id=" + encodeURIComponent(k);
+                a.draggable = false;
+                a.setAttribute("aria-label", m.title || k);
+                a.title = m.title || k;
+                var img = document.createElement("img");
+                img.src = m.poster; img.alt = m.title || k; img.loading = "lazy"; img.draggable = false;
+                img.onerror = function () {      // image file missing: keep the slot and show the title instead
+                    var f = document.createElement("span");
+                    f.className = "new-fallback"; f.textContent = m.title || k;
+                    img.replaceWith(f);
+                };
+                a.appendChild(img);
+                if (i < 3) { var t = document.createElement("span"); t.className = "new-tag"; t.textContent = "NEW"; a.appendChild(t); }
+                if (m.rating === "18+") { var g = document.createElement("span"); g.className = "new-tag age"; g.textContent = "18+"; a.appendChild(g); }
+
+                item.appendChild(num); item.appendChild(a);
+                grid.appendChild(item);
+            });
+            var section = document.getElementById("new");
+            section.hidden = false;
+
+            // posters slide up one after another when the section comes into view
+            if ("IntersectionObserver" in window) {
+                var io = new IntersectionObserver(function (en) {
+                    if (en[0].isIntersecting) { scroller.classList.add("in"); io.disconnect(); }
+                }, { threshold: 0.15 });
+                io.observe(scroller);
+            } else { scroller.classList.add("in"); }
+
+            // arrows
+            var prev = document.getElementById("newPrev"), next = document.getElementById("newNext");
+            function step() { return Math.max(240, scroller.clientWidth * 0.7); }
+            var ctrl = document.querySelector(".new-ctrl");
+            function sync() {
+                ctrl.style.visibility = scroller.scrollWidth <= scroller.clientWidth + 2 ? "hidden" : "";
+                prev.disabled = scroller.scrollLeft < 4;
+                next.disabled = scroller.scrollLeft > scroller.scrollWidth - scroller.clientWidth - 4;
+            }
+            prev.onclick = function () { scroller.scrollBy({ left: -step(), behavior: "smooth" }); };
+            next.onclick = function () { scroller.scrollBy({ left: step(), behavior: "smooth" }); };
+            scroller.addEventListener("scroll", sync, { passive: true });
+            window.addEventListener("resize", sync);
+            sync();
+
+            // mouse drag to scroll (touch already scrolls natively); a drag never counts as a click
+            var down = false, startX = 0, startLeft = 0, moved = false;
+            scroller.addEventListener("pointerdown", function (e) {
+                if (e.pointerType !== "mouse" || e.button !== 0) return;
+                down = true; moved = false; startX = e.clientX; startLeft = scroller.scrollLeft;
+            });
+            window.addEventListener("pointermove", function (e) {
+                if (!down) return;
+                var dx = e.clientX - startX;
+                if (!moved && Math.abs(dx) > 5) { moved = true; scroller.classList.add("drag"); }
+                if (moved) scroller.scrollLeft = startLeft - dx;
+            });
+            window.addEventListener("pointerup", function () {
+                if (!down) return;
+                down = false; scroller.classList.remove("drag");
+            });
+            scroller.addEventListener("click", function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+        })();
+    </script>
+
+    <script>
         // Movie search: type in the navbar box and matching movies appear live.
         // The list is built automatically from movies.js, so every movie you add there
         // becomes searchable with nothing else to change.
@@ -1532,7 +1760,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
             if ("IntersectionObserver" in window) {
                 // a thin line in the middle of the screen decides which section is "current"
                 var io = new IntersectionObserver(function (entries) {
-                    entries.forEach(function (en) { if (en.isIntersecting) setActive(en.target.id); });
+                    entries.forEach(function (en) { if (en.isIntersecting) setActive(en.target.id === "trending" ? "home" : en.target.id); });
                 }, { rootMargin: "-45% 0px -50% 0px" });
                 ["home", "trending", "studios"].forEach(function (id) {
                     var el = document.getElementById(id);
