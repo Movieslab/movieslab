@@ -7747,8 +7747,8 @@ supergirl: {
     reviewsBackground: "linear-gradient(180deg, #0c1a4a 0%, #1a3a8a 50%, #6a1c20 100%)"
   },
 
-  hero: "supergirl.jpg",
-  poster: "supergirl_poster.jpg",
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797042170/kara-zor-el-5k-3840x2160-26752_dmjebc.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797042099/Supergirl_2026_vskgqy.jpg",
 
 
 trailers: [
@@ -7898,29 +7898,29 @@ mentalist: {
     ]},
 
     { name: "Season 2", episodes: [
-      "",   // S2 EP 1
-      "",   // S2 EP 2
-      "",   // S2 EP 3
-      "",   // S2 EP 4
-      "",   // S2 EP 5
-      "",   // S2 EP 6
-      "",   // S2 EP 7
-      "",   // S2 EP 8
-      "",   // S2 EP 9
-      "",   // S2 EP 10
-      "",   // S2 EP 11
-      "",   // S2 EP 12
-      "",   // S2 EP 13
-      "",   // S2 EP 14
-      "",   // S2 EP 15
-      "",   // S2 EP 16
-      "",   // S2 EP 17
-      "",   // S2 EP 18
-      "",   // S2 EP 19
-      "",   // S2 EP 20
-      "",   // S2 EP 21
-      "",   // S2 EP 22
-      "",   // S2 EP 23
+      "https://drive.google.com/file/d/1fzq_PE5JFSnhIrV6sZQp7y4vpT85B-Dp/view?usp=drive_link",   // S2 EP 1
+      "https://drive.google.com/file/d/1U1Bx2tVlYYxSaQYLjFm-KqHMA4eon9et/view?usp=drive_link",   // S2 EP 2
+      "https://drive.google.com/file/d/1NxMkucM8Xw-an1ylcrmkIZgXJDfyXok-/view?usp=drive_link",   // S2 EP 3
+      "https://drive.google.com/file/d/1KKgpZkiWPFNs42_lhPLiV96YPRBUae1q/view?usp=drive_link",   // S2 EP 4
+      "https://drive.google.com/file/d/16zNADRHXYhJKIrlgrdka-EpQ2psiaTtR/view?usp=drive_link",   // S2 EP 5
+      "https://drive.google.com/file/d/13TsGCQhZ5vwiEFE7d8EYGbMjblAVFbav/view?usp=drive_link",   // S2 EP 6
+      "https://drive.google.com/file/d/19EsOS6bNDeQnsF67c3LXcRYPZMvb5oJG/view?usp=drive_link",   // S2 EP 7
+      "https://drive.google.com/file/d/1f9kWcLdYXW7H9-L5ibmMv8MPCD0yufRz/view?usp=drive_link",   // S2 EP 8
+      "https://drive.google.com/file/d/1Ki-RZKrjYPN8BBbqeGQzbYTP-9OVcwrM/view?usp=drive_link",   // S2 EP 9
+      "https://drive.google.com/file/d/1dFP4-yR4oLYYRrbV4hvjEonDS9zSz4x8/view?usp=drive_link",   // S2 EP 10
+      "https://drive.google.com/file/d/1ga5Lc4R8fqdV-Yb9QI1LDJYh4hLPGh6h/view?usp=drive_link",   // S2 EP 11
+      "https://drive.google.com/file/d/1m9H7Qo4R_g08yaRh5F2xjoknMEAxO9zB/view?usp=drive_link",   // S2 EP 12
+      "https://drive.google.com/file/d/1cVPLhFBh7aHC9qqNqiOTkb4EElNQCQci/view?usp=drive_link",   // S2 EP 13
+      "https://drive.google.com/file/d/1d20wBxqpo6LU1ZyMnWiYO36OcxDVPJnJ/view?usp=drive_link",   // S2 EP 14
+      "https://drive.google.com/file/d/1aQ-F2VdDXUtg3P4MyxXRS7f2SZflj2M8/view?usp=drive_link",   // S2 EP 15
+      "https://drive.google.com/file/d/1ed-VwB1bsazDRP61Wie26Bj-EX_0YxT9/view?usp=drive_link",   // S2 EP 16
+      "https://drive.google.com/file/d/1pg1N3Ehn4-TAER0JO2hq3crGOB0Wtots/view?usp=drive_link",   // S2 EP 17
+      "https://drive.google.com/file/d/1r_tY2b-sHQXlTMFJsccUyV_xd0WsRzTh/view?usp=drive_link",   // S2 EP 18
+      "https://drive.google.com/file/d/1pgjBl8trCcYwNQ-5Nxvxnil13J2Z7Q8P/view?usp=drive_link",   // S2 EP 19
+      "https://drive.google.com/file/d/1ga5Lc4R8fqdV-Yb9QI1LDJYh4hLPGh6h/view?usp=drive_link",   // S2 EP 20
+      "https://drive.google.com/file/d/1KZIY7DSf15TywxB_aQbze8DX_yWQYZfy/view?usp=drive_link",   // S2 EP 21
+      "https://drive.google.com/file/d/1gw1WPHAEmoqMKAwLyO5T2oIABdt_c8jd/view?usp=drive_link",   // S2 EP 22
+      "https://drive.google.com/file/d/16zNADRHXYhJKIrlgrdka-EpQ2psiaTtR/view?usp=drive_link",   // S2 EP 23
     ]},
 
     { name: "Season 3", episodes: [
