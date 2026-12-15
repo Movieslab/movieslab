@@ -944,6 +944,48 @@
             box-shadow: 0 8px 16px var(--btn-glow);
         }
 
+        /* ---------- loading placeholders: a grey shimmer while an image is still loading ---------- */
+.sk, img.sk {
+        background: linear-gradient(100deg, #1b1b1b 30%, #303030 50%, #1b1b1b 70%) 0 0 / 220% 100% !important;
+        animation: skShimmer 1.4s linear infinite;
+        color: transparent;
+}
+@keyframes skShimmer { from { background-position: 120% 0; } to { background-position: -120% 0; } }
+@media (prefers-reduced-motion: reduce) { .sk, img.sk { animation: none; } }
+
+        /* ---------- My List button + watched episodes ---------- */
+        .list-btn {
+            padding: 10px 22px;
+            color: #fff;
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.45);
+            border-radius: 11px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+        }
+
+        .list-btn:hover { transform: translateY(-4px); border-color: #fff; }
+
+        .list-btn.on {
+            background: rgba(255, 255, 255, 0.14);
+            border-color: var(--btn);
+        }
+
+        .ep-btn.seen {
+            background: transparent;
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .ep-last {
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            color: var(--genre-color);
+        }
+
+        .ep-last b { color: #fff; }
+
         /* ---------- 18+ rating: red pill + warning popup on "Watch Now" ---------- */
         .pill.age {
             background: #d4121e;
@@ -1072,13 +1114,13 @@
                 scroll-snap-align: none;
             }
 
-            /* HERO: half screen */
+            /* HERO: same wide (16:9) shape as on a laptop, so the whole picture shows and nothing is cut off */
             .hero {
-                height: 50vh;
-                height: 50dvh;
+                height: auto;
+                aspect-ratio: 16 / 9;
             }
 
-            .hero::before { background-position: 60% center; }
+            .hero::before { background-position: center; }
 
             .split-overlay {
                 position: absolute;
@@ -1086,8 +1128,8 @@
                 top: 0;
                 left: 0;
                 width: 100%;
-                height: 50vh;
-                height: 50dvh;
+                height: auto;
+                aspect-ratio: 16 / 9;
                 overflow: hidden;
             }
 
@@ -1268,12 +1310,14 @@
                         <!-- SERIES ONLY: small episode buttons (shown instead of the single Watch Now button) -->
                         <div class="episodes" id="episodes" hidden>
                             <div class="ep-head">EPISODES</div>
+                            <div class="ep-last" id="epLast" hidden></div>
                             <div class="season-tabs" id="seasonTabs"></div>
                             <div class="ep-list" id="epList"></div>
                         </div>
 
                         <div class="button-group">
                             <a class="watch_now" id="watchBtn" href="#" target="_blank" rel="noopener">▶ Watch Now</a>
+                            <button type="button" class="list-btn" id="listBtn" aria-pressed="false">&#43; My List</button>
                             <p class="caution" id="caution"></p>
                         </div>
                     </div>
@@ -1368,8 +1412,15 @@
 
     <!-- movies.js must load BEFORE the script below -->
     <script src="movies.js"></script>
+    <script src="mylist.js"></script>
 
     <script>
+        // if mylist.js is missing the page still works, just without My List
+        if (!window.MyList) {
+            window.MyList = { list: function () { return []; }, has: function () { return false; }, toggle: function () { return false; },
+                recent: function () { return []; }, watched: function () { }, removeRecent: function () { }, eps: function () { return []; }, last: function () { return null; } };
+        }
+
         // ===== 1. Find the movie from the URL: movie.html?id=oppenheimer =====
         const movieId = new URLSearchParams(location.search).get('id');
         const movie = (typeof movies !== 'undefined') ? movies[movieId] : null;
@@ -1378,6 +1429,23 @@
 
         function googleSearch(name) {
             return 'https://www.google.com/search?q=' + encodeURIComponent(name);
+        }
+
+        // Loading placeholder: an <img> gets class "sk" (grey shimmer) until its picture has loaded or failed.
+        function skel(img) {
+            if (img.complete && img.naturalWidth) { img.classList.remove('sk'); return; }
+            img.classList.add('sk');
+            var done = function () { img.classList.remove('sk'); };
+            img.addEventListener('load', done, { once: true });
+            img.addEventListener('error', done, { once: true });
+        }
+        // Same for an element whose picture is a CSS background (cast photos, hero ...)
+        function skelBg(node, src) {
+            if (!src) return;
+            node.classList.add('sk');
+            var i = new Image();
+            i.onload = i.onerror = function () { node.classList.remove('sk'); };
+            i.src = src;
         }
 
         function el(tag, className, text) {
@@ -1412,6 +1480,7 @@
 
             // hero
             $('hero').style.setProperty('--hero-img', 'url("' + m.hero + '")');
+            skelBg($('hero'), m.hero);
             $('heroTitle').textContent = m.title;
             $('director').textContent = m.director || '';
             if (!m.director) $('director').parentElement.style.display = 'none'; // no director = hide the credit line
@@ -1422,6 +1491,7 @@
             // info
             $('poster').src = m.poster;
             $('poster').alt = m.title + ' Poster';
+            skel($('poster'));
             $('movieTitle').textContent = m.title;
             $('genres').textContent = m.genres.join(' \u00B7 ');
             $('overview').textContent = m.overview;
@@ -1436,7 +1506,8 @@
                 $('pills').appendChild(el('span', m.rating === '18+' ? 'pill age' : 'pill', m.rating));
             }
             if (m.rating === '18+') setupAgeGate();
-            ageGuard($('watchBtn'), m.watchLink);       // 18+ movies ask first; other movies open normally
+            ageGuard($('watchBtn'), m.watchLink, function () { MyList.watched(movieId, 'Watch again'); });   // 18+ movies ask first; other movies open normally
+            setupListButton();
 
             // series: small episode buttons instead of the single "Watch Now" button
             if (m.type === 'series') setupEpisodes(m);
@@ -1468,6 +1539,7 @@
                 const img = el('img');
                 img.src = t.thumb;
                 img.alt = t.alt || 'Trailer';
+                skel(img);
                 card.appendChild(img);
                 card.appendChild(el('div', 'play', '\u25B6'));
                 $('trailers').appendChild(card);
@@ -1481,6 +1553,7 @@
                 a.rel = 'noopener';
                 const photo = el('div', 'cast-photo');
                 photo.style.backgroundImage = 'url("' + c.img + '")';
+                skelBg(photo, c.img);
                 a.appendChild(photo);
                 a.appendChild(el('div', 'cast-name', c.name));
                 a.appendChild(el('div', 'cast-role', c.role));
@@ -1500,17 +1573,26 @@
             function show(i) {
                 Array.prototype.forEach.call(tabs.children, function (t, k) { t.classList.toggle('on', k === i); });
                 list.textContent = '';
+                const seen = MyList.eps(movieId);
                 seasons[i].episodes.forEach(function (ep, n) {
                     const link = (typeof ep === 'string') ? ep : ep.link;
                     const name = (typeof ep === 'object' && ep.title) ? ': ' + ep.title : '';
-                    const a = el('a', link ? 'ep-btn' : 'ep-btn off', '▶ EP ' + (n + 1));
+                    const key = i + '-' + n;
+                    const a = el('a', link ? 'ep-btn' : 'ep-btn off', (seen.indexOf(key) !== -1 ? '✓ EP ' : '▶ EP ') + (n + 1));
+                    if (link && seen.indexOf(key) !== -1) a.classList.add('seen');
                     a.title = 'Episode ' + (n + 1) + name + (link ? '' : ' (coming soon)');
                     if (link) {
                         a.href = link;
                         a.target = '_blank';
                         a.rel = 'noopener';
                         a.setAttribute('aria-label', 'Watch episode ' + (n + 1) + name);
-                        ageGuard(a, link);             // 18+ series ask before any episode opens
+                        const label = (seasons.length > 1 ? 'S' + (i + 1) + ' · ' : '') + 'EP ' + (n + 1);
+                        ageGuard(a, link, function () {      // runs when the episode really opens
+                            MyList.watched(movieId, label, key);
+                            a.classList.add('seen');
+                            a.textContent = '✓ EP ' + (n + 1);
+                            showLast();
+                        });             // 18+ series ask before any episode opens
                     } else {
                         a.setAttribute('aria-disabled', 'true');   // no link pasted yet: greyed out, not clickable
                     }
@@ -1527,13 +1609,22 @@
                 });
             }
 
+            function showLast() {
+                const l = MyList.last(movieId);
+                const box = $('epLast');
+                box.hidden = !(l && l.label);
+                if (l && l.label) { box.textContent = ''; box.appendChild(document.createTextNode('Last watched: ')); box.appendChild(el('b', '', l.label)); }
+            }
+            showLast();
+
             $('watchBtn').style.display = 'none';      // no single Watch Now for a series
             $('episodes').hidden = false;
             show(0);
         }
 
         // ===== 18+ warning when "Watch Now" (or an episode) is clicked =====
-        let ageGuard = function () { };                // does nothing unless the movie is 18+
+        // ageGuard(link, url, onOpen): onOpen runs when the video really opens (after the 18+ answer, if one is needed)
+        let ageGuard = function (a, link, onOpen) { if (onOpen) a.addEventListener('click', onOpen); };
         function setupAgeGate() {
             const box = $('agePopup');
             const KEY = 'age18_ok_' + movieId;      // remembered per movie: each 18+ title asks once per visit
@@ -1541,11 +1632,11 @@
             const close = function () { box.classList.remove('show'); };
             let pending = null;                        // the link waiting for the "I am 18+" answer
 
-            ageGuard = function (a, link) {
+            ageGuard = function (a, link, onOpen) {
                 a.addEventListener('click', function (e) {
-                    if (ok()) return;                  // already confirmed in this visit: open normally
+                    if (ok()) { if (onOpen) onOpen(); return; }   // already confirmed in this visit: open normally
                     e.preventDefault();
-                    pending = link;
+                    pending = { link: link, onOpen: onOpen };
                     box.classList.add('show');
                     $('ageYes').focus();
                 });
@@ -1554,12 +1645,29 @@
             $('ageYes').addEventListener('click', function () {
                 try { sessionStorage.setItem(KEY, '1'); } catch (e) { }
                 close();
-                if (pending) window.open(pending, '_blank', 'noopener');
+                if (pending) {
+                    window.open(pending.link, '_blank', 'noopener');
+                    if (pending.onOpen) pending.onOpen();
+                }
             });
 
             $('ageNo').addEventListener('click', close);
             box.addEventListener('click', function (e) { if (e.target === box) close(); });
             document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+        }
+
+        // ===== My List button (saved in this browser, no sign-in) =====
+        function setupListButton() {
+            const b = $('listBtn');
+            function paint() {
+                const on = MyList.has(movieId);
+                b.classList.toggle('on', on);
+                b.setAttribute('aria-pressed', on ? 'true' : 'false');
+                b.textContent = on ? '\u2713 In My List' : '+ My List';
+            }
+            b.addEventListener('click', function () { MyList.toggle(movieId); paint(); });
+            window.addEventListener('mylist-change', paint);
+            paint();
         }
 
         // ===== 3. Trailer popup =====
@@ -1732,14 +1840,16 @@
         }
 
         // Opening curtain
-        window.addEventListener('load', function () {
-            setTimeout(function () {
-                const o = document.getElementById('splitOverlay');
-                if (o) o.classList.add('open');
-            }, 300);
-        });
+        function openCurtain() {
+            const o = document.getElementById('splitOverlay');
+            if (o) o.classList.add('open');
+        }
+        window.addEventListener('load', function () { setTimeout(openCurtain, 300); });
+        // slow internet: do not keep the screen black until every picture has loaded - show the grey placeholders instead
+        setTimeout(openCurtain, 1800);
     </script>
 
 </body>
 
 </html>
+                
