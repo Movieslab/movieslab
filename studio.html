@@ -3,319 +3,271 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#000000">
     <title>Studio - MovieLab</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Shadows+Into+Light&family=Anton&display=swap" rel="stylesheet">
     <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
-button { font-family: inherit; }
 
 :root {
     --bg: #000000;
     --bg-soft: #151515;
     --accent: #E57130;
+    --text: #F7F7F7;
+    --muted: #D1D1D1;
     --font: 'Outfit', Arial, sans-serif;
     --font-script: 'Shadows Into Light', cursive;
     --font-display: 'Anton', 'Arial Narrow', Impact, sans-serif;
 }
 
-body {
-    background: var(--bg);
-    color: white;
-    font-family: var(--font);
-    min-height: 100vh;
+body { background: var(--bg); color: var(--text); font-family: var(--font); min-height: 100vh; }
+a { color: inherit; text-decoration: none; }
+
+/* ---------- NAVBAR ---------- */
+.nav {
+    position: sticky; top: 0; z-index: 50;
+    display: flex; align-items: center; gap: 18px; padding: 14px 6%;
+    background: rgba(0, 0, 0, 0.88); backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
-
-.page { padding: 40px 8% 90px; }
-
+.logo { font-family: var(--font-display); font-size: 24px; letter-spacing: 1px; color: var(--accent); white-space: nowrap; }
 .back {
-    display: inline-block;
-    color: #D1D1D1;
-    text-decoration: none;
-    font-size: 14px;
-    margin-bottom: 50px;
-    transition: color 0.3s;
+    padding: 10px 18px; background: rgba(0, 0, 0, 0.8); color: white; font-size: 2.3vh; font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 50px; transition: 0.3s;
+    font-family: Verdana, Geneva, Tahoma, sans-serif; white-space: nowrap;
 }
-.back:hover { color: var(--accent); }
+.back:hover { background: #e50914; border-color: #e50914; transform: translateY(-2px); }
+.nav-studios { margin-left: auto; font-size: 14px; color: var(--muted); transition: color 0.25s; }
+.nav-studios:hover { color: var(--accent); }
 
-.hero { margin-bottom: 50px; }
-.hero .script {
-    display: block;
-    font-family: var(--font-script);
-    font-size: clamp(26px, 3vw, 40px);
-    color: var(--accent);
-    margin-bottom: 4px;
+/* ---------- STUDIO BANNER ---------- */
+.banner {
+    position: relative; overflow: hidden; padding: 70px 6% 46px;
+    background: #0b0b0b;
 }
-.hero h1 {
-    font-family: var(--font-display);
-    font-weight: 400;
-    font-size: clamp(56px, 9vw, 130px);
-    line-height: 0.95;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    color: #F7F7F7;
+.banner::before {                       /* the studio picture, blurred and dark */
+    content: ""; position: absolute; inset: -30px; z-index: 0;
+    background: var(--banner-img, none) center / cover; filter: blur(22px) brightness(0.5) saturate(1.2);
 }
-.hero p { color: #aaa; line-height: 1.8; max-width: 460px; margin-top: 18px; }
-.count { color: var(--accent); font-size: 13px; letter-spacing: 3px; margin-top: 22px; }
+.banner::after {                        /* fade into the page */
+    content: ""; position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), #000 98%);
+}
+.banner > * { position: relative; z-index: 2; }
+.script { display: block; font-family: var(--font-script); font-size: clamp(24px, 3vw, 36px); color: var(--accent); }
+.banner h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(48px, 8vw, 104px); line-height: 1; text-transform: uppercase; letter-spacing: 1px; }
+.count { color: var(--accent); font-size: 13px; letter-spacing: 3px; margin-top: 14px; }
 
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-    gap: 22px;
+/* switch to another studio */
+.chips { display: flex; gap: 10px; overflow-x: auto; padding: 22px 6% 6px; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chip {
+    flex: 0 0 auto; padding: 8px 18px; border-radius: 30px; font-size: 14px; font-weight: 600;
+    background: #1b1b1b; border: 1px solid transparent; color: var(--muted); transition: 0.25s;
 }
-.movie {
-    display: block;
-    color: white;
-    text-decoration: none;
-    transition: transform 0.3s;
-}
+.chip:hover { background: #2a2a2a; color: #fff; }
+.chip.on { background: var(--accent); color: #000; }
+
+/* ---------- MOVIES ---------- */
+.page { padding: 26px 6% 90px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 22px; }
+.movie { position: relative; display: block; transition: transform 0.3s; }
 .movie:hover { transform: translateY(-6px); }
-.movie .poster {
-    width: 100%;
-    aspect-ratio: 2 / 3;
-    border-radius: 10px;
-    background: var(--bg-soft);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    object-fit: cover;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: var(--font-display);
-    font-size: 54px;
-    color: var(--accent);
-    overflow: hidden;
-    transition: border-color 0.3s;
+.poster {
+    width: 100%; aspect-ratio: 2 / 3; object-fit: cover; display: flex; align-items: center; justify-content: center;
+    border-radius: 10px; background: var(--bg-soft); border: 1px solid rgba(255, 255, 255, 0.08);
+    font-family: var(--font-display); font-size: 54px; color: var(--accent); overflow: hidden; transition: border-color 0.3s;
 }
 .movie:hover .poster { border-color: var(--accent); }
-.movie h3 { font-size: 15px; margin-top: 10px; }
-.movie span { font-size: 12px; color: #9a9a9a; }
-
-.empty {
-    padding: 40px 0;
-    color: #aaa;
-    line-height: 1.8;
-    max-width: 520px;
+.movie h3 { font-size: 15px; margin-top: 10px; font-weight: 600; }
+.movie .sub { font-size: 12px; color: #9a9a9a; }
+.tag18 {
+    position: absolute; top: 8px; left: 8px; z-index: 2; padding: 2px 8px; border-radius: 4px;
+    font-size: 11px; font-weight: 800; background: #d8141e; color: #fff;
 }
-.empty code { color: var(--accent); }
-
-.others { margin-top: 70px; }
-.others h2 { font-size: 13px; letter-spacing: 3px; color: var(--accent); margin-bottom: 16px; font-weight: 400; }
-.others a {
-    display: inline-block;
-    margin: 0 8px 8px 0;
-    padding: 8px 16px;
-    color: #ddd;
-    text-decoration: none;
-    font-size: 13px;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 30px;
-    transition: border-color 0.3s, color 0.3s;
+.mark {
+    position: absolute; top: 8px; right: 8px; z-index: 2; width: 34px; height: 34px; border-radius: 50%;
+    border: 1.5px solid rgba(255, 255, 255, 0.7); background: rgba(0, 0, 0, 0.6); color: #fff;
+    font-size: 18px; line-height: 1; cursor: pointer; backdrop-filter: blur(4px); transition: 0.25s;
 }
-.others a:hover, .others a.current { border-color: var(--accent); color: var(--accent); }
+.mark:hover { background: var(--accent); border-color: var(--accent); color: #000; transform: scale(1.1); }
+.mark.on { background: var(--accent); border-color: var(--accent); color: #000; font-weight: 700; }
 
+.empty { padding: 50px 0; color: var(--muted); line-height: 1.8; grid-column: 1 / -1; }
+.empty a { color: var(--accent); }
+.notfound { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; }
+.notfound a { padding: 10px 22px; border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 30px; }
+
+/* ---------- loading placeholders ---------- */
+.sk, img.sk {
+    background: linear-gradient(100deg, #1b1b1b 30%, #303030 50%, #1b1b1b 70%) 0 0 / 220% 100% !important;
+    animation: skShimmer 1.4s linear infinite; color: transparent;
+}
+@keyframes skShimmer { from { background-position: 120% 0; } to { background-position: -120% 0; } }
+@media (prefers-reduced-motion: reduce) { .sk, img.sk { animation: none; } }
+
+@media (max-width: 760px) {
+    .nav { padding: 12px 5%; gap: 12px; }
+    .back { padding: 7px 14px; font-size: 14px; }
+    .banner { padding: 46px 5% 34px; }
+    .chips { padding: 16px 5% 4px; }
+    .page { padding: 22px 5% 70px; }
+}
 @media (max-width: 640px) {
-    .page { padding: 30px 6% 70px; }
     .grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
 }
     </style>
 </head>
 <body>
 
-    <div class="page">
-        <a href="index.html#studios" class="back">&larr; Back to home</a>
+    <nav class="nav">
+        <a href="index.html#studios" class="back">&larr; Back</a>
+        <a href="index.html" class="logo" aria-label="MovieLab home">MOVIELAB</a>
+        <a href="index.html#studios" class="nav-studios">All studios</a>
+    </nav>
 
-        <div class="hero">
-            <span class="script" id="studioScript">Studio</span>
-            <h1 id="studioName">Loading</h1>
-            <p id="studioAbout"></p>
-            <div class="count" id="studioCount"></div>
-        </div>
+    <header class="banner" id="banner">
+        <span class="script">Everything from</span>
+        <h1 id="studioName">Studio</h1>
+        <div class="count" id="count"></div>
+    </header>
 
+    <div class="chips" id="chips"></div>
+
+    <main class="page">
         <div class="grid" id="grid"></div>
+    </main>
 
-        <div class="others">
-            <h2>OTHER STUDIOS</h2>
-            <div id="otherStudios"></div>
-        </div>
-    </div>
-
-    <!-- all your movies live in movies.js (same folder as this file) -->
     <script src="movies.js"></script>
-
+    <script src="mylist.js"></script>
     <script>
-        // =====================================================================
-        //  STUDIOS: which movies belong to each studio.
-        //  The names in "movies: [...]" are the keys from movies.js
-        //  (the word before the colon, e.g. spiderman2).
-        //  TO ADD A MOVIE TO A STUDIO: just add its key to that studio's list.
-        //  Each movie is listed in ONE studio only.
-        // =====================================================================
-        var studios = {
-            marvel: {
-                name: "marvel",
-                script: "Heroes & the",
-                about: "Heroes, villains and the worlds of the Marvel Cinematic Universe.",
-                movies: ["blackwidow", "thunderbolts", "spidermanhomecoming", "spidermanfarfromhome", "deadpoolwolverine"]
-            },
-            dc: {
-                name: "dC",
-                script: "Gods, knights &",
-                about: "Legends from Gotham, Metropolis and beyond.",
-                movies: ["wonderwoman", "shazam", "manofsteel", "superman2025", "joker", "thedarkknight", "thedarkknightrises"]
-            },
-            warner: {
-                name: "warner Bros.",
-                script: "Blockbusters &",
-                about: "Big-screen blockbusters and modern classics.",
-                movies: ["f1", "bladerunner2049", "prisoners", "it", "itchaptertwo", "twisters", "barbie", "theintern"]
-            },
-            disney: {
-                name: "Disney",
-                script: "Magic for",
-                about: "Magic, adventure and stories for every age.",
-                movies: ["aladdin"]
-            },
-            pixar: {
-                name: "Pixar",
-                script: "Stories with",
-                about: "Animated stories with a lot of heart.",
-                movies: ["cars", "cars2", "cars3", "luca"]
-            },
-            universal: {
-                name: "Universal",
-                script: "Epic",
-                about: "Epic adventures from one of the oldest studios in cinema.",
-                movies: ["oppenheimer", "thefallguy", "brucealmighty", "michael"]
-            },
-            netflix: {
-                name: "Netflix",
-                script: "Originals &",
-                about: "Netflix originals made for the screen at home.",
-                movies: ["damsel", "rebelmoon1", "rebelmoon2", "warmachine"]
-            },
-            sony: {
-                name: "Sony Pictures",
-                script: "Web-slingers &",
-                about: "From Spider-Man to Bloodshot.",
-                movies: ["spiderman", "spiderman2", "spiderman3", "bloodshot", "thesocialnetwork", "onceuponatimeinhollywood"]
-            },
-            paramount: {
-                name: "Paramount",
-                script: "Iconic",
-                about: "Iconic franchises and unforgettable stories.",
-                movies: ["topgunmaverick", "interstellar", "thewolfofwallstreet", "dungeonsanddragons", "sonic", "sonic2", "sonic3", "arrival", "smile"]
-            },
-            fox: {
-                name: "Fox Studio",
-                script: "20TH CENTURY",
-                about: "Fox Searchlight Pictures",
-                movies: ["deadpool", "deadpool2", "fordvsferrari", "freeguy", "predatorbadlands"]
-            },
-            amazon: {
-                name: "Amazon MGM",
-                script: "Big stories,",
-                about: "Big-screen events from Amazon MGM Studios.",
-                movies: ["masteroftheuniverse", "projecthailmary"]
-            },
-            lionsgate: {
-                name: "Lionsgate",
-                script: "Action with",
-                about: "Hard-hitting action, from John Wick to Ballerina.",
-                movies: ["johnwick", "johnwick2", "johnwick3", "johnwick4", "ballerina", "perksofbeingawallflower"]
-            },
-            toho: {
-                name: "Toho",
-                script: "King of the",
-                about: "The Japanese studio behind Godzilla.",
-                movies: ["godzillaminusone"]
-            },
-            independent: {
-                name: "Independent",
-                script: "Made",
-                about: "Films made outside the big studios.",
-                movies: ["blackberry", "thefounder", "ghosted"]
-            }
+        // The studios. The id is what the home page link uses:  studio.html?id=marvel
+        // In movies.js every movie has   studios: ["dc", "warner"]   (one or more of these ids)
+        var STUDIOS = {
+        marvel: { name: "Marvel", img: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1794594460/marvel_hvdjgy.jpg" },
+        dc: { name: "DC", img: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1794591270/dc_md8xjx.jpg" },
+        warner: { name: "Warner Bros.", img: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1794594789/warner_nctvcm.jpg" },
+        disney: { name: "Disney", img: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1794591436/disney_kd1nas.jpg" },
+        pixar: { name: "Pixar", img: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1794591727/pixar_qvzzu8.jpg" },
+        universal: { name: "Universal", img: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1794594798/universal_ntwexj.jpg" },
+        netflix: { name: "Netflix", img: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1794594480/netflix_ieca79.jpg" },
+        sony: { name: "Sony Pictures", img: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1794594580/sony_tybjcv.jpg" },
+        paramount: { name: "Paramount", img: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1794594502/paramount_s1bxzb.jpg" },
+        fox: { name: "Fox Studio", img: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1794591581/fox_zcv05c.jpg" },
+        amazon: { name: "Amazon MGM", img: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1794578137/amazon_tafm94.jpg" },
+        lionsgate: { name: "Lionsgate", img: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1794591714/lionsgate_uoxhbe.jpg" },
+        toho: { name: "Toho", img: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1794594749/toho_cdsija.jpg" },
+        independent: { name: "Independent", img: "independent.jpg" }
         };
 
-        // ---------------------------------------------------------------------
         function el(tag, className, text) {
             var e = document.createElement(tag);
             if (className) e.className = className;
             if (text !== undefined) e.textContent = text;
             return e;
         }
-
-        // which studio is in the address?   studio.html?id=marvel
-        var id = (new URLSearchParams(location.search).get("id") || "").toLowerCase();
-        var studio = studios[id];
+        // grey shimmer until a poster has loaded
+        function skel(img) {
+            if (img.complete && img.naturalWidth) { img.classList.remove('sk'); return; }
+            img.classList.add('sk');
+            var done = function () { img.classList.remove('sk'); };
+            img.addEventListener('load', done, { once: true });
+            img.addEventListener('error', done, { once: true });
+        }
 
         var grid = document.getElementById("grid");
+        var moviesOK = false;
+        try { moviesOK = typeof movies !== "undefined" && !!movies && !(movies instanceof Element); } catch (e) { }
+        var id = new URLSearchParams(location.search).get("id");
 
-        if (!studio) {
-            document.getElementById("studioName").textContent = "Not found";
-            document.getElementById("studioScript").textContent = "Oops";
-            grid.appendChild(el("div", "empty", "We could not find that studio. Pick one from the list below."));
+        function yearOf(m) { return (m.pills && m.pills[0]) || ""; }
+        function startYear(m) { return parseInt(yearOf(m), 10) || 0; }
+        function inStudio(m, sid) { return (m.studios || []).indexOf(sid) !== -1; }
+
+        if (!moviesOK || !STUDIOS[id]) {
+            // wrong id or movies.js missing
+            document.body.textContent = "";
+            var wrap = el("div", "notfound");
+            wrap.appendChild(el("h2", "", moviesOK ? "Studio not found" : "movies.js not found"));
+            if (!moviesOK) wrap.appendChild(el("p", "", "Keep movies.js in the same folder as this page."));
+            var home = el("a", "", "← Back to home");
+            home.href = "index.html#studios";
+            wrap.appendChild(home);
+            document.body.appendChild(wrap);
         } else {
-            document.title = studio.name + " - MovieLab";
-            document.getElementById("studioName").textContent = studio.name;
-            document.getElementById("studioScript").textContent = studio.script;
-            document.getElementById("studioAbout").textContent = studio.about;
+            var st = STUDIOS[id];
+            document.title = st.name + " - MovieLab";
+            document.getElementById("studioName").textContent = st.name;
+            document.getElementById("banner").style.setProperty("--banner-img", 'url("' + st.img + '")');
 
-            // Did movies.js load? If it has an error (for example a photo name that is not
-            // defined), the browser never creates "movies" and every studio looks empty.
-            var moviesOK = false;
-            try { moviesOK = typeof movies !== "undefined" && !!movies; } catch (e) { moviesOK = false; }
-
-            // keep only the keys that really exist in movies.js
-            var list = studio.movies.filter(function (key) {
-                return moviesOK && movies[key];
+            // chips to jump to another studio (with how many movies each has)
+            var chips = document.getElementById("chips");
+            Object.keys(STUDIOS).forEach(function (sid) {
+                var n = Object.keys(movies).filter(function (k) { return inStudio(movies[k], sid); }).length;
+                var a = el("a", "chip" + (sid === id ? " on" : ""), STUDIOS[sid].name + " · " + n);
+                a.href = "studio.html?id=" + sid;
+                chips.appendChild(a);
             });
-            document.getElementById("studioCount").textContent =
-                list.length + (list.length === 1 ? " MOVIE" : " MOVIES");
+            var on = chips.querySelector(".on");
+            if (on && on.scrollIntoView) { try { chips.scrollLeft = on.offsetLeft - 20; } catch (e) { } }
 
-            if (!moviesOK) {
-                grid.appendChild(el("div", "empty",
-                    "The movie list could not be loaded. Press F12, open the Console tab and read the red error from movies.js (it usually names a photo variable that is missing)."));
-            } else if (!list.length) {
-                var empty = el("div", "empty");
-                empty.appendChild(document.createTextNode("No movies here yet. Add movie keys from movies.js to the "));
-                empty.appendChild(el("code", "", id));
-                empty.appendChild(document.createTextNode(" list in studio.html."));
-                grid.appendChild(empty);
+            // this studio's movies, newest first
+            var keys = Object.keys(movies).filter(function (k) { return inStudio(movies[k], id); })
+                .sort(function (a, b) { return startYear(movies[b]) - startYear(movies[a]); });
+            document.getElementById("count").textContent = keys.length + (keys.length === 1 ? " TITLE" : " TITLES");
+
+            if (!keys.length) {
+                var e = el("div", "empty", "No titles from this studio yet. Add  studios: [\"" + id + "\"]  to a movie in movies.js and it shows up here.");
+                grid.appendChild(e);
             }
 
-            list.forEach(function (key) {
+            keys.forEach(function (key) {
                 var m = movies[key];
-                var a = el("a", "movie");
-                a.href = "movie.html?id=" + key;
+                var card = el("div", "movie");
+                var a = el("a");
+                a.href = "movie.html?id=" + encodeURIComponent(key);
 
                 var poster;
                 if (m.poster) {
                     poster = el("img", "poster");
-                    poster.src = m.poster;
-                    poster.alt = m.title;
-                    poster.onerror = function () {
-                        var f = el("div", "poster", m.title.charAt(0));
-                        this.replaceWith(f);
-                    };
+                    poster.src = m.poster; poster.alt = m.title; poster.loading = "lazy";
+                    poster.onerror = function () { this.replaceWith(el("div", "poster", m.title.charAt(0))); };
+                    skel(poster);
                 } else {
                     poster = el("div", "poster", m.title.charAt(0));
                 }
                 a.appendChild(poster);
                 a.appendChild(el("h3", "", m.title));
-                a.appendChild(el("span", "", (m.pills && m.pills[0]) || ""));
-                grid.appendChild(a);
-            });
-        }
+                a.appendChild(el("div", "sub", [yearOf(m), (m.genres || [])[0]].filter(Boolean).join(" · ")));
+                card.appendChild(a);
+                if (m.rating === "18+") card.appendChild(el("span", "tag18", "18+"));
 
-        // links to the other studios
-        var others = document.getElementById("otherStudios");
-        Object.keys(studios).forEach(function (key) {
-            var a = el("a", key === id ? "current" : "", studios[key].name);
-            a.href = "studio.html?id=" + key;
-            others.appendChild(a);
-        });
+                if (window.MyList) {                      // + / check button for My List
+                    var mk = el("button", "mark");
+                    mk.type = "button"; mk.dataset.id = key;
+                    mk.onclick = function () { MyList.toggle(key); };
+                    card.appendChild(mk);
+                }
+                grid.appendChild(card);
+            });
+
+            function paintMarks() {
+                var saved = window.MyList ? MyList.list() : [];
+                document.querySelectorAll(".mark").forEach(function (b) {
+                    var inList = saved.indexOf(b.dataset.id) !== -1;
+                    b.classList.toggle("on", inList);
+                    b.textContent = inList ? "✓" : "+";
+                    b.title = inList ? "Remove from My List" : "Add to My List";
+                    b.setAttribute("aria-label", b.title);
+                });
+            }
+            paintMarks();
+            window.addEventListener("mylist-change", paintMarks);
+            window.addEventListener("pageshow", paintMarks);
+        }
     </script>
 </body>
-</html>
+    </html>
+    
