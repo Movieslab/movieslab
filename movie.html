@@ -1574,23 +1574,34 @@
                 Array.prototype.forEach.call(tabs.children, function (t, k) { t.classList.toggle('on', k === i); });
                 list.textContent = '';
                 const seen = MyList.eps(movieId);
+                let num = 1;                                  // the episode number shown on the next button
                 seasons[i].episodes.forEach(function (ep, n) {
+                    // a double episode:  { label: "23-24", link: "..." }  shows "EP 23-24" and the next button continues from 25
+                    let shown = String(num);
+                    const custom = (typeof ep === 'object') ? (ep.label || ep.ep) : '';
+                    if (custom) {
+                        shown = String(custom);
+                        const nums = shown.match(/\d+/g);
+                        num = nums ? parseInt(nums[nums.length - 1], 10) + 1 : num + 1;
+                    } else {
+                        num++;
+                    }
                     const link = (typeof ep === 'string') ? ep : ep.link;
                     const name = (typeof ep === 'object' && ep.title) ? ': ' + ep.title : '';
                     const key = i + '-' + n;
-                    const a = el('a', link ? 'ep-btn' : 'ep-btn off', (seen.indexOf(key) !== -1 ? '✓ EP ' : '▶ EP ') + (n + 1));
+                    const a = el('a', link ? 'ep-btn' : 'ep-btn off', (seen.indexOf(key) !== -1 ? '✓ EP ' : '▶ EP ') + shown);
                     if (link && seen.indexOf(key) !== -1) a.classList.add('seen');
-                    a.title = 'Episode ' + (n + 1) + name + (link ? '' : ' (coming soon)');
+                    a.title = 'Episode ' + shown + name + (link ? '' : ' (coming soon)');
                     if (link) {
                         a.href = link;
                         a.target = '_blank';
                         a.rel = 'noopener';
-                        a.setAttribute('aria-label', 'Watch episode ' + (n + 1) + name);
-                        const label = (seasons.length > 1 ? 'S' + (i + 1) + ' · ' : '') + 'EP ' + (n + 1);
+                        a.setAttribute('aria-label', 'Watch episode ' + shown + name);
+                        const label = (seasons.length > 1 ? 'S' + (i + 1) + ' · ' : '') + 'EP ' + shown;
                         ageGuard(a, link, function () {      // runs when the episode really opens
                             MyList.watched(movieId, label, key);
                             a.classList.add('seen');
-                            a.textContent = '✓ EP ' + (n + 1);
+                            a.textContent = '✓ EP ' + shown;
                             showLast();
                         });             // 18+ series ask before any episode opens
                     } else {
@@ -1852,4 +1863,3 @@
 </body>
 
 </html>
-                
