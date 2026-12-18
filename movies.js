@@ -365,7 +365,15 @@ const joemantegna         = "https://tse1.mm.bing.net/th?q=Joe+Mantegna+actor+po
 // ==========================================================================
 //  ACTORS FOR THE LATEST MOVIES - paste each photo link between the quotes.
 // ==========================================================================
-
+// The Black Phone / Black Phone 2
+const masonthames             = "https://tse1.mm.bing.net/th?q=Mason+Thames+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const madeleinemcgraw         = "https://tse1.mm.bing.net/th?q=Madeleine+McGraw+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const jeremydavies            = "https://tse1.mm.bing.net/th?q=Jeremy+Davies+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const erogermitchell          = "https://tse1.mm.bing.net/th?q=E+Roger+Mitchell+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const miguelmora              = "https://tse1.mm.bing.net/th?q=Miguel+Mora+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const demianbichir            = "https://tse1.mm.bing.net/th?q=Demian+Bichir+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const ariannarivas            = "https://tse1.mm.bing.net/th?q=Arianna+Rivas+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const annalore                = "https://tse1.mm.bing.net/th?q=Anna+Lore+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
 // Free Guy
 const jodiecomer             = "https://tse1.mm.bing.net/th?q=Jodie+Comer+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
 const joekeery               = "https://tse1.mm.bing.net/th?q=Joe+Keery+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
@@ -7946,7 +7954,8 @@ mentalist: {
       "https://drive.google.com/file/d/1oLn5qZ3L9j4pL1UDo1uRtlEsDI40AXex/view?usp=drive_link",   // S3 EP 20
       "https://drive.google.com/file/d/1Z1JMzwmvPLaymNQJ7FRttFD3q98uNSlf/view?usp=drive_link",   // S3 EP 21
       "https://drive.google.com/file/d/1HF9cFLStCl_EuyW23maGqW4IteDhPAya/view?usp=drive_link",   // S3 EP 22
-      label="23-24",link="https://drive.google.com/file/d/1v018O-0YHTqmP0nxa5c7SqepzG8Ozu9Y/view?usp=drive_link",   // S3 EP 23-24
+      { label: "23-24", link: "https://drive.google.com/file/d/1v018O-0YHTqmP0nxa5c7SqepzG8Ozu9Y/view?usp=drive_link" },   // S3 EP 23-24
+  // S3 EP 23-24
      
     ]},
 
@@ -7987,60 +7996,60 @@ mentalist: {
       "https://drive.google.com/file/d/1nwVAO645kZzceVmSfo6lndR0hy6-df0a/view?usp=drive_link",   // S5 EP 7
       "https://drive.google.com/file/d/1kD_vkQjtYjthN8ac9qRwQlUiWinmsEEe/view?usp=drive_link",   // S5 EP 8
       "https://drive.google.com/file/d/1KVtaGkXvmeeIJpzINiQzdEU_zQdj2GRI/view?usp=drive_link",   // S5 EP 9
-      "",   // S5 EP 10
-      "",   // S5 EP 11
-      "",   // S5 EP 12
-      "",   // S5 EP 13
-      "",   // S5 EP 14
-      "",   // S5 EP 15
-      "",   // S5 EP 16
-      "",   // S5 EP 17
-      "",   // S5 EP 18
-      "",   // S5 EP 19
-      "",   // S5 EP 20
-      "",   // S5 EP 21
-      "",   // S5 EP 22
+      "https://drive.google.com/file/d/1ArFLDZQYJmc0zWIH9ENEgIx8BKmJXbtj/view?usp=sharingS",   // S5 EP 10
+      "https://drive.google.com/file/d/1dSC9oQUPrnlDUFnob9XICZzqDyDOaOPg/view?usp=drive_link",   // S5 EP 11
+      "https://drive.google.com/file/d/1Fl6USss69lH7kR-Gu2_bo85LFb_BCsoe/view?usp=drive_link",   // S5 EP 12
+      "https://drive.google.com/file/d/1-A6h1Dbb6_G6K0iFALFQ106H_md_5nQ2/view?usp=sharing",   // S5 EP 13
+      "https://drive.google.com/file/d/15OsyiV9SpLOMub86O37y4MOFkSL0vpj3/view?usp=drive_link",   // S5 EP 14
+      "https://drive.google.com/file/d/17kwtv3GN8GBCxJqWvKe6ZOP0mq90Y77I/view?usp=drive_link",   // S5 EP 15
+      "https://drive.google.com/file/d/1qF70y8d0sGeHe-MaqsGpzVEAOGZI3PFR/view?usp=sharing",   // S5 EP 16
+      "https://drive.google.com/file/d/1VtPRFH3xxlExu0MkOEi7-rYiNpNoBnCw/view?usp=drive_link",   // S5 EP 17
+      "https://drive.google.com/file/d/1pg9mkJMWTyaCNigo1QNDHYR1UtaNL5Ju/view?usp=sharing",   // S5 EP 18
+      "https://drive.google.com/file/d/1uGh1sI4aQH3UGB_koRaoFwKE5jCQYxQb/view?usp=drive_link",   // S5 EP 19
+      "https://drive.google.com/file/d/12sM9gpw-_LMroRzhUyTkFQaDc6lMizYh/view?usp=drive_link",   // S5 EP 20
+      "https://drive.google.com/file/d/1zcyeJZV0HJxrdgXfsXnEmXDQwr0h7g9K/view?usp=sharing",   // S5 EP 21
+      "https://drive.google.com/file/d/1Bb8MWAPAQEoR0QniFhsUoqOkUZwesCso/view?usp=drive_link",   // S5 EP 22
     ]},
 
     { name: "Season 6", episodes: [
-      "",   // S6 EP 1
-      "",   // S6 EP 2
-      "",   // S6 EP 3
-      "",   // S6 EP 4
-      "",   // S6 EP 5
-      "",   // S6 EP 6
-      "",   // S6 EP 7
-      "",   // S6 EP 8
-      "",   // S6 EP 9
-      "",   // S6 EP 10
-      "",   // S6 EP 11
-      "",   // S6 EP 12
-      "",   // S6 EP 13
-      "",   // S6 EP 14
-      "",   // S6 EP 15
-      "",   // S6 EP 16
-      "",   // S6 EP 17
-      "",   // S6 EP 18
-      "",   // S6 EP 19
-      "",   // S6 EP 20
-      "",   // S6 EP 21
-      "",   // S6 EP 22
+      "https://drive.google.com/file/d/15t7NQj8zSB8ZrVH7VUwqBMhcaGVgRt-H/view?usp=sharing",   // S6 EP 1
+      "https://drive.google.com/file/d/1QQu0FCK4jfdqMD5umc9eqm8gF9gEwIuh/view?usp=drive_link",   // S6 EP 2
+      "https://drive.google.com/file/d/179HrYe50p4iqSpg2QIQ9LCLgEsoseN8M/view?usp=sharing",   // S6 EP 3
+      "https://drive.google.com/file/d/1utQauF-n_hoLx2xig0EMNLS0mOfPGv7X/view?usp=sharing",   // S6 EP 4
+      "https://drive.google.com/file/d/14AwjrZ85fkTfUD1nP9IIzGPYdUfBXOrp/view?usp=sharing",   // S6 EP 5
+      "https://drive.google.com/file/d/1pb5Kin4auuX39z4EpBK5en5w--5S5jC7/view?usp=sharing",   // S6 EP 6
+      "https://drive.google.com/file/d/1xS_ZGF1C3eoMiJz0yZmVTmLxY6PdKsLI/view?usp=sharing",   // S6 EP 7
+      "https://drive.google.com/file/d/1LFAjwfvBCpVsL4HeP64YiSd2hS0lEPlw/view?usp=sharing",   // S6 EP 8
+      "https://drive.google.com/file/d/1RTXEl8JzjxSLQBPHPLGP5AL93nFFf3jM/view?usp=sharing",   // S6 EP 9
+      "https://drive.google.com/file/d/1gWgKlcF-5YqPBkIX3K_RStw38DUBBckn/view?usp=sharing",   // S6 EP 10
+      "https://drive.google.com/file/d/1eg3k6MMyrwhjcIiEE25MBlec_qHIJkgz/view?usp=sharing",   // S6 EP 11
+      "https://drive.google.com/file/d/1cem6UlKqMgmqBvfF6lni95zqduNy7SI6/view?usp=sharing",   // S6 EP 12
+      "https://drive.google.com/file/d/19xsmASYM8Ga3sjX_-3YMEgiGiI6Zmei4/view?usp=sharing",   // S6 EP 13
+      "https://drive.google.com/file/d/1yBl2bLy1DbadaeCIvYEMPLFQow8nylpm/view?usp=sharing",   // S6 EP 14
+      "https://drive.google.com/file/d/1exRJPMwbPiiy3q6os1vTl-pwyWp6weWr/view?usp=sharing",   // S6 EP 15
+      "https://drive.google.com/file/d/1e8qHut4sGQSqhz78d4dVgVKxUZ3brmbj/view?usp=sharing",   // S6 EP 16
+      "https://drive.google.com/file/d/10im07tU6sCYGJ0mVHF0FRt3hefQ4a6MS/view?usp=sharing",   // S6 EP 17
+      "https://drive.google.com/file/d/1rndN3OdzXOy84a0b2rA81HQUtjMmeVzL/view?usp=sharing",   // S6 EP 18
+      "https://drive.google.com/file/d/1yNglL9JkvmZfjHDEe1NoFOICcznW5N8j/view?usp=sharing",   // S6 EP 19
+      "https://drive.google.com/file/d/17GfF98MxWb7RAbRzVtm4akCtRB5vDfwQ/view?usp=sharing",   // S6 EP 20
+      "https://drive.google.com/file/d/1nCgOzIADBN8-SUG1tvcEuF8csW31Kk0x/view?usp=sharing",   // S6 EP 21
+      "https://drive.google.com/file/d/1nN__3F1KrWq9sqfXnpaajzQtpHAQLha-/view?usp=drive_link",   // S6 EP 22
     ]},
 
     { name: "Season 7", episodes: [
-      "",   // S7 EP 1
-      "",   // S7 EP 2
-      "",   // S7 EP 3
-      "",   // S7 EP 4
-      "",   // S7 EP 5
-      "",   // S7 EP 6
-      "",   // S7 EP 7
-      "",   // S7 EP 8
-      "",   // S7 EP 9
-      "",   // S7 EP 10
-      "",   // S7 EP 11
-      "",   // S7 EP 12
-      "",   // S7 EP 13
+      "https://drive.google.com/file/d/1LJSXb9FJa6KBXx2lBisFltjHyCZB96r8/view?usp=sharing",   // S7 EP 1
+      "https://drive.google.com/file/d/1vEXKvJFdsMMLug7LBr-zvqqCxIYLyTpp/view?usp=sharing",   // S7 EP 2
+      "https://drive.google.com/file/d/1tIoAGTC4lKGSiVQlI3prJClF7zrNDeIQ/view?usp=sharing",   // S7 EP 3
+      "https://drive.google.com/file/d/10ExivnpawJKaYgZa6wtpbuPo9-WyAaeC/view?usp=sharing",   // S7 EP 4
+      "https://drive.google.com/file/d/13qlejXFc9EPF7TYDDiQaE76S98vHK8WD/view?usp=sharing",   // S7 EP 5
+      "https://drive.google.com/file/d/1rijkxJsmovCCtFFxup6mIxHlmEM1_wPC/view?usp=sharing",   // S7 EP 6
+      "https://drive.google.com/file/d/1blyHNYW39c6GXKJ5lPPqiBwo8mo18Uu_/view?usp=sharing",   // S7 EP 7
+      "https://drive.google.com/file/d/1aF8J1djP6A9hXnnTJbItIaUsKskOIRrC/view?usp=sharing",   // S7 EP 8
+      "https://drive.google.com/file/d/1MRrXNngUFnRJ20h9uECChIWxhv3X-zIl/view?usp=sharing",   // S7 EP 9
+      "https://drive.google.com/file/d/1jOVZUH0W6DkFghSLMvLomrNXRBXeJWJ2/view?usp=sharing",   // S7 EP 10
+      "https://drive.google.com/file/d/1kRecdYhCV_BImJy2DeidU_0OhTdj9Ryr/view?usp=sharing",   // S7 EP 11
+      "https://drive.google.com/file/d/10rvanmwZtFMKMdHvbhi7ds_MsO9nYTpw/view?usp=sharing",   // S7 EP 12
+      "https://drive.google.com/file/d/1kDh5FrvSML0J5mWe55MwTQdirM_dVDda/view?usp=sharing",   // S7 EP 13
     ]}
   ],
 
@@ -8410,6 +8419,119 @@ trailers: [
     { name: "Peter Dinklage",      role: "Casca Highbottom",         img: peterdinklage },
     { name: "Josh Andrés Rivera",  role: "Sejanus Plinth",           img: joshandresrivera },
     { name: "Viola Davis",         role: "Dr. Volumnia Gaul",        img: violadavis }
+  ]
+},
+
+theblackphone: {
+  title: "The Black Phone",
+  director: "Scott Derrickson",
+  genres: ["Horror", "Thriller"],
+  pills: ["2021", "1H 43M", "IMDb 6.9", "R"],
+  overview:
+    "After being abducted by a masked killer and locked in a soundproof basement, a 13-year-old boy starts receiving calls on a disconnected phone from the killer's previous victims.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1j70OHeIW07xYrr-xLY3PalktufMbhIsn/view?usp=sharing",
+
+  accent: "190, 30, 36",
+  theme: {
+    buttonColor: "#b0202a",
+    buttonGlow: "rgba(204, 32, 40, 0.55)",
+    lineColor: "#d8cdb0",
+    backHover: "#b0202a",
+    castHover: "#d8cdb0",
+    cardHover: "#d8cdb0",
+    playHover: "#cc2e38",
+    cautionColor: "#e6dcc0",
+    textColor: "#f2ece4",
+    castRoleColor: "#a39688",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(5, 3, 3, 0.96) 0%, rgba(5, 3, 3, 0.5) 40%, transparent 66%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(176, 32, 42, 0.24) 0%, transparent 55%), linear-gradient(160deg, #34100f 0%, #070303 100%)",
+    castBackground: "linear-gradient(180deg, #070303 0%, #1a0b0a 100%)",
+    reviewsBackground: "linear-gradient(180deg, #1a0b0a 0%, #341410 55%, #4a1418 100%)"
+  },
+
+  hero: "the_black_phone.jpg",
+  poster: "the_black_phone_poster.jpg",
+
+trailers: [
+    {
+        id: "3eGP6im8AZA",
+        alt: "Official Trailer - Universal Pictures",
+        thumb: "https://img.youtube.com/vi/3eGP6im8AZA/hqdefault.jpg"
+    },
+    {
+        id: "RrgBwj3hKFg",
+        alt: "Official Trailer - Universal Pictures Australia",
+        thumb: "https://img.youtube.com/vi/RrgBwj3hKFg/hqdefault.jpg"
+    }
+],
+  cast: [
+    { name: "Mason Thames",      role: "Finney Shaw",       img: masonthames },
+    { name: "Madeleine McGraw",  role: "Gwen Shaw",         img: madeleinemcgraw },
+    { name: "Ethan Hawke",       role: "The Grabber",       img: ethanhawke },
+    { name: "Jeremy Davies",     role: "Terrence",          img: jeremydavies },
+    { name: "James Ransone",     role: "Max",               img: jamesransone },
+    { name: "E. Roger Mitchell", role: "Detective Wright",  img: erogermitchell },
+    { name: "Miguel Mora",       role: "Robin Arellano",    img: miguelmora }
+  ]
+},
+
+blackphone2: {
+  title: "Black Phone 2",
+  director: "Scott Derrickson",
+  genres: ["Horror", "Mystery", "Thriller"],
+  pills: ["2025", "1H 54M", "IMDb —", "R"],
+  overview:
+    "Four years after the first film, Finn struggles with trauma while his sister Gwen is haunted by visions of murdered boys at a remote winter camp. As the two travel there to learn why, they discover that the dead Grabber's influence has returned.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1Big8mvw1CATHTJ--9Xn9F9ZmPXCWh65t/view?usp=sharing",
+
+  accent: "120, 160, 190",
+  theme: {
+    buttonColor: "#5a8ab0",
+    buttonGlow: "rgba(100, 150, 190, 0.5)",
+    lineColor: "#b4d0e4",
+    backHover: "#b0202a",
+    castHover: "#b4d0e4",
+    cardHover: "#b4d0e4",
+    playHover: "#7aa6c8",
+    cautionColor: "#cfe2f0",
+    textColor: "#eef4f8",
+    castRoleColor: "#8fa2b2",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(6, 12, 20, 0.96) 0%, rgba(6, 12, 20, 0.58) 44%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(176, 32, 42, 0.18) 0%, transparent 55%), linear-gradient(160deg, #1e3a52 0%, #060c14 100%)",
+    castBackground: "linear-gradient(180deg, #060c14 0%, #0e1c2c 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0e1c2c 0%, #1e3a52 60%, #3a1a24 100%)"
+  },
+
+  hero: "black_phone_2.jpg",
+  poster: "black_phone_2_poster.jpg",
+
+trailers: [
+    {
+        id: "v0kqkRZHqk4",
+        alt: "Official Trailer - Universal Pictures",
+        thumb: "https://img.youtube.com/vi/v0kqkRZHqk4/hqdefault.jpg"
+    },
+    {
+        id: "DdR-gzFZoDk",
+        alt: "Official Trailer 2 - Universal Pictures",
+        thumb: "https://img.youtube.com/vi/DdR-gzFZoDk/hqdefault.jpg"
+    }
+],
+  cast: [
+    { name: "Mason Thames",     role: "Finney Shaw",   img: masonthames },
+    { name: "Madeleine McGraw", role: "Gwen Shaw",     img: madeleinemcgraw },
+    { name: "Ethan Hawke",      role: "The Grabber",   img: ethanhawke },
+    { name: "Jeremy Davies",    role: "Terrence",      img: jeremydavies },
+    { name: "Demián Bichir",    role: "Mando",         img: demianbichir },
+    { name: "Miguel Mora",      role: "Ernesto",       img: miguelmora },
+    { name: "Arianna Rivas",    role: "Mustang",       img: ariannarivas },
+    { name: "Anna Lore",        role: "Hope",          img: annalore }
   ]
 },
 }
