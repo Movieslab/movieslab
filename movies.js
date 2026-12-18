@@ -919,7 +919,26 @@ const yoshitsugumatsuoka = "https://tse1.mm.bing.net/th?q=Yoshitsugu+Matsuoka+vo
 // The Garden of Words
 const kanahanazawa            = "https://tse1.mm.bing.net/th?q=Kana+Hanazawa+voice+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
 const fumihirano              = "https://tse1.mm.bing.net/th?q=Fumi+Hirano+voice+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+// Drifting Home
+const mutsumitamura           = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl5xw6ErC1_R2Eydz2m9VTV1U11NzlqU1aB-Slhv16KA&s=10";
+const asamiseto               = "https://www.crank-in.net/img/db/232085065105568_1200.jpg";
+const ayumumurase             = "https://livedoor.blogimg.jp/gorizawa77/imgs/6/5/65b53c7c.png";
+const daikiyamashita          = "https://newscast.jp/attachments/tvJn6uTn53DgrAWP8HDw.png";
+const yumikokobayashi         = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXK4ztod1ttwHf7Y21_vZCKTD1YqfQxXAMMWZNjEh3YA&s=10";
+const inoriminase             = "https://ogre.natalie.mu/media/pp/static/music/minaseinori/photo02.jpg";
 
+// Nightcrawler
+const reneerusso              = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqzZbMAyLLBtFMzGXip9Wrfk6NkNPc26klqaZl7-y9hyDnX3JULRNx6ETUGziySfZIDRKqakZEWHbgJtm0bJeVRuQbRJZghYX67B0e71qZMg&s=10";
+const rizahmed                = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTus3QWw-9AypKl393It-mSOTENdGPAkbBacZhyYzMEow&s=10";
+const billpaxton              = "https://cdn.arageek.com/magazine/2018/05/primary_Bill-Paxton-2017.jpg";
+const anncusack               = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ_4stGbMMgHYT1qYwLkVZneOEvAwnqMl0k-s9Fqs8MA&s=10";
+const kevinrahm               = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrwJipfbZycs_iMy0XyNUgyKvMO2BpgaabqAJDrYG0Hw&s=10";
+const michaelhyatt            = "https://www.tvinsider.com/wp-content/uploads/2023/01/snowfall-tca-michael-hyatt-scaled.jpg";
+
+// Look Back
+const yuumikawai              = "https://image.cine21.com/resize/cine21/movie/2026/0106/15_19_56__695ca98cc1849%5BW680-%5D.jpg";
+const mizukiyoshida           = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7vLcKizYEvkopsS4uTmTO_UQaOm7baEx4UBsGvIN_7Nvt16e054HBIEVIHuPZAd-07yoLTbzAn2cr6RoLsOzyO12qjSImrXj7BUmvEknK&s=10";
+const yoichirosaito           = "https://www.ycam.jp/asset/image/profile/yoichiro-saito.jpg";
 // A Whisker Away
 const miraishida              = "https://tse1.mm.bing.net/th?q=Mira+Shida+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
 const koichiyamadera          = "https://tse1.mm.bing.net/th?q=Koichi+Yamadera+voice+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
@@ -1056,8 +1075,49 @@ const joshandresrivera        = "https://tse1.mm.bing.net/th?q=Josh+Andres+River
 
 
 
+// Clayface
+const tomrhysharries          = "https://ntvb.tmsimg.com/assets/assets/790509_v9_bb.jpg";
+const naomiackie              = "https://static.filmin.es/images/es/actor/24640/3/card_4_3.webp";
+const eddiemarsan             = "https://i.guim.co.uk/img/media/3672c4b2e49e4e24148ec4bd51acc0d096fed52b/129_503_5811_3483/master/5811.jpg?auto=format&fit=crop&height=1200&quality=85&s=94bc9dd967c13acd56bedf28287ad12c&width=1200";
+const daviddencik             = "https://images.aftonbladet-cdn.se/v2/images/797a7a51-2af2-424a-a07a-111ff0929dfd?fit=crop&format=auto&h=1264&q=50&s=130ce24d93fefb351f400c2c71c128349cf2b803&w=1900";
+const joanaribeiro            = "https://ilarge.lisimg.com/image/19307268/971full-joana-ribeiro.jpg";
 
 
+// Kiki's Delivery Service
+const minamitakayama          = "https://is1-ssl.mzstatic.com/image/thumb/bXEjvEnJwV61kLVz1Erm5Q/1200x675mf.jpg";
+const reisakuma               = "https://img2.animatetimes.com/2022/04/407a24f18ece5c0d41ae95a8325b110f66cc28774b63b7_89237064_37cb56046f23493e87841bd7f0e7dc652db958a0.jpg";
+const kappeiyamaguchi         = "https://bucchigiri.jp/assets/img/cast/cast_7.jpg";
+const keikotoda               = "https://img2.animatetimes.com/2021/06/60dab02b3957c_f6c09ea074d6c02b930c027b49e2cffd.jpg";
+const miekonobusawa           = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT4SJWvChh_OmqAuiVTw5mN0bvZNga48WXFR2BjQoCfA&s=10";
+const harukokato              = "https://stat.ameba.jp/user_images/20210408/15/irusutyuu/2b/5f/j/o0480047914923173417.jpg";
+
+// 5 Centimeters per Second
+const kenjimizuhashi          = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlRmi0anHpEy5K2cU-Zwx1ZUYIHmubATvb19XgxRGpyNR8wGWX5kV7zwhwLHDbVuy2ihVLKVsAYAbE0J3pfptGC6mFDM5OQSvBmiMKPO_kqw&s=10";
+const yoshimikondo            = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR9Jl48zh0oyBkj665W5ca3lRV3mJJDQhAnMJbNEQYGQ&s=10";
+const satomihanamura          = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEWuaGVrBXoDa7jh-id37IhHFNRJjQ1-G3HCLFdylP0hIlJh8frQXuZieFlNee82CBPgPpvgElmwVov25D_LC-644_54UUybFvKrPVPzZ1&s=10";
+const ayakaonoue              = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7pv6Yz8WiRndpvIyk-Fhk_1KTuhvrOPE9kKe3NhuKLA&s=10";
+
+// Grave of the Fireflies
+const tsutomutatsumi          = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK3FLdAgSc7BcMvcAhikG0YbbaiK-GVshLra4sB-VAaA&s=10";
+const ayanoshiraishi          = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC3bC3d41P06n3tgdLMXQx7PoUT4o5YaX6xWtZEIKi9Q&s=10";
+const yoshikoshinohara        = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3DaUbEvmLLI_8qaK6ZOSkUqfgvOZT-Jk-RlXUKSKb-uUzAvFRd6AwuzbgZeU0R9D9Dtzj65LcleCtYcQxPewl0-rE32kTRiQf3AzFPgOI&s=10";
+const akemiyamaguchi          = "https://www.animenewsnetwork.com/images/encyc/P1704-1935687556.1579304496.jpg";
+
+// The Tunnel to Summer, the Exit of Goodbyes
+const ojisuzuka               = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR45Yxy9Ry5iG8gK3gv-6YLeoMk9gKgj8qivz4qwWgy8A&s=10";
+const marieiitoyo             = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9KdcFS54VRtK4lvEMwFCnKwY_tsZndF_NclntiGrwGA&s=10";
+const tasukuhatanaka          = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHulco7HMRna9_N9PWAbCt30QnAxJvRj4PzUuoPGvCSw&s=10";
+const arisakomiya             = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX29VTtlE0DHcCERr1O7stC2Y52zqzJDm_M-QHJ3T8xw&s=10";
+const harukaterui             = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs19RY37k2g6CjIn8vpT2s7RRbeqdouSMT_HP7DqgReg&s=10";
+const rikiyakoyama            = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7XQ4F-LJC2BjfAqQFe4ZOrmKsrQ99EG24h7PKj8B26Q&s=10";
+const seirankobayashi         = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIns8KP1O31_gfqVfP1dtHgovaKzs31VLh6AnYTCfnrg&s";
+
+// The Girl Who Leapt Through Time
+const riisanaka               = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaG31_-xjD0iMdXU_gy4XwPkplWA8zGGDkrl9dNcQtjaa6jJYTW8VRqjINGuCW5EtPTkoRYJ_fdy9do8t20XLZ6psPuJM_W_HHyNZV5PeDrQ&s=10";
+const takuyaishida            = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW2cwVzNPk9rFU5q4LLO9QCUlu01w-FEkduQxdAuU7WQ&s";
+const mitsutakaitakura        = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvU__FUjDbErHHwwRd6e96mUxtED1RFjIY6rXEQS-RlYZ82NAEDVntXATKabaXR66ERSyO2VgdjyUZRmx09u1gsimh6WM_iYLw5ZZv0tFk&s=10";
+const ayamikakiya             = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZat9P_6-nFRM7NcUbBujiJKlIn1ekNddS8SKTfy0h_ope8djO43MhocekM3ctwAmaOg8Nkt9tWrJ_KasHH4u2RzZVg8b38JKarC9QISC9&s=10";
+const sachiehara              = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5fiSLXbpztTDgmgxFIyD2X0WFWUKARBoM-Pe5lpXrJQ&s=10";
 
 
 
@@ -7617,7 +7677,7 @@ asilentvoice: {
   pills: ["2016", "2H 10M", "IMDb 8.1", "PG"],
   overview:
     "A young man is ostracized by his classmates after he bullies a deaf girl to the point where she moves away. Years later, he sets off on a path for redemption.",
-  language: "Dual Audio (English, Hindi)",
+  language: "Dual Audio (English, japanese)",
   caution: "Dual Audio is available when you download the movie",
   watchLink: "https://drive.google.com/file/d/1AlDjOqSIZzlbtDz5bWRLpqBzG5-1c0S1/view?usp=sharing",
 
@@ -7672,7 +7732,7 @@ trailers: [
 suzume: {
   title: "Suzume",
   director: "Makoto Shinkai",
-  genres: ["Animation", "Adventure", "Drama", "Fantasy", "Anime"],
+  genres: ["", "Adventure", "Drama", "Fantasy", "Anime"],
   pills: ["2022", "2H 2M", "IMDb 7.6", "PG"],
   overview:
     "A 17-year-old girl named Suzume helps a mysterious young man close doors from the other side that are releasing disasters all over Japan.",
@@ -8452,8 +8512,8 @@ theblackphone: {
     reviewsBackground: "linear-gradient(180deg, #1a0b0a 0%, #341410 55%, #4a1418 100%)"
   },
 
-  hero: "the_black_phone.jpg",
-  poster: "the_black_phone_poster.jpg",
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596650/1260807_lci6ce.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596645/The_Black_Phone_2021_knxmvx.jpg",
 
 trailers: [
     {
@@ -8508,8 +8568,8 @@ blackphone2: {
     reviewsBackground: "linear-gradient(180deg, #0e1c2c 0%, #1e3a52 60%, #3a1a24 100%)"
   },
 
-  hero: "black_phone_2.jpg",
-  poster: "black_phone_2_poster.jpg",
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596646/the-grabber-black-3840x2160-23026_nufvyw.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596651/820218150932497872_wslvz5.jpg",
 
 trailers: [
     {
@@ -8534,4 +8594,595 @@ trailers: [
     { name: "Anna Lore",        role: "Hope",          img: annalore }
   ]
 },
+
+driftinghome: {
+  title: "Drifting Home",
+  director: "Hiroyasu Ishida",
+  genres: ["Animation", "Adventure", "Fantasy"],
+  pills: ["2022", "1H 59M", "IMDb 6.3", "PG"],
+  overview:
+    "Childhood friends Kosuke and Natsume, along with their classmates, explore a housing complex that is about to be demolished. When heavy rain falls, the whole complex suddenly drifts away into an endless ocean, and the children must survive and find a way home.",
+  language: "Dual Audio (English, japanese)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/17Yi9M4KpwlufeFPecjpizgXr1pkOGKXO/view?usp=sharing",
+
+  accent: "40, 150, 200",
+  theme: {
+    buttonColor: "#1f94c8",
+    buttonGlow: "rgba(40, 160, 210, 0.5)",
+    lineColor: "#8fdcf0",
+    backHover: "#1f94c8",
+    castHover: "#8fdcf0",
+    cardHover: "#8fdcf0",
+    playHover: "#3fb0e0",
+    cautionColor: "#bfeaf6",
+    textColor: "#eef9fd",
+    castRoleColor: "#8db4c4",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(4, 18, 32, 0.97) 0%, rgba(4, 18, 32, 0.62) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(60, 190, 210, 0.2) 0%, transparent 55%), linear-gradient(160deg, #0c3a56 0%, #04121f 100%)",
+    castBackground: "linear-gradient(180deg, #04121f 0%, #09263a 100%)",
+    reviewsBackground: "linear-gradient(180deg, #09263a 0%, #0c3f5c 60%, #0f5266 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596633/wp11452509-drifting-home-wallpapers_b5h27m.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596632/Drifting_Home_Netflix_q8nnyp.jpg",
+trailers: [
+  { id: "BSE2KGU5png", alt: "Official Trailer", thumb: "https://img.youtube.com/vi/BSE2KGU5png/hqdefault.jpg" },
+  { id: "nZ3SUUtymJw", alt: "Official Teaser 2", thumb: "https://img.youtube.com/vi/nZ3SUUtymJw/hqdefault.jpg" },
+  { id: "6uTVY5E7JYM", alt: "Official Teaser 3", thumb: "https://img.youtube.com/vi/6uTVY5E7JYM/hqdefault.jpg" }
+],
+
+
+  cast: [
+    { name: "Mutsumi Tamura",  role: "Kosuke Kumagai (voice)",   img: mutsumitamura },
+    { name: "Asami Seto",      role: "Natsume Tonai (voice)",    img: asamiseto },
+    { name: "Ayumu Murase",    role: "Noppo (voice)",            img: ayumumurase },
+    { name: "Daiki Yamashita", role: "Yuzuru Tachibana (voice)", img: daikiyamashita },
+    { name: "Yumiko Kobayashi",role: "Taishi Koiwai (voice)",    img: yumikokobayashi },
+    { name: "Inori Minase",    role: "Reina Hama (voice)",       img: inoriminase },
+    { name: "Kana Hanazawa",   role: "Shuri Ando (voice)",       img: kanahanazawa }
+  ]
+},
+
+nightcrawler: {
+  title: "Nightcrawler",
+  director: "Dan Gilroy",
+  genres: ["Crime", "Drama", "Thriller"],
+  pills: ["2014", "1H 57M", "IMDb 7.8", "R"],
+  overview:
+    "Lou Bloom, a driven and sociopathic young man desperate for work, discovers the world of L.A. crime journalism. He starts filming car crashes and violent crimes for a local news station, and soon crosses every line to get the most shocking footage.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1QUIHUr8EjSP0cnIcors-ddYfjDjlFu26/view?usp=sharing",
+
+  accent: "212, 224, 74",
+  theme: {
+    buttonColor: "#d4e04a",
+    buttonTextColor: "#111111",
+    buttonGlow: "rgba(212, 224, 74, 0.45)",
+    lineColor: "#d4e04a",
+    backHover: "#d4e04a",
+    castHover: "#d4e04a",
+    cardHover: "#d4e04a",
+    playHover: "#e6f066",
+    cautionColor: "#e6ee9a",
+    textColor: "#eef0e4",
+    castRoleColor: "#98a082",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(6, 9, 5, 0.97) 0%, rgba(6, 9, 5, 0.55) 42%, transparent 68%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(212, 224, 74, 0.14) 0%, transparent 55%), linear-gradient(160deg, #1d2410 0%, #060905 100%)",
+    castBackground: "linear-gradient(180deg, #060905 0%, #11170a 100%)",
+    reviewsBackground: "linear-gradient(180deg, #11170a 0%, #222c10 60%, #343f12 100%)"
+  },
+
+  hero: "nightcrawler.jpg",
+  poster: "nightcrawler_poster.jpg",
+
+trailers: [
+  { id: "VPDErRzsl-0", alt: "Official Trailer", thumb: "https://img.youtube.com/vi/VPDErRzsl-0/hqdefault.jpg" },
+  { id: "w0euFxD7zHc", alt: "Official Trailer 2", thumb: "https://img.youtube.com/vi/w0euFxD7zHc/hqdefault.jpg" },
+  { id: "1lEdwqwOttg", alt: "Official Teaser", thumb: "https://img.youtube.com/vi/1lEdwqwOttg/hqdefault.jpg" }
+],
+
+
+  cast: [
+    { name: "Jake Gyllenhaal", role: "Louis Bloom",    img: jakegyllenhaal },
+    { name: "Rene Russo",      role: "Nina Romina",    img: reneerusso },
+    { name: "Riz Ahmed",       role: "Rick",           img: rizahmed },
+    { name: "Bill Paxton",     role: "Joe Loder",      img: billpaxton },
+    { name: "Ann Cusack",      role: "Jean Cusack",    img: anncusack },
+    { name: "Kevin Rahm",      role: "Frank Kruse",    img: kevinrahm },
+    { name: "Michael Hyatt",   role: "Linda",          img: michaelhyatt }
+  ]
+},
+
+lookback: {
+  title: "Look Back",
+  director: "Kiyotaka Oshiyama",
+  genres: ["Animation", "Drama"],
+  pills: ["2024", "58M", "IMDb —", "NR"],
+  overview:
+    "Fujino, a confident fourth-grader whose manga strip is the star of her school newspaper, is shaken when a shy classmate, Kyomoto, submits a far more skilled strip. What starts as jealousy grows into an unlikely partnership built on their shared love of drawing.",
+  language: "Dual Audio (English, japanese)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1qcxn6nLZgDUZTTmpHT3zRnfhULz7hEcK/view?usp=sharing",
+
+  accent: "232, 148, 74",
+  theme: {
+    buttonColor: "#d9833f",
+    buttonTextColor: "#111111",
+    buttonGlow: "rgba(232, 148, 74, 0.45)",
+    lineColor: "#f0c89a",
+    backHover: "#d9638f",
+    castHover: "#f0c89a",
+    cardHover: "#f0c89a",
+    playHover: "#ee9a52",
+    cautionColor: "#f6dcc0",
+    textColor: "#f6efe8",
+    castRoleColor: "#b0a095",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(20, 15, 13, 0.97) 0%, rgba(20, 15, 13, 0.55) 40%, transparent 66%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(217, 99, 143, 0.16) 0%, transparent 55%), linear-gradient(160deg, #3a2a22 0%, #14100d 100%)",
+    castBackground: "linear-gradient(180deg, #14100d 0%, #251c17 100%)",
+    reviewsBackground: "linear-gradient(180deg, #251c17 0%, #3c2a20 60%, #4a2c26 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596637/1382259_m69xfx.png",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596644/zybN4eUlqhnNeblI1cqjs97JhvO_icybvf.jpg",
+
+trailers: [
+  { id: "gH6zVJVHEaM", alt: "Official Japanese Trailer", thumb: "https://img.youtube.com/vi/gH6zVJVHEaM/hqdefault.jpg" },
+  { id: "jIY8hc7n-tQ", alt: "Official Trailer 1", thumb: "https://img.youtube.com/vi/jIY8hc7n-tQ/hqdefault.jpg" },
+  { id: "X2aE3DtSO98", alt: "Official Trailer 2", thumb: "https://img.youtube.com/vi/X2aE3DtSO98/hqdefault.jpg" }
+],
+
+  cast: [
+    { name: "Yuumi Kawai",      role: "Fujino (voice)",          img: yuumikawai },
+    { name: "Mizuki Yoshida",   role: "Kyomoto (voice)",         img: mizukiyoshida },
+    { name: "Yoichiro Saito",   role: "Homeroom Teacher (voice)", img: yoichirosaito }
+  ]
+},
+
+kikisdeliveryservice: {
+  title: "Kiki's Delivery Service",
+  director: "Hayao Miyazaki",
+  genres: ["Animation", "Fantasy", "Family"],
+  pills: ["1989", "1H 43M", "IMDb 7.8", "G"],
+  overview:
+    "A young witch, on her mandatory year of independent life, finds it hard to fit into a new seaside town while she supports herself by running an air courier service with her talking black cat, Jiji.",
+  language: "Dual Audio (English, japanese)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1n2eHzLdUAEsHkXfrjexmDvPcXYXUB89d/view?usp=sharing",
+
+  accent: "210, 58, 42",
+  theme: {
+    buttonColor: "#d23a2a",
+    buttonGlow: "rgba(214, 62, 44, 0.5)",
+    lineColor: "#e8b878",
+    backHover: "#d23a2a",
+    castHover: "#e8b878",
+    cardHover: "#e8b878",
+    playHover: "#e65240",
+    cautionColor: "#f2d4a4",
+    textColor: "#f8efe4",
+    castRoleColor: "#b09a82",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(22, 12, 7, 0.97) 0%, rgba(22, 12, 7, 0.6) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(210, 58, 42, 0.2) 0%, transparent 55%), linear-gradient(160deg, #4a2812 0%, #160c06 100%)",
+    castBackground: "linear-gradient(180deg, #160c06 0%, #2a170b 100%)",
+    reviewsBackground: "linear-gradient(180deg, #2a170b 0%, #4a2812 60%, #5a2c18 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596625/805913_qst3ui.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596625/Kiki_s_Delivery_Service_1989_leihwy.jpg",
+
+trailers: [
+  { id: "t6-fT0hjTvc", alt: "Official English Trailer", thumb: "https://img.youtube.com/vi/t6-fT0hjTvc/hqdefault.jpg" },
+  { id: "4bG17OYs-GA", alt: "Official Trailer", thumb: "https://img.youtube.com/vi/4bG17OYs-GA/hqdefault.jpg" },
+  { id: "96xQH-wpqf8", alt: "Japanese Trailer", thumb: "https://img.youtube.com/vi/96xQH-wpqf8/hqdefault.jpg" }
+],
+
+  cast: [
+    { name: "Minami Takayama", role: "Kiki / Ursula (voice)",   img: minamitakayama },
+    { name: "Rei Sakuma",      role: "Jiji (voice)",            img: reisakuma },
+    { name: "Kappei Yamaguchi",role: "Tombo (voice)",           img: kappeiyamaguchi },
+    { name: "Keiko Toda",      role: "Osono (voice)",           img: keikotoda },
+    { name: "Mieko Nobusawa",  role: "Kokiri (voice)",          img: miekonobusawa },
+    { name: "Koichi Yamadera", role: "Fukuo (voice)",           img: koichiyamadera },
+    { name: "Haruko Kato",     role: "Madame (voice)",          img: harukokato }
+  ]
+},
+
+fivecentimeterspersecond: {
+  title: "5 Centimeters per Second",
+  director: "Makoto Shinkai",
+  genres: ["Animation", "Drama", "Romance"],
+  pills: ["2007", "1H 3M", "IMDb 7.5", "NR"],
+  overview:
+    "A story told in three parts about Takaki Toono and Akari Shinohara, childhood friends who are separated by distance and time. As the years pass, their lives and feelings drift apart in ways neither of them can stop.",
+  language: "Dual Audio (English, japanese)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1w6CmaSrg7fWU3dKQbRBnJUS3nMdgHTQz/view?usp=sharing",
+
+  accent: "214, 120, 180",
+  theme: {
+    buttonColor: "#c46aa8",
+    buttonGlow: "rgba(204, 110, 172, 0.5)",
+    lineColor: "#f0b4d8",
+    backHover: "#c46aa8",
+    castHover: "#f0b4d8",
+    cardHover: "#f0b4d8",
+    playHover: "#d884bc",
+    cautionColor: "#f6cfe6",
+    textColor: "#f6eefa",
+    castRoleColor: "#a794b8",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(10, 10, 32, 0.97) 0%, rgba(10, 10, 32, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(214, 120, 180, 0.2) 0%, transparent 55%), linear-gradient(160deg, #26204e 0%, #090920 100%)",
+    castBackground: "linear-gradient(180deg, #090920 0%, #15133a 100%)",
+    reviewsBackground: "linear-gradient(180deg, #15133a 0%, #2a2058 60%, #46245c 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596626/804299_ijxbwp.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596626/5_Centimeters_Per_Second_ivnqv1.jpg",
+
+  trailers: [
+    { id: "", alt: "Official Trailer", thumb: "" },
+    { id: "", alt: "Trailer Clip 2",   thumb: "" },
+    { id: "", alt: "Trailer Clip 3",   thumb: "" }
+  ],
+
+  cast: [
+    { name: "Kenji Mizuhashi", role: "Takaki Toono (voice)",     img: kenjimizuhashi },
+    { name: "Yoshimi Kondo",   role: "Akari Shinohara (voice)",  img: yoshimikondo },
+    { name: "Satomi Hanamura", role: "Kanae Sumida (voice)",     img: satomihanamura },
+    { name: "Ayaka Onoue",     role: "Risa Mizuno (voice)",      img: ayakaonoue }
+  ]
+},
+
+graveofthefireflies: {
+  title: "Grave of the Fireflies",
+  director: "Isao Takahata",
+  genres: ["Animation", "Drama", "War"],
+  pills: ["1988", "1H 29M", "IMDb 8.5", "NR"],
+  overview:
+    "Near the end of World War II, teenager Seita and his little sister Setsuko are left homeless after an air raid destroys their city. They struggle to survive on their own as food runs out and the world around them turns cold.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1ie2IYD0JZyDzqTZqtoeSxfGkVNEuMtSw/view?usp=drive_link",
+
+  accent: "232, 184, 58",
+  theme: {
+    buttonColor: "#e8b83a",
+    buttonTextColor: "#111111",
+    buttonGlow: "rgba(232, 184, 58, 0.45)",
+    lineColor: "#e8c870",
+    backHover: "#c8452a",
+    castHover: "#e8c870",
+    cardHover: "#e8c870",
+    playHover: "#f2c84e",
+    cautionColor: "#f2dc9a",
+    textColor: "#f6efe2",
+    castRoleColor: "#a89878",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(8, 5, 3, 0.96) 0%, rgba(8, 5, 3, 0.5) 38%, transparent 64%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(232, 184, 58, 0.15) 0%, transparent 55%), linear-gradient(160deg, #2c1c0c 0%, #070403 100%)",
+    castBackground: "linear-gradient(180deg, #070403 0%, #150d06 100%)",
+    reviewsBackground: "linear-gradient(180deg, #150d06 0%, #2c1c0c 60%, #3c1e12 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596626/500369_vjx4in.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596624/Grave_of_the_firevlies_gwjv49.jpg",
+
+trailers: [
+  { id: "lhlh7JVcTt8", alt: "Official Netflix Trailer", thumb: "https://img.youtube.com/vi/lhlh7JVcTt8/hqdefault.jpg" },
+  { id: "4vPeTSRd580", alt: "Official Trailer", thumb: "https://img.youtube.com/vi/4vPeTSRd580/hqdefault.jpg" },
+  { id: "", alt: "Trailer Clip 3", thumb: "" }
+],
+
+  cast: [
+    { name: "Tsutomu Tatsumi",   role: "Seita (voice)",      img: tsutomutatsumi },
+    { name: "Ayano Shiraishi",   role: "Setsuko (voice)",    img: ayanoshiraishi },
+    { name: "Yoshiko Shinohara", role: "Mother (voice)",     img: yoshikoshinohara },
+    { name: "Akemi Yamaguchi",   role: "Aunt (voice)",       img: akemiyamaguchi }
+  ]
+},
+
+tunneltosummer: {
+  title: "The Tunnel to Summer, the Exit of Goodbyes",
+  director: "Tomohisa Taguchi",
+  genres: ["Animation", "Fantasy", "Romance"],
+  pills: ["2022", "1H 25M", "IMDb 7.1", "TV-14"],
+  overview:
+    "Kaoru Tono hears a rumor about the Urashima Tunnel, which can grant any wish, but at a price: whoever goes inside loses years of their life. When he enters it to bring back his lost sister, he meets Anzu, a classmate with a wish of her own.",
+  language: "Dual Audio (English, japanese)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1HTyu6UQhQUZmw8TqSkdny78e-fITIVWn/view?usp=sharing",
+
+  accent: "58, 154, 217",
+  theme: {
+    buttonColor: "#3a9ad9",
+    buttonGlow: "rgba(58, 160, 224, 0.5)",
+    lineColor: "#a4d8f4",
+    backHover: "#f0b82a",
+    castHover: "#a4d8f4",
+    cardHover: "#a4d8f4",
+    playHover: "#5cb2ea",
+    cautionColor: "#c8e8f8",
+    textColor: "#eef7fd",
+    castRoleColor: "#8ca8bc",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(5, 14, 28, 0.97) 0%, rgba(5, 14, 28, 0.6) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(240, 184, 42, 0.14) 0%, transparent 55%), linear-gradient(160deg, #123a60 0%, #050e1c 100%)",
+    castBackground: "linear-gradient(180deg, #050e1c 0%, #0b2240 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0b2240 0%, #123a60 60%, #1a4a6a 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596625/wp13392419-the-tunnel-to-summer-the-exit-of-goodbyes-wallpapers_bp9xt5.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596624/Anime_The_tunnel_to_summer_the_exit_of_goodbyes_z335tk.jpg",
+
+  trailers: [
+    { id: "", alt: "Official Trailer", thumb: "" },
+    { id: "", alt: "Trailer Clip 2",   thumb: "" },
+    { id: "", alt: "Trailer Clip 3",   thumb: "" }
+  ],
+
+  cast: [
+    { name: "Oji Suzuka",       role: "Kaoru Tono (voice)",         img: ojisuzuka },
+    { name: "Marie Iitoyo",     role: "Anzu Hanashiro (voice)",     img: marieiitoyo },
+    { name: "Tasuku Hatanaka",  role: "Shohei Kaga (voice)",        img: tasukuhatanaka },
+    { name: "Arisa Komiya",     role: "Koharu Kawasaki (voice)",    img: arisakomiya },
+    { name: "Haruka Terui",     role: "Ms. Hamamoto (voice)",       img: harukaterui },
+    { name: "Rikiya Koyama",    role: "Kaoru's Father (voice)",     img: rikiyakoyama },
+    { name: "Seiran Kobayashi", role: "Karen Tono (voice)",         img: seirankobayashi }
+  ]
+},
+
+girlwholeaptthroughtime: {
+  title: "The Girl Who Leapt Through Time",
+  director: "Mamoru Hosoda",
+  genres: ["Animation", "Sci-Fi", "Romance"],
+  pills: ["2006", "1H 38M", "IMDb 7.8", "NR"],
+  overview:
+    "High-school student Makoto Konno discovers that she can leap backwards through time. She uses her new power for small, everyday fixes, but soon learns that every change has a consequence for the people around her.",
+  language: "Dual Audio (English, japanese)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1HTyu6UQhQUZmw8TqSkdny78e-fITIVWn/view?usp=sharing",
+
+  accent: "58, 111, 224",
+  theme: {
+    buttonColor: "#3a6fe0",
+    buttonGlow: "rgba(60, 116, 232, 0.5)",
+    lineColor: "#a8c8f8",
+    backHover: "#d84a3a",
+    castHover: "#a8c8f8",
+    cardHover: "#a8c8f8",
+    playHover: "#5a8cf0",
+    cautionColor: "#cde0fa",
+    textColor: "#eff5fd",
+    castRoleColor: "#8a9cbc",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(4, 10, 36, 0.97) 0%, rgba(4, 10, 36, 0.66) 46%, transparent 74%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(216, 74, 58, 0.14) 0%, transparent 55%), linear-gradient(160deg, #142a72 0%, #040a24 100%)",
+    castBackground: "linear-gradient(180deg, #040a24 0%, #0a1850 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0a1850 0%, #142a72 60%, #1c3a8a 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596625/wp6303196-the-girl-who-leapt-through-time-wallpapers_wm3jpo.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596625/The_Girl_Who_Leapt_Through_Time_2006_evjaql.jpg",
+
+  trailers: [
+    { id: "", alt: "Official Trailer", thumb: "" },
+    { id: "", alt: "Trailer Clip 2",   thumb: "" },
+    { id: "", alt: "Trailer Clip 3",   thumb: "" }
+  ],
+
+  cast: [
+    { name: "Riisa Naka",        role: "Makoto Konno (voice)",     img: riisanaka },
+    { name: "Takuya Ishida",     role: "Chiaki Mamiya (voice)",    img: takuyaishida },
+    { name: "Mitsutaka Itakura", role: "Kosuke Tsuda (voice)",     img: mitsutakaitakura },
+    { name: "Ayami Kakiya",      role: "Kaho Fujitani (voice)",    img: ayamikakiya },
+    { name: "Sachie Hara",       role: "Aunt Witch (voice)",       img: sachiehara }
+  ]
+},
+clayface: {
+  title: "Clayface",
+  director: "James Watkins",
+  genres: ["Horror", "Sci-Fi", "Thriller"],
+  pills: ["2026", "1H 47M", "IMDb —", "R"],
+  overview:
+    "Matt Hagen, a rising actor, is attacked and left with facial wounds that surgeons can't fix. When an untested treatment from a disgraced scientist gives him the power to take on other people's shapes, his rage turns murderous as he hunts down those who wronged him.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1AKRhYA0TXFDyUJtQrooOD3VIRxm1TU1k/view?usp=sharing",
+
+  accent: "212, 40, 28",
+  theme: {
+    buttonColor: "#d4281c",
+    buttonGlow: "rgba(224, 40, 28, 0.55)",
+    lineColor: "#c88050",
+    backHover: "#d4281c",
+    castHover: "#c88050",
+    cardHover: "#c88050",
+    playHover: "#ec3a2c",
+    cautionColor: "#e8b088",
+    textColor: "#f4ece6",
+    castRoleColor: "#a69086",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(6, 3, 2, 0.96) 0%, rgba(6, 3, 2, 0.5) 40%, transparent 66%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(212, 40, 28, 0.24) 0%, transparent 55%), linear-gradient(160deg, #3a1a12 0%, #080403 100%)",
+    castBackground: "linear-gradient(180deg, #080403 0%, #1e0e0a 100%)",
+    reviewsBackground: "linear-gradient(180deg, #1e0e0a 0%, #3c1a12 55%, #5a1410 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596893/lwT6XGGLAnCOnsCtZTVrNZJUIee_t7nfim.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596891/mIOZxUUdbRaxrbSfA8PdehlX4Jb_ggta6j.jpg",
+
+
+trailers: [
+  { id: "OGO4Mqvo3jI", alt: "Official Trailer", thumb: "https://img.youtube.com/vi/OGO4Mqvo3jI/hqdefault.jpg" },
+  { id: "QGNIlac1Ztw", alt: "Official Trailer 2", thumb: "https://img.youtube.com/vi/QGNIlac1Ztw/hqdefault.jpg" },
+  { id: "KCR-rz0YfD4", alt: "Official Teaser", thumb: "https://img.youtube.com/vi/KCR-rz0YfD4/hqdefault.jpg" }
+],
+  cast: [
+    { name: "Tom Rhys Harries", role: "Matt Hagen / Clayface",     img: tomrhysharries },
+    { name: "Naomi Ackie",      role: "Dr. Caitlyn Corr",          img: naomiackie },
+    { name: "Max Minghella",    role: "Det. John Borrelli",        img: maxminghella },
+    { name: "Eddie Marsan",     role: "Frank Fitzpatrick",         img: eddiemarsan },
+    { name: "David Dencik",     role: "Markos Szabo",              img: daviddencik },
+    { name: "Joana Ribeiro",    role: "Mia Torrez",                img: joanaribeiro }
+  ]
+},
+
+// wishdragon: {
+//   title: "Wish Dragon",
+//   director: "Chris Appelhans",
+//   genres: ["Animation", "Adventure", "Comedy"],
+//   pills: ["2021", "1H 39M", "IMDb 7.2", "PG"],
+//   overview:
+//     "Determined teen Din longs to reconnect with his childhood best friend, Li Na. When he meets Long, a cynical but all-powerful wish-granting dragon, he gets three wishes, and learns that real happiness isn't found in wealth.",
+//   language: "Dual Audio (English, japanese)",
+//   caution: "Dual Audio is available when you download the movie",
+//   watchLink: "https://drive.google.com/file/d/1TDh5S9OMebkxu7bra8TE-dklrXiYKvZ-/view?usp=sharing",
+
+//   accent: "232, 48, 128",
+//   theme: {
+//     buttonColor: "#e2307f",
+//     buttonGlow: "rgba(236, 56, 140, 0.5)",
+//     lineColor: "#c8a4f0",
+//     backHover: "#e2307f",
+//     castHover: "#c8a4f0",
+//     cardHover: "#c8a4f0",
+//     playHover: "#f0509a",
+//     cautionColor: "#e2cdf8",
+//     textColor: "#f8f0fa",
+//     castRoleColor: "#a894c0",
+//     titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+//     heroOverlay: "linear-gradient(to top, rgba(20, 10, 36, 0.97) 0%, rgba(20, 10, 36, 0.62) 44%, transparent 72%)",
+//     infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(226, 48, 127, 0.2) 0%, transparent 55%), linear-gradient(160deg, #3a1c58 0%, #140a24 100%)",
+//     castBackground: "linear-gradient(180deg, #140a24 0%, #261240 100%)",
+//     reviewsBackground: "linear-gradient(180deg, #261240 0%, #3c1c5c 60%, #521a58 100%)"
+//   },
+
+//   hero: "wish_dragon.jpg",
+//   poster: "wish_dragon_poster.jpg",
+
+//   trailers: [
+//     { id: "", alt: "Official Trailer", thumb: "" },
+//     { id: "", alt: "Trailer Clip 2",   thumb: "" },
+//     { id: "", alt: "Trailer Clip 3",   thumb: "" }
+//   ],
+
+//   cast: [
+//     { name: "Jimmy Wong",           role: "Din (voice)",          img: jimmywong },
+//     { name: "John Cho",             role: "Long (voice)",         img: johncho },
+//     { name: "Constance Wu",         role: "Mrs. Song (voice)",    img: constancewu },
+//     { name: "Natasha Liu Bordizzo", role: "Li Na (voice)",        img: natashaliubordizzo },
+//     { name: "Jimmy O. Yang",        role: "Short Goon (voice)",   img: jimmyoyang },
+//     { name: "Aaron Yoo",            role: "Pockets (voice)",      img: aaronyoo },
+//     { name: "Will Yun Lee",         role: "Mr. Wong (voice)",     img: willyunlee },
+//     { name: "Ronny Chieng",         role: "Pipa God (voice)",     img: ronnychieng }
+//   ]
+// },
+
+// joseethetigerandthefish: {
+//   title: "Josee, the Tiger and the Fish",
+//   director: "Kotaro Tamura",
+//   genres: ["Animation", "Drama", "Romance"],
+//   pills: ["2020", "1H 38M", "IMDb —", "PG"],
+//   overview:
+//     "With dreams of diving abroad, college student Tsuneo takes a job assisting Josee, an artist whose imagination takes her far beyond her wheelchair. Together they push each other toward places they never thought possible.",
+//   language: "Dual Audio (English, japanese)",
+//   caution: "Dual Audio is available when you download the movie",
+//   watchLink: "https://drive.google.com/file/d/1dUastwG6NHa9SRX2bSITXQbz6z_xJ0uD/view?usp=sharing",
+
+//   accent: "47, 165, 154",
+//   theme: {
+//     buttonColor: "#2fa59a",
+//     buttonGlow: "rgba(50, 176, 164, 0.5)",
+//     lineColor: "#f0d060",
+//     backHover: "#f0c030",
+//     castHover: "#f0d060",
+//     cardHover: "#f0d060",
+//     playHover: "#46bcb0",
+//     cautionColor: "#f6e49a",
+//     textColor: "#f0f8f6",
+//     castRoleColor: "#8fb0aa",
+//     titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+//     heroOverlay: "linear-gradient(to top, rgba(6, 22, 22, 0.97) 0%, rgba(6, 22, 22, 0.62) 44%, transparent 72%)",
+//     infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(240, 192, 48, 0.14) 0%, transparent 55%), linear-gradient(160deg, #124a46 0%, #061616 100%)",
+//     castBackground: "linear-gradient(180deg, #061616 0%, #0c2c2a 100%)",
+//     reviewsBackground: "linear-gradient(180deg, #0c2c2a 0%, #124a46 60%, #3a4a1a 100%)"
+//   },
+
+//   hero: "josee_the_tiger_and_the_fish.jpg",
+//   poster: "josee_the_tiger_and_the_fish_poster.jpg",
+
+//   trailers: [
+//     { id: "", alt: "Official Trailer", thumb: "" },
+//     { id: "", alt: "Trailer Clip 2",   thumb: "" },
+//     { id: "", alt: "Trailer Clip 3",   thumb: "" }
+//   ],
+
+//   cast: [
+//     { name: "Kaya Kiyohara",     role: "Josee / Kumiko Yamamura (voice)", img: kayakiyohara },
+//     { name: "Taishi Nakagawa",   role: "Tsuneo Suzukawa (voice)",         img: taishinakagawa },
+//     { name: "Yume Miyamoto",     role: "Mai Ninomiya (voice)",            img: yumemiyamoto },
+//     { name: "Kazuyuki Okitsu",   role: "Hayato Matsuura (voice)",         img: kazuyukiokitsu },
+//     { name: "Lynn",              role: "Kana Kishimoto (voice)",          img: lynn },
+//     { name: "Chiemi Matsutera",  role: "Chizu Yamamura (voice)",          img: chiemimatsutera },
+//     { name: "Shintaro Moriyama", role: "Nishida (voice)",                 img: shintaromoriyama }
+//   ]
+// },
+
+// forestoffirefliess: {
+//   title: "Into the Forest of Fireflies' Light",
+//   director: "Takahiro Omori",
+//   genres: ["Animation", "Fantasy", "Romance"],
+//   pills: ["2011", "45M", "IMDb 7.8", "G"],
+//   overview:
+//     "While visiting her grandfather, six-year-old Hotaru gets lost in a mountain forest said to be home to spirits. There she meets Gin, a strange masked boy who is neither human nor spirit, and a rule that they can never touch.",
+//   language: "Dual Audio (English, japanese)",
+//   caution: "Dual Audio is available when you download the movie",
+//   watchLink: "https://drive.google.com/file/d/1FzzHbS2A-5RdxEa26vN6LqMnquIQsFDI/view?usp=sharing",
+
+//   accent: "200, 220, 80",
+//   theme: {
+//     buttonColor: "#c8dc50",
+//     buttonTextColor: "#111111",
+//     buttonGlow: "rgba(200, 220, 80, 0.45)",
+//     lineColor: "#b8d070",
+//     backHover: "#d9553a",
+//     castHover: "#b8d070",
+//     cardHover: "#b8d070",
+//     playHover: "#dcec6c",
+//     cautionColor: "#dce8a0",
+//     textColor: "#eef3e4",
+//     castRoleColor: "#8c9a78",
+//     titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+//     heroOverlay: "linear-gradient(to top, rgba(4, 7, 20, 0.96) 0%, rgba(4, 7, 20, 0.5) 40%, transparent 66%)",
+//     infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(200, 220, 80, 0.14) 0%, transparent 55%), linear-gradient(160deg, #14264a 0%, #04071a 100%)",
+//     castBackground: "linear-gradient(180deg, #04071a 0%, #0a1330 100%)",
+//     reviewsBackground: "linear-gradient(180deg, #0a1330 0%, #14264a 60%, #1c3a3a 100%)"
+//   },
+
+//   hero: "forest_of_fireflies_light.jpg",
+//   poster: "forest_of_fireflies_light_poster.jpg",
+
+//   trailers: [
+//     { id: "", alt: "Official Trailer", thumb: "" },
+//     { id: "", alt: "Trailer Clip 2",   thumb: "" },
+//     { id: "", alt: "Trailer Clip 3",   thumb: "" }
+//   ],
+
+//   cast: [
+//     { name: "Ayane Sakura",      role: "Hotaru Takegawa (voice)",     img: ayanesakura },
+//     { name: "Koki Uchiyama",     role: "Gin (voice)",                 img: kokiuchiyama },
+//     { name: "Izumi Sawada",      role: "Hotaru's Mother (voice)",     img: izumisawada },
+//     { name: "Shinpachi Tsuji",   role: "Hotaru's Grandfather (voice)", img: shinpachitsuji },
+//     { name: "Hayato Taya",       role: "Ryouta (voice)",              img: hayatotaya },
+//     { name: "Kanehira Yamamoto", role: "Shadow (voice)",              img: kanehirayamamoto }
+//   ]
+// },
 }
