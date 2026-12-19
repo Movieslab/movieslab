@@ -154,7 +154,8 @@ a { color: inherit; text-decoration: none; }
     </main>
 
     <!-- all data lives in movies.js; anime = every movie whose genres include "Anime" -->
-    <script src="movies.js"></script>
+   <script src="movies.js"></script>
+<script src="anime.js"></script>
     <script>
         function el(tag, className, text) {
             var e = document.createElement(tag);
@@ -170,16 +171,21 @@ a { color: inherit; text-decoration: none; }
         var countEl = document.getElementById("count");
 
         // Pick the anime out of movies.js: any movie with "Anime" in its genres list
+               // Collect the anime from anime.js (and any "Anime"-tagged movie in movies.js)
         var anime;
         try {
+            anime = {};
+            if (typeof animeMovies !== "undefined" && animeMovies) {
+                Object.keys(animeMovies).forEach(function (k) { anime[k] = animeMovies[k]; });
+            }
             if (typeof movies !== "undefined" && movies && !(movies instanceof Element)) {
-                anime = {};
                 Object.keys(movies).forEach(function (k) {
                     var g = (movies[k].genres || []).map(function (x) { return String(x).toLowerCase(); });
-                    if (g.indexOf("anime") !== -1) anime[k] = movies[k];
+                    if (g.indexOf("anime") !== -1 && !anime[k]) anime[k] = movies[k];
                 });
             }
         } catch (e) { anime = undefined; }
+            
 
         // Did movies.js load? (an error inside it leaves "movies" unusable)
         var moviesOK = false;
