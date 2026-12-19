@@ -700,7 +700,12 @@ const zoekravitz            = "https://tse1.mm.bing.net/th?q=Zoe+Kravitz+actress
 const jeffreywright         = "https://tse1.mm.bing.net/th?q=Jeffrey+Wright+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 
 const andyserkis            = "https://tse1.mm.bing.net/th?q=Andy+Serkis+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
-
+// The Notebook
+const jamesgarner    = "https://commons.wikimedia.org/wiki/Special:FilePath/James_Garner_2007.jpg";
+const genarowlands   = "https://commons.wikimedia.org/wiki/Special:FilePath/Gena_Rowlands_2015.jpg";
+const kevinconnolly  = "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin_Connolly.jpg";
+const samshepard     = "https://commons.wikimedia.org/wiki/Special:FilePath/Sam_Shepard_2004.jpg";
+const joanallen      = "https://commons.wikimedia.org/wiki/Special:FilePath/Joan_Allen_2011.jpg";
 // Batman Begins
 const katieholmes           = "https://tse1.mm.bing.net/th?q=Katie+Holmes+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
 
@@ -8144,154 +8149,56 @@ trailers: [
   ]
 },
 
-// wishdragon: {
-//   title: "Wish Dragon",
-//   director: "Chris Appelhans",
-//   genres: ["Animation", "Adventure", "Comedy"],
-//   pills: ["2021", "1H 39M", "IMDb 7.2", "PG"],
-//   overview:
-//     "Determined teen Din longs to reconnect with his childhood best friend, Li Na. When he meets Long, a cynical but all-powerful wish-granting dragon, he gets three wishes, and learns that real happiness isn't found in wealth.",
-//   language: "Dual Audio (English, japanese)",
-//   caution: "Dual Audio is available when you download the movie",
-//   watchLink: "https://drive.google.com/file/d/1TDh5S9OMebkxu7bra8TE-dklrXiYKvZ-/view?usp=sharing",
 
-//   accent: "232, 48, 128",
-//   theme: {
-//     buttonColor: "#e2307f",
-//     buttonGlow: "rgba(236, 56, 140, 0.5)",
-//     lineColor: "#c8a4f0",
-//     backHover: "#e2307f",
-//     castHover: "#c8a4f0",
-//     cardHover: "#c8a4f0",
-//     playHover: "#f0509a",
-//     cautionColor: "#e2cdf8",
-//     textColor: "#f8f0fa",
-//     castRoleColor: "#a894c0",
-//     titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
-//     heroOverlay: "linear-gradient(to top, rgba(20, 10, 36, 0.97) 0%, rgba(20, 10, 36, 0.62) 44%, transparent 72%)",
-//     infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(226, 48, 127, 0.2) 0%, transparent 55%), linear-gradient(160deg, #3a1c58 0%, #140a24 100%)",
-//     castBackground: "linear-gradient(180deg, #140a24 0%, #261240 100%)",
-//     reviewsBackground: "linear-gradient(180deg, #261240 0%, #3c1c5c 60%, #521a58 100%)"
-//   },
 
-//   hero: "wish_dragon.jpg",
-//   poster: "wish_dragon_poster.jpg",
+thenotebook: {
+  title: "The Notebook",
+  director: "Nick Cassavetes",
+  genres: ["Drama", "Romance"],
+  pills: ["2004", "2H 3M", "IMDb 7.8", "PG-13"],
+  overview:
+    "An elderly man reads a love story from a worn notebook to a woman with dementia. It is the story of Noah, a poor country boy, and Allie, a wealthy young woman, who fall deeply in love one summer in 1940s North Carolina, only to be torn apart by class and war.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1vWDG417KJAAG2T2Ar2Y5K3YURbKi0DzO/view?usp=sharing",
 
-//   trailers: [
-//     { id: "", alt: "Official Trailer", thumb: "" },
-//     { id: "", alt: "Trailer Clip 2",   thumb: "" },
-//     { id: "", alt: "Trailer Clip 3",   thumb: "" }
-//   ],
+  accent: "212, 166, 74",
+  theme: {
+    buttonColor: "#d4a64a",
+    buttonTextColor: "#111111",
+    buttonGlow: "rgba(212, 166, 74, 0.45)",
+    lineColor: "#e8cf8a",
+    backHover: "#b8323a",
+    castHover: "#e8cf8a",
+    cardHover: "#e8cf8a",
+    playHover: "#e6b85c",
+    cautionColor: "#f2e2b0",
+    textColor: "#f8f0e6",
+    castRoleColor: "#b0a08a",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(18, 11, 8, 0.97) 0%, rgba(18, 11, 8, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(184, 50, 58, 0.18) 0%, transparent 55%), linear-gradient(160deg, #3c2418 0%, #120b08 100%)",
+    castBackground: "linear-gradient(180deg, #120b08 0%, #24150e 100%)",
+    reviewsBackground: "linear-gradient(180deg, #24150e 0%, #3c2418 60%, #4a2220 100%)"
+  },
 
-//   cast: [
-//     { name: "Jimmy Wong",           role: "Din (voice)",          img: jimmywong },
-//     { name: "John Cho",             role: "Long (voice)",         img: johncho },
-//     { name: "Constance Wu",         role: "Mrs. Song (voice)",    img: constancewu },
-//     { name: "Natasha Liu Bordizzo", role: "Li Na (voice)",        img: natashaliubordizzo },
-//     { name: "Jimmy O. Yang",        role: "Short Goon (voice)",   img: jimmyoyang },
-//     { name: "Aaron Yoo",            role: "Pockets (voice)",      img: aaronyoo },
-//     { name: "Will Yun Lee",         role: "Mr. Wong (voice)",     img: willyunlee },
-//     { name: "Ronny Chieng",         role: "Pipa God (voice)",     img: ronnychieng }
-//   ]
-// },
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797684668/wp2413473-the-notebook-wallpapers_aw76dz.jpg",
+  poster: "the_notebook_poster.jpg",
 
-// joseethetigerandthefish: {
-//   title: "Josee, the Tiger and the Fish",
-//   director: "Kotaro Tamura",
-//   genres: ["Animation", "Drama", "Romance"],
-//   pills: ["2020", "1H 38M", "IMDb —", "PG"],
-//   overview:
-//     "With dreams of diving abroad, college student Tsuneo takes a job assisting Josee, an artist whose imagination takes her far beyond her wheelchair. Together they push each other toward places they never thought possible.",
-//   language: "Dual Audio (English, japanese)",
-//   caution: "Dual Audio is available when you download the movie",
-//   watchLink: "https://drive.google.com/file/d/1dUastwG6NHa9SRX2bSITXQbz6z_xJ0uD/view?usp=sharing",
+trailers: [
+    { id: "yDJIcYE32NU", alt: "Official Trailer", thumb: "https://img.youtube.com/vi/yDJIcYE32NU/hqdefault.jpg" },
+    { id: "FC6biTjEyZw", alt: "The Notebook Trailer 2", thumb: "https://img.youtube.com/vi/FC6biTjEyZw/hqdefault.jpg" }
+],
 
-//   accent: "47, 165, 154",
-//   theme: {
-//     buttonColor: "#2fa59a",
-//     buttonGlow: "rgba(50, 176, 164, 0.5)",
-//     lineColor: "#f0d060",
-//     backHover: "#f0c030",
-//     castHover: "#f0d060",
-//     cardHover: "#f0d060",
-//     playHover: "#46bcb0",
-//     cautionColor: "#f6e49a",
-//     textColor: "#f0f8f6",
-//     castRoleColor: "#8fb0aa",
-//     titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
-//     heroOverlay: "linear-gradient(to top, rgba(6, 22, 22, 0.97) 0%, rgba(6, 22, 22, 0.62) 44%, transparent 72%)",
-//     infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(240, 192, 48, 0.14) 0%, transparent 55%), linear-gradient(160deg, #124a46 0%, #061616 100%)",
-//     castBackground: "linear-gradient(180deg, #061616 0%, #0c2c2a 100%)",
-//     reviewsBackground: "linear-gradient(180deg, #0c2c2a 0%, #124a46 60%, #3a4a1a 100%)"
-//   },
-
-//   hero: "josee_the_tiger_and_the_fish.jpg",
-//   poster: "josee_the_tiger_and_the_fish_poster.jpg",
-
-//   trailers: [
-//     { id: "", alt: "Official Trailer", thumb: "" },
-//     { id: "", alt: "Trailer Clip 2",   thumb: "" },
-//     { id: "", alt: "Trailer Clip 3",   thumb: "" }
-//   ],
-
-//   cast: [
-//     { name: "Kaya Kiyohara",     role: "Josee / Kumiko Yamamura (voice)", img: kayakiyohara },
-//     { name: "Taishi Nakagawa",   role: "Tsuneo Suzukawa (voice)",         img: taishinakagawa },
-//     { name: "Yume Miyamoto",     role: "Mai Ninomiya (voice)",            img: yumemiyamoto },
-//     { name: "Kazuyuki Okitsu",   role: "Hayato Matsuura (voice)",         img: kazuyukiokitsu },
-//     { name: "Lynn",              role: "Kana Kishimoto (voice)",          img: lynn },
-//     { name: "Chiemi Matsutera",  role: "Chizu Yamamura (voice)",          img: chiemimatsutera },
-//     { name: "Shintaro Moriyama", role: "Nishida (voice)",                 img: shintaromoriyama }
-//   ]
-// },
-
-// forestoffirefliess: {
-//   title: "Into the Forest of Fireflies' Light",
-//   director: "Takahiro Omori",
-//   genres: ["Animation", "Fantasy", "Romance"],
-//   pills: ["2011", "45M", "IMDb 7.8", "G"],
-//   overview:
-//     "While visiting her grandfather, six-year-old Hotaru gets lost in a mountain forest said to be home to spirits. There she meets Gin, a strange masked boy who is neither human nor spirit, and a rule that they can never touch.",
-//   language: "Dual Audio (English, japanese)",
-//   caution: "Dual Audio is available when you download the movie",
-//   watchLink: "https://drive.google.com/file/d/1FzzHbS2A-5RdxEa26vN6LqMnquIQsFDI/view?usp=sharing",
-
-//   accent: "200, 220, 80",
-//   theme: {
-//     buttonColor: "#c8dc50",
-//     buttonTextColor: "#111111",
-//     buttonGlow: "rgba(200, 220, 80, 0.45)",
-//     lineColor: "#b8d070",
-//     backHover: "#d9553a",
-//     castHover: "#b8d070",
-//     cardHover: "#b8d070",
-//     playHover: "#dcec6c",
-//     cautionColor: "#dce8a0",
-//     textColor: "#eef3e4",
-//     castRoleColor: "#8c9a78",
-//     titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
-//     heroOverlay: "linear-gradient(to top, rgba(4, 7, 20, 0.96) 0%, rgba(4, 7, 20, 0.5) 40%, transparent 66%)",
-//     infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(200, 220, 80, 0.14) 0%, transparent 55%), linear-gradient(160deg, #14264a 0%, #04071a 100%)",
-//     castBackground: "linear-gradient(180deg, #04071a 0%, #0a1330 100%)",
-//     reviewsBackground: "linear-gradient(180deg, #0a1330 0%, #14264a 60%, #1c3a3a 100%)"
-//   },
-
-//   hero: "forest_of_fireflies_light.jpg",
-//   poster: "forest_of_fireflies_light_poster.jpg",
-
-//   trailers: [
-//     { id: "", alt: "Official Trailer", thumb: "" },
-//     { id: "", alt: "Trailer Clip 2",   thumb: "" },
-//     { id: "", alt: "Trailer Clip 3",   thumb: "" }
-//   ],
-
-//   cast: [
-//     { name: "Ayane Sakura",      role: "Hotaru Takegawa (voice)",     img: ayanesakura },
-//     { name: "Koki Uchiyama",     role: "Gin (voice)",                 img: kokiuchiyama },
-//     { name: "Izumi Sawada",      role: "Hotaru's Mother (voice)",     img: izumisawada },
-//     { name: "Shinpachi Tsuji",   role: "Hotaru's Grandfather (voice)", img: shinpachitsuji },
-//     { name: "Hayato Taya",       role: "Ryouta (voice)",              img: hayatotaya },
-//     { name: "Kanehira Yamamoto", role: "Shadow (voice)",              img: kanehirayamamoto }
-//   ]
-// },
+  cast: [
+    { name: "Ryan Gosling",   role: "Noah Calhoun",         img: ryangosling },
+    { name: "Rachel McAdams", role: "Allie Hamilton",       img: rachelmcadams },
+    { name: "James Garner",   role: "Duke",                 img: jamesgarner },
+    { name: "Gena Rowlands",  role: "Older Allie",          img: genarowlands },
+    { name: "James Marsden",  role: "Lon Hammond Jr.",      img: jamesmarsden },
+    { name: "Kevin Connolly", role: "Fin",                  img: kevinconnolly },
+    { name: "Sam Shepard",    role: "Frank Calhoun",        img: samshepard },
+    { name: "Joan Allen",     role: "Anne Hamilton",        img: joanallen }
+  ]
+}
 }
