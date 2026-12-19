@@ -201,7 +201,7 @@
             left: 50px;
             font-size: var(--title-size);
             font-weight: 600;
-            letter-spacing: 0.13em; /* in em so the spacing shrinks together with the font */
+            letter-spacing: 22px;
             text-transform: uppercase;
             white-space: nowrap;
             opacity: 0;
@@ -878,205 +878,6 @@
             box-shadow: 0 10px 20px rgba(var(--accent-rgb), 0.4);
         }
 
-        /* ---------- SERIES: small episode buttons (type: "series" in movies.js) ---------- */
-        .episodes {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            max-width: 620px;
-        }
-
-        .episodes[hidden] { display: none; }
-
-        .ep-head {
-            font-family: Arial, sans-serif;
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 3px;
-            color: var(--genre-color);
-        }
-
-        .season-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
-        .season-tabs:empty { display: none; }
-
-        .season-tab {
-            padding: 5px 14px;
-            border: 1px solid rgba(255, 255, 255, 0.35);
-            border-radius: 999px;
-            background: transparent;
-            color: #fff;
-            font-size: 13px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: background 0.2s ease, border-color 0.2s ease;
-        }
-
-        .season-tab.on {
-            background: var(--btn);
-            border-color: var(--btn);
-        }
-
-        .ep-list { display: flex; flex-wrap: wrap; gap: 8px; }
-
-        .ep-btn {
-            padding: 6px 14px;
-            border: 2px solid var(--btn);
-            border-radius: 999px;
-            background: var(--btn);
-            color: #fff;
-            font-size: 13px;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-            cursor: pointer;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        /* episode with no link yet (empty "" in movies.js) */
-        .ep-btn.off {
-            background: transparent;
-            border-color: rgba(255, 255, 255, 0.25);
-            color: rgba(255, 255, 255, 0.4);
-            pointer-events: none;
-        }
-
-        .ep-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 16px var(--btn-glow);
-        }
-
-        /* ---------- loading placeholders: a grey shimmer while an image is still loading ---------- */
-.sk, img.sk {
-        background: linear-gradient(100deg, #1b1b1b 30%, #303030 50%, #1b1b1b 70%) 0 0 / 220% 100% !important;
-        animation: skShimmer 1.4s linear infinite;
-        color: transparent;
-}
-@keyframes skShimmer { from { background-position: 120% 0; } to { background-position: -120% 0; } }
-@media (prefers-reduced-motion: reduce) { .sk, img.sk { animation: none; } }
-
-        /* ---------- My List button + watched episodes ---------- */
-        .list-btn {
-            padding: 10px 22px;
-            color: #fff;
-            background: transparent;
-            border: 2px solid rgba(255, 255, 255, 0.45);
-            border-radius: 11px;
-            font-size: 16px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease;
-        }
-
-        .list-btn:hover { transform: translateY(-4px); border-color: #fff; }
-
-        .list-btn.on {
-            background: rgba(255, 255, 255, 0.14);
-            border-color: var(--btn);
-        }
-
-        .ep-btn.seen {
-            background: transparent;
-            color: rgba(255, 255, 255, 0.85);
-        }
-
-        .ep-last {
-            font-family: Arial, sans-serif;
-            font-size: 13px;
-            color: var(--genre-color);
-        }
-
-        .ep-last b { color: #fff; }
-
-        /* ---------- 18+ rating: red pill + warning popup on "Watch Now" ---------- */
-        .pill.age {
-            background: #d4121e;
-            border-color: #d4121e;
-            color: #fff;
-            font-weight: 700;
-        }
-
-        .age-popup {
-            position: fixed;
-            inset: 0;
-            z-index: 10000;
-            display: none;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-            background: rgba(0, 0, 0, 0.88);
-            backdrop-filter: blur(6px);
-        }
-
-        .age-popup.show { display: flex; }
-
-        .age-box {
-            width: 100%;
-            max-width: 380px;
-            padding: 34px 28px 28px;
-            text-align: center;
-            background: #14090a;
-            border: 2px solid #d4121e;
-            border-radius: 20px;
-            box-shadow: 0 20px 60px rgba(212, 18, 30, 0.35);
-            font-family: Arial, sans-serif;
-        }
-
-        .age-badge {
-            width: 110px;
-            height: 110px;
-            margin: 0 auto 18px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 50%;
-            background: #d4121e;
-            color: #fff;
-            font-size: 44px;
-            font-weight: 800;
-            letter-spacing: -1px;
-        }
-
-        .age-box h3 {
-            font-size: 24px;
-            margin-bottom: 8px;
-        }
-
-        .age-box p {
-            color: #c9c2c2;
-            font-size: 16px;
-            margin-bottom: 24px;
-        }
-
-        .age-actions {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        .age-actions button {
-            padding: 14px 20px;
-            border-radius: 11px;
-            font-size: 17px;
-            font-weight: 700;
-            cursor: pointer;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        .age-actions button:hover { transform: translateY(-3px); }
-
-        #ageYes {
-            border: 2px solid #d4121e;
-            background: #d4121e;
-            color: #fff;
-        }
-
-        #ageYes:hover { box-shadow: 0 10px 20px rgba(212, 18, 30, 0.45); }
-
-        #ageNo {
-            border: 2px solid rgba(255, 255, 255, 0.3);
-            background: transparent;
-            color: #fff;
-        }
-
         /* theme.titleLayout = "half": centred title on the left half of the hero (desktop) */
         @media (min-width: 769px) {
             .hero.title-half .title {
@@ -1114,13 +915,13 @@
                 scroll-snap-align: none;
             }
 
-            /* HERO: same wide (16:9) shape as on a laptop, so the whole picture shows and nothing is cut off */
+            /* HERO: half screen */
             .hero {
-                height: auto;
-                aspect-ratio: 16 / 9;
+                height: 50vh;
+                height: 50dvh;
             }
 
-            .hero::before { background-position: center; }
+            .hero::before { background-position: 60% center; }
 
             .split-overlay {
                 position: absolute;
@@ -1128,8 +929,8 @@
                 top: 0;
                 left: 0;
                 width: 100%;
-                height: auto;
-                aspect-ratio: 16 / 9;
+                height: 50vh;
+                height: 50dvh;
                 overflow: hidden;
             }
 
@@ -1307,17 +1108,8 @@
                             <h3 class="language-text" id="language"></h3>
                         </div>
 
-                        <!-- SERIES ONLY: small episode buttons (shown instead of the single Watch Now button) -->
-                        <div class="episodes" id="episodes" hidden>
-                            <div class="ep-head">EPISODES</div>
-                            <div class="ep-last" id="epLast" hidden></div>
-                            <div class="season-tabs" id="seasonTabs"></div>
-                            <div class="ep-list" id="epList"></div>
-                        </div>
-
                         <div class="button-group">
                             <a class="watch_now" id="watchBtn" href="#" target="_blank" rel="noopener">▶ Watch Now</a>
-                            <button type="button" class="list-btn" id="listBtn" aria-pressed="false">&#43; My List</button>
                             <p class="caution" id="caution"></p>
                         </div>
                     </div>
@@ -1329,7 +1121,7 @@
             <!-- Video popup -->
             <div class="popup" id="popup">
                 <span class="close" onclick="closeVideo()">✖</span>
-                <iframe id="player" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                <div id="playerBox" style="display:contents"></div>
             </div>
         </section>
 
@@ -1397,55 +1189,21 @@
 
     </div>
 
-    <!-- 18+ warning (only shown for movies with rating: "18+" in movies.js) -->
-    <div class="age-popup" id="agePopup" role="dialog" aria-modal="true" aria-label="Adults only">
-        <div class="age-box">
-            <div class="age-badge">18+</div>
-            <h3>Adults only</h3>
-            <p>Are you 18 or older?</p>
-            <div class="age-actions">
-                <button type="button" id="ageYes">I am 18+, continue</button>
-                <button type="button" id="ageNo">Cancel</button>
-            </div>
-        </div>
-    </div>
-
     <!-- movies.js must load BEFORE the script below -->
     <script src="movies.js"></script>
-    <script src="mylist.js"></script>
+    <script src="anime.js"></script>
 
     <script>
-        // if mylist.js is missing the page still works, just without My List
-        if (!window.MyList) {
-            window.MyList = { list: function () { return []; }, has: function () { return false; }, toggle: function () { return false; },
-                recent: function () { return []; }, watched: function () { }, removeRecent: function () { }, eps: function () { return []; }, last: function () { return null; } };
-        }
-
         // ===== 1. Find the movie from the URL: movie.html?id=oppenheimer =====
         const movieId = new URLSearchParams(location.search).get('id');
-        const movie = (typeof movies !== 'undefined') ? movies[movieId] : null;
+        const movie = (typeof movies !== 'undefined' && movies[movieId]) ? movies[movieId]
+                    : (typeof animeMovies !== 'undefined' && animeMovies[movieId]) ? animeMovies[movieId]
+                    : null;
 
         const $ = (id) => document.getElementById(id);
 
         function googleSearch(name) {
             return 'https://www.google.com/search?q=' + encodeURIComponent(name);
-        }
-
-        // Loading placeholder: an <img> gets class "sk" (grey shimmer) until its picture has loaded or failed.
-        function skel(img) {
-            if (img.complete && img.naturalWidth) { img.classList.remove('sk'); return; }
-            img.classList.add('sk');
-            var done = function () { img.classList.remove('sk'); };
-            img.addEventListener('load', done, { once: true });
-            img.addEventListener('error', done, { once: true });
-        }
-        // Same for an element whose picture is a CSS background (cast photos, hero ...)
-        function skelBg(node, src) {
-            if (!src) return;
-            node.classList.add('sk');
-            var i = new Image();
-            i.onload = i.onerror = function () { node.classList.remove('sk'); };
-            i.src = src;
         }
 
         function el(tag, className, text) {
@@ -1480,37 +1238,26 @@
 
             // hero
             $('hero').style.setProperty('--hero-img', 'url("' + m.hero + '")');
-            skelBg($('hero'), m.hero);
             $('heroTitle').textContent = m.title;
             $('director').textContent = m.director || '';
             if (!m.director) $('director').parentElement.style.display = 'none'; // no director = hide the credit line
             // long titles get a smaller font so they never overflow
             const len = m.title.length;
+            document.documentElement.style.setProperty('--title-size', Math.min(165, Math.floor(1820 / len)) + 'px');
             document.documentElement.style.setProperty('--title-len', len);
 
             // info
             $('poster').src = m.poster;
             $('poster').alt = m.title + ' Poster';
-            skel($('poster'));
             $('movieTitle').textContent = m.title;
             $('genres').textContent = m.genres.join(' \u00B7 ');
             $('overview').textContent = m.overview;
             $('language').textContent = 'Language: ' + m.language;
             $('caution').textContent = m.caution || '';
-            $('watchBtn').href = m.watchLink || '#';
+            if (m.watchLink) $('watchBtn').href = m.watchLink;
+            else $('watchBtn').addEventListener('click', function (e) { e.preventDefault(); });
 
             m.pills.forEach(function (p) { $('pills').appendChild(el('span', 'pill', p)); });
-
-            // rating pill (red for 18+) and the warning popup on "Watch Now"
-            if (m.rating) {
-                $('pills').appendChild(el('span', m.rating === '18+' ? 'pill age' : 'pill', m.rating));
-            }
-            if (m.rating === '18+') setupAgeGate();
-            ageGuard($('watchBtn'), m.watchLink, function () { MyList.watched(movieId, 'Watch again'); });   // 18+ movies ask first; other movies open normally
-            setupListButton();
-
-            // series: small episode buttons instead of the single "Watch Now" button
-            if (m.type === 'series') setupEpisodes(m);
 
             // short cast line: first 4 names + "view more"
             const short = $('castShort');
@@ -1527,19 +1274,21 @@
                 const more = el('li');
                 const a = el('a', '', 'view more');
                 a.href = '#cast';
+                a.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    $('cast').scrollIntoView({ behavior: 'smooth' });
+                });
                 more.appendChild(a);
                 short.appendChild(more);
             }
 
-            // trailers (a series can leave them out - the row is then hidden)
-            if (!m.trailers || !m.trailers.length) $('trailers').style.display = 'none';
-            (m.trailers || []).forEach(function (t) {
+            // trailers
+            m.trailers.forEach(function (t) {
                 const card = el('div', 'card');
                 card.addEventListener('click', function () { openVideo(t.id); });
                 const img = el('img');
                 img.src = t.thumb;
                 img.alt = t.alt || 'Trailer';
-                skel(img);
                 card.appendChild(img);
                 card.appendChild(el('div', 'play', '\u25B6'));
                 $('trailers').appendChild(card);
@@ -1553,7 +1302,6 @@
                 a.rel = 'noopener';
                 const photo = el('div', 'cast-photo');
                 photo.style.backgroundImage = 'url("' + c.img + '")';
-                skelBg(photo, c.img);
                 a.appendChild(photo);
                 a.appendChild(el('div', 'cast-name', c.name));
                 a.appendChild(el('div', 'cast-role', c.role));
@@ -1561,138 +1309,25 @@
             });
         }
 
-        // ===== Series: episode buttons (EP 1, EP 2 ...), with season tabs when there are several seasons =====
-        // movies.js:  episodes: [ "link1", "link2" ]                       (one season)
-        //        or:  seasons: [ { name: "Season 1", episodes: [...] }, ... ]
-        // an episode is either just its link, or { title: "Pilot", link: "..." }
-        function setupEpisodes(m) {
-            const seasons = (m.seasons && m.seasons.length) ? m.seasons : [{ name: '', episodes: m.episodes || [] }];
-            const tabs = $('seasonTabs');
-            const list = $('epList');
-
-            function show(i) {
-                Array.prototype.forEach.call(tabs.children, function (t, k) { t.classList.toggle('on', k === i); });
-                list.textContent = '';
-                const seen = MyList.eps(movieId);
-                let num = 1;                                  // the episode number shown on the next button
-                seasons[i].episodes.forEach(function (ep, n) {
-                    // a double episode:  { label: "23-24", link: "..." }  shows "EP 23-24" and the next button continues from 25
-                    let shown = String(num);
-                    const custom = (typeof ep === 'object') ? (ep.label || ep.ep) : '';
-                    if (custom) {
-                        shown = String(custom);
-                        const nums = shown.match(/\d+/g);
-                        num = nums ? parseInt(nums[nums.length - 1], 10) + 1 : num + 1;
-                    } else {
-                        num++;
-                    }
-                    const link = (typeof ep === 'string') ? ep : ep.link;
-                    const name = (typeof ep === 'object' && ep.title) ? ': ' + ep.title : '';
-                    const key = i + '-' + n;
-                    const a = el('a', link ? 'ep-btn' : 'ep-btn off', (seen.indexOf(key) !== -1 ? '✓ EP ' : '▶ EP ') + shown);
-                    if (link && seen.indexOf(key) !== -1) a.classList.add('seen');
-                    a.title = 'Episode ' + shown + name + (link ? '' : ' (coming soon)');
-                    if (link) {
-                        a.href = link;
-                        a.target = '_blank';
-                        a.rel = 'noopener';
-                        a.setAttribute('aria-label', 'Watch episode ' + shown + name);
-                        const label = (seasons.length > 1 ? 'S' + (i + 1) + ' · ' : '') + 'EP ' + shown;
-                        ageGuard(a, link, function () {      // runs when the episode really opens
-                            MyList.watched(movieId, label, key);
-                            a.classList.add('seen');
-                            a.textContent = '✓ EP ' + shown;
-                            showLast();
-                        });             // 18+ series ask before any episode opens
-                    } else {
-                        a.setAttribute('aria-disabled', 'true');   // no link pasted yet: greyed out, not clickable
-                    }
-                    list.appendChild(a);
-                });
-            }
-
-            if (seasons.length > 1) {
-                seasons.forEach(function (s, i) {
-                    const b = el('button', 'season-tab', s.name || ('Season ' + (i + 1)));
-                    b.type = 'button';
-                    b.addEventListener('click', function () { show(i); });
-                    tabs.appendChild(b);
-                });
-            }
-
-            function showLast() {
-                const l = MyList.last(movieId);
-                const box = $('epLast');
-                box.hidden = !(l && l.label);
-                if (l && l.label) { box.textContent = ''; box.appendChild(document.createTextNode('Last watched: ')); box.appendChild(el('b', '', l.label)); }
-            }
-            showLast();
-
-            $('watchBtn').style.display = 'none';      // no single Watch Now for a series
-            $('episodes').hidden = false;
-            show(0);
-        }
-
-        // ===== 18+ warning when "Watch Now" (or an episode) is clicked =====
-        // ageGuard(link, url, onOpen): onOpen runs when the video really opens (after the 18+ answer, if one is needed)
-        let ageGuard = function (a, link, onOpen) { if (onOpen) a.addEventListener('click', onOpen); };
-        function setupAgeGate() {
-            const box = $('agePopup');
-            const KEY = 'age18_ok_' + movieId;      // remembered per movie: each 18+ title asks once per visit
-            const ok = function () { try { return sessionStorage.getItem(KEY) === '1'; } catch (e) { return false; } };
-            const close = function () { box.classList.remove('show'); };
-            let pending = null;                        // the link waiting for the "I am 18+" answer
-
-            ageGuard = function (a, link, onOpen) {
-                a.addEventListener('click', function (e) {
-                    if (ok()) { if (onOpen) onOpen(); return; }   // already confirmed in this visit: open normally
-                    e.preventDefault();
-                    pending = { link: link, onOpen: onOpen };
-                    box.classList.add('show');
-                    $('ageYes').focus();
-                });
-            };
-
-            $('ageYes').addEventListener('click', function () {
-                try { sessionStorage.setItem(KEY, '1'); } catch (e) { }
-                close();
-                if (pending) {
-                    window.open(pending.link, '_blank', 'noopener');
-                    if (pending.onOpen) pending.onOpen();
-                }
-            });
-
-            $('ageNo').addEventListener('click', close);
-            box.addEventListener('click', function (e) { if (e.target === box) close(); });
-            document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
-        }
-
-        // ===== My List button (saved in this browser, no sign-in) =====
-        function setupListButton() {
-            const b = $('listBtn');
-            function paint() {
-                const on = MyList.has(movieId);
-                b.classList.toggle('on', on);
-                b.setAttribute('aria-pressed', on ? 'true' : 'false');
-                b.textContent = on ? '\u2713 In My List' : '+ My List';
-            }
-            b.addEventListener('click', function () { MyList.toggle(movieId); paint(); });
-            window.addEventListener('mylist-change', paint);
-            paint();
-        }
-
         // ===== 3. Trailer popup =====
         const popup = $('popup');
-        const player = $('player');
+        const playerBox = $('playerBox');
 
+        // A fresh iframe is made each time and removed on close, so the trailer
+        // never adds entries to the browser history (that was breaking the Back arrow).
         function openVideo(videoId) {
+            playerBox.textContent = '';
+            const f = document.createElement('iframe');
+            f.setAttribute('allow', 'autoplay; encrypted-media');
+            f.setAttribute('allowfullscreen', '');
+            f.src = 'https://www.youtube.com/embed/' + videoId + '?autoplay=1';
+            playerBox.appendChild(f);
             popup.style.display = 'flex';
-            player.src = 'https://www.youtube.com/embed/' + videoId + '?autoplay=1';
         }
 
         function closeVideo() {
             popup.style.display = 'none';
-            player.src = '';
+            playerBox.textContent = '';
         }
 
         popup.onclick = function (e) {
@@ -1807,32 +1442,10 @@
             render();
         }
 
-        // ===== Fit the big hero title on one line (desktop) =====
-        // Measures the real title and shrinks the font until the whole name fits the screen,
-        // so long names like "Masters of the Universe" are never cut off.
-        function fitTitle() {
-            const t = $('heroTitle');
-            if (!t) return;
-            t.style.fontSize = '';                       // start from the CSS size
-            if (window.innerWidth <= 768) return;        // phones use their own CSS rule
-            if ($('hero').classList.contains('title-half')) return; // half layout wraps onto 2 lines
-
-            const avail = document.documentElement.clientWidth - 50 - 30; // left gap + right margin
-            const w = t.scrollWidth;
-            if (w > avail) {
-                const size = parseFloat(getComputedStyle(t).fontSize);
-                t.style.fontSize = Math.max(24, Math.floor(size * avail / w)) + 'px';
-            }
-        }
-
         // ===== 5. Start =====
         if (movie) {
             fillPage(movie);
             setupReviews('reviews_' + movieId);
-            fitTitle();
-            if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitTitle); // again once the title font has loaded
-            window.addEventListener('load', fitTitle);
-            window.addEventListener('resize', fitTitle);
         } else {
             // Only reached when the id in the address is missing or wrong (or movies.js did not load)
             const wrap = el('div', 'not-found');
@@ -1850,14 +1463,23 @@
             document.body.appendChild(wrap);
         }
 
+        // Site Back button: return to the page you came from (anime, explore, studio...)
+        // Falls back to index.html if the page was opened directly.
+        document.querySelectorAll('a.back, .not-found a').forEach(function (b) {
+            b.addEventListener('click', function (e) {
+                let sameSite = false;
+                try { sameSite = document.referrer && new URL(document.referrer).origin === location.origin; } catch (x) { }
+                if (sameSite) { e.preventDefault(); history.back(); }
+            });
+        });
+
         // Opening curtain
-        function openCurtain() {
-            const o = document.getElementById('splitOverlay');
-            if (o) o.classList.add('open');
-        }
-        window.addEventListener('load', function () { setTimeout(openCurtain, 300); });
-        // slow internet: do not keep the screen black until every picture has loaded - show the grey placeholders instead
-        setTimeout(openCurtain, 1800);
+        window.addEventListener('load', function () {
+            setTimeout(function () {
+                const o = document.getElementById('splitOverlay');
+                if (o) o.classList.add('open');
+            }, 300);
+        });
     </script>
 
 </body>
