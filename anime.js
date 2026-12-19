@@ -130,7 +130,45 @@ const takuyaishida            = "https://encrypted-tbn0.gstatic.com/images?q=tbn
 const mitsutakaitakura        = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvU__FUjDbErHHwwRd6e96mUxtED1RFjIY6rXEQS-RlYZ82NAEDVntXATKabaXR66ERSyO2VgdjyUZRmx09u1gsimh6WM_iYLw5ZZv0tFk&s=10";
 const ayamikakiya             = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZat9P_6-nFRM7NcUbBujiJKlIn1ekNddS8SKTfy0h_ope8djO43MhocekM3ctwAmaOg8Nkt9tWrJ_KasHH4u2RzZVg8b38JKarC9QISC9&s=10";
 const sachiehara              = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5fiSLXbpztTDgmgxFIyD2X0WFWUKARBoM-Pe5lpXrJQ&s=10";
+// Wish Dragon  (movies.js)
+const jimmywong               = "https://tse1.mm.bing.net/th?q=Jimmy+Wong+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const johncho                 = "https://tse1.mm.bing.net/th?q=John+Cho+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const constancewu             = "https://tse1.mm.bing.net/th?q=Constance+Wu+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const natashaliubordizzo      = "https://tse1.mm.bing.net/th?q=Natasha+Liu+Bordizzo+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const jimmyoyang              = "https://tse1.mm.bing.net/th?q=Jimmy+O+Yang+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const aaronyoo                = "https://tse1.mm.bing.net/th?q=Aaron+Yoo+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const willyunlee              = "https://tse1.mm.bing.net/th?q=Will+Yun+Lee+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const ronnychieng             = "https://tse1.mm.bing.net/th?q=Ronny+Chieng+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 
+// Josee, the Tiger and the Fish  (anime.js)
+const kayakiyohara            = "https://tse1.mm.bing.net/th?q=Kaya+Kiyohara+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const taishinakagawa          = "https://tse1.mm.bing.net/th?q=Taishi+Nakagawa+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const yumemiyamoto            = "https://tse1.mm.bing.net/th?q=Yume+Miyamoto+voice+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const kazuyukiokitsu          = "https://tse1.mm.bing.net/th?q=Kazuyuki+Okitsu+voice+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const lynn                    = "https://tse1.mm.bing.net/th?q=Lynn+Japanese+voice+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const chiemimatsutera         = "https://tse1.mm.bing.net/th?q=Chiemi+Matsutera+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const shintaromoriyama        = "https://tse1.mm.bing.net/th?q=Shintaro+Moriyama+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+
+// Into the Forest of Fireflies' Light  (anime.js)
+const ayanesakura             = "https://tse1.mm.bing.net/th?q=Ayane+Sakura+voice+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const kokiuchiyama            = "https://tse1.mm.bing.net/th?q=Koki+Uchiyama+voice+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const izumisawada             = "https://tse1.mm.bing.net/th?q=Izumi+Sawada+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const shinpachitsuji          = "https://tse1.mm.bing.net/th?q=Shinpachi+Tsuji+voice+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const hayatotaya              = "https://tse1.mm.bing.net/th?q=Hayato+Taya+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const kanehirayamamoto        = "https://tse1.mm.bing.net/th?q=Kanehira+Yamamoto+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+
+const norikohidaka      = "https://tse1.mm.bing.net/th?q=Noriko+Hidaka+voice+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const chikasakamoto     = "https://tse1.mm.bing.net/th?q=Chika+Sakamoto+voice+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const shigesatoitoi     = "https://tse1.mm.bing.net/th?q=Shigesato+Itoi+portrait&w=500&h=500&c=7&rs=1&p=0";
+const sumishimamoto     = "https://tse1.mm.bing.net/th?q=Sumi+Shimamoto+voice+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const hitoshitakagi     = "https://tse1.mm.bing.net/th?q=Hitoshi+Takagi+voice+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const toshiyukiamagasa  = "https://tse1.mm.bing.net/th?q=Toshiyuki+Amagasa+voice+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const tanniekitabayashi = "https://tse1.mm.bing.net/th?q=Tanie+Kitabayashi+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const megumiogata       = "https://tse1.mm.bing.net/th?q=Megumi+Ogata+voice+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const mikakokomatsu     = "https://tse1.mm.bing.net/th?q=Mikako+Komatsu+voice+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const yuichinakamura    = "https://tse1.mm.bing.net/th?q=Yuichi+Nakamura+voice+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const takahirosakurai   = "https://tse1.mm.bing.net/th?q=Takahiro+Sakurai+voice+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const tomokazusugita    = "https://tse1.mm.bing.net/th?q=Tomokazu+Sugita+voice+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 return {
 
 
@@ -797,12 +835,15 @@ fivecentimeterspersecond: {
   hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596626/804299_ijxbwp.jpg",
   poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596626/5_Centimeters_Per_Second_ivnqv1.jpg",
 
-  trailers: [
-    { id: "", alt: "Official Trailer", thumb: "" },
-    { id: "", alt: "Trailer Clip 2",   thumb: "" },
-    { id: "", alt: "Trailer Clip 3",   thumb: "" }
-  ],
-
+// 5 Centimeters per Second
+trailers: [
+{ 
+      id: "jHxfDWWmEyw",
+    alt: "Official Japanese HD Trailer",
+    thumb: "https://img.youtube.com/vi/aVprFtRrjzE/hqdefault.jpg"
+},
+    { id: "xTFGbhH7to0", alt: "Live Action Official Trailer", thumb: "https://img.youtube.com/vi/xTFGbhH7to0/hqdefault.jpg" }
+],
   cast: [
     { name: "Kenji Mizuhashi", role: "Takaki Toono (voice)",     img: kenjimizuhashi },
     { name: "Yoshimi Kondo",   role: "Akari Shinohara (voice)",  img: yoshimikondo },
@@ -848,7 +889,7 @@ graveofthefireflies: {
 trailers: [
   { id: "lhlh7JVcTt8", alt: "Official Netflix Trailer", thumb: "https://img.youtube.com/vi/lhlh7JVcTt8/hqdefault.jpg" },
   { id: "4vPeTSRd580", alt: "Official Trailer", thumb: "https://img.youtube.com/vi/4vPeTSRd580/hqdefault.jpg" },
-  { id: "", alt: "Trailer Clip 3", thumb: "" }
+ 
 ],
 
   cast: [
@@ -892,12 +933,11 @@ tunneltosummer: {
   hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596625/wp13392419-the-tunnel-to-summer-the-exit-of-goodbyes-wallpapers_bp9xt5.jpg",
   poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596624/Anime_The_tunnel_to_summer_the_exit_of_goodbyes_z335tk.jpg",
 
-  trailers: [
-    { id: "", alt: "Official Trailer", thumb: "" },
-    { id: "", alt: "Trailer Clip 2",   thumb: "" },
-    { id: "", alt: "Trailer Clip 3",   thumb: "" }
-  ],
-
+// The Tunnel to Summer, the Exit of Goodbyes
+trailers: [
+    { id: "29KybHTiCqc", alt: "Official Japanese Trailer", thumb: "https://img.youtube.com/vi/29KybHTiCqc/hqdefault.jpg" },
+    {     id: "9t-9SZ7wgQo", alt: "Official English Dub Trailer | HIDIVE", thumb: "https://img.youtube.com/vi/gBa7pP9mgGI/hqdefault.jpg" }
+],
   cast: [
     { name: "Oji Suzuka",       role: "Kaoru Tono (voice)",         img: ojisuzuka },
     { name: "Marie Iitoyo",     role: "Anzu Hanashiro (voice)",     img: marieiitoyo },
@@ -942,11 +982,11 @@ girlwholeaptthroughtime: {
   hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596625/wp6303196-the-girl-who-leapt-through-time-wallpapers_wm3jpo.jpg",
   poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797596625/The_Girl_Who_Leapt_Through_Time_2006_evjaql.jpg",
 
-  trailers: [
-    { id: "", alt: "Official Trailer", thumb: "" },
-    { id: "", alt: "Trailer Clip 2",   thumb: "" },
-    { id: "", alt: "Trailer Clip 3",   thumb: "" }
-  ],
+// The Girl Who Leapt Through Time
+trailers: [
+    { id: "ge-CeHgimHU", alt: "Official Japanese Theatrical Trailer | KADOKAWAanime", thumb: "https://img.youtube.com/vi/ge-CeHgimHU/hqdefault.jpg" },
+    { id: "ny6t6tLLhtI", alt: "Official Trailer | GKIDS", thumb: "https://img.youtube.com/vi/ny6t6tLLhtI/hqdefault.jpg" }
+],
 
   cast: [
     { name: "Riisa Naka",        role: "Makoto Konno (voice)",     img: riisanaka },
@@ -956,7 +996,254 @@ girlwholeaptthroughtime: {
     { name: "Sachie Hara",       role: "Aunt Witch (voice)",       img: sachiehara }
   ]
 },
+wishdragon: {
+  title: "Wish Dragon",
+  director: "Chris Appelhans",
+  genres: ["Animation", "Adventure", "Comedy"],
+  pills: ["2021", "1H 39M", "IMDb 7.2", "PG"],
+  overview:
+    "Determined teen Din longs to reconnect with his childhood best friend, Li Na. When he meets Long, a cynical but all-powerful wish-granting dragon, he gets three wishes, and learns that real happiness isn't found in wealth.",
+  language: "Dual Audio (English, japanese)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1TDh5S9OMebkxu7bra8TE-dklrXiYKvZ-/view?usp=sharing",
 
+  accent: "232, 48, 128",
+  theme: {
+    buttonColor: "#e2307f",
+    buttonGlow: "rgba(236, 56, 140, 0.5)",
+    lineColor: "#c8a4f0",
+    backHover: "#e2307f",
+    castHover: "#c8a4f0",
+    cardHover: "#c8a4f0",
+    playHover: "#f0509a",
+    cautionColor: "#e2cdf8",
+    textColor: "#f8f0fa",
+    castRoleColor: "#a894c0",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(20, 10, 36, 0.97) 0%, rgba(20, 10, 36, 0.62) 44%, transparent 72%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(226, 48, 127, 0.2) 0%, transparent 55%), linear-gradient(160deg, #3a1c58 0%, #140a24 100%)",
+    castBackground: "linear-gradient(180deg, #140a24 0%, #261240 100%)",
+    reviewsBackground: "linear-gradient(180deg, #261240 0%, #3c1c5c 60%, #521a58 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797684683/wp9347565-wish-dragon-netflix-wallpapers_eklrkk.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797684686/Wish_Dragon_2023___pee3js.jpg",
+
+trailers: [
+    { id: "uWIRyU5fuzU", alt: "Official Trailer | Netflix", thumb: "https://img.youtube.com/vi/uWIRyU5fuzU/hqdefault.jpg" },
+    { id: "FfubD6zbSsk", alt: "Official Trailer | Sony Pictures Animation", thumb: "https://img.youtube.com/vi/FfubD6zbSsk/hqdefault.jpg" }
+],
+
+  cast: [
+    { name: "Jimmy Wong",           role: "Din (voice)",          img: jimmywong },
+    { name: "John Cho",             role: "Long (voice)",         img: johncho },
+    { name: "Constance Wu",         role: "Mrs. Song (voice)",    img: constancewu },
+    { name: "Natasha Liu Bordizzo", role: "Li Na (voice)",        img: natashaliubordizzo },
+    { name: "Jimmy O. Yang",        role: "Short Goon (voice)",   img: jimmyoyang },
+    { name: "Aaron Yoo",            role: "Pockets (voice)",      img: aaronyoo },
+    { name: "Will Yun Lee",         role: "Mr. Wong (voice)",     img: willyunlee },
+    { name: "Ronny Chieng",         role: "Pipa God (voice)",     img: ronnychieng }
+  ]
+},
+
+joseethetigerandthefish: {
+  title: "Josee, the Tiger and the Fish",
+  director: "Kotaro Tamura",
+  genres: ["Animation", "Drama", "Romance"],
+  pills: ["2020", "1H 38M", "IMDb —", "PG"],
+  overview:
+    "With dreams of diving abroad, college student Tsuneo takes a job assisting Josee, an artist whose imagination takes her far beyond her wheelchair. Together they push each other toward places they never thought possible.",
+  language: "Dual Audio (English, japanese)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1dUastwG6NHa9SRX2bSITXQbz6z_xJ0uD/view?usp=sharing",
+
+  accent: "47, 165, 154",
+  theme: {
+    buttonColor: "#2fa59a",
+    buttonGlow: "rgba(50, 176, 164, 0.5)",
+    lineColor: "#f0d060",
+    backHover: "#f0c030",
+    castHover: "#f0d060",
+    cardHover: "#f0d060",
+    playHover: "#46bcb0",
+    cautionColor: "#f6e49a",
+    textColor: "#f0f8f6",
+    castRoleColor: "#8fb0aa",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(6, 22, 22, 0.97) 0%, rgba(6, 22, 22, 0.62) 44%, transparent 72%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(240, 192, 48, 0.14) 0%, transparent 55%), linear-gradient(160deg, #124a46 0%, #061616 100%)",
+    castBackground: "linear-gradient(180deg, #061616 0%, #0c2c2a 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0c2c2a 0%, #124a46 60%, #3a4a1a 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797684720/1210457_jriyu2.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797684725/Watch_Josee_the_Tiger_and_the_Fish_Full_Movie_HD_facts_Online_btfcyc.jpg",
+
+trailers: [
+  { id: "laGNYidHk9g", alt: "Japanese 30-Second Trailer", thumb: "https://img.youtube.com/vi/laGNYidHk9g/hqdefault.jpg" },
+{ id: "sw07I2OH4Ho", alt: "Official Japanese Full Trailer", thumb: "https://img.youtube.com/vi/sw07I2OH4Ho/hqdefault.jpg" }
+],
+  cast: [
+    { name: "Kaya Kiyohara",     role: "Josee / Kumiko Yamamura (voice)", img: kayakiyohara },
+    { name: "Taishi Nakagawa",   role: "Tsuneo Suzukawa (voice)",         img: taishinakagawa },
+    { name: "Yume Miyamoto",     role: "Mai Ninomiya (voice)",            img: yumemiyamoto },
+    { name: "Kazuyuki Okitsu",   role: "Hayato Matsuura (voice)",         img: kazuyukiokitsu },
+    { name: "Lynn",              role: "Kana Kishimoto (voice)",          img: lynn },
+    { name: "Chiemi Matsutera",  role: "Chizu Yamamura (voice)",          img: chiemimatsutera },
+    { name: "Shintaro Moriyama", role: "Nishida (voice)",                 img: shintaromoriyama }
+  ]
+},
+
+forestoffirefliess: {
+  title: "Into the Forest of Fireflies' Light",
+  director: "Takahiro Omori",
+  genres: ["Animation", "Fantasy", "Romance"],
+  pills: ["2011", "45M", "IMDb 7.8", "G"],
+  overview:
+    "While visiting her grandfather, six-year-old Hotaru gets lost in a mountain forest said to be home to spirits. There she meets Gin, a strange masked boy who is neither human nor spirit, and a rule that they can never touch.",
+  language: "Dual Audio (English, japanese)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1FzzHbS2A-5RdxEa26vN6LqMnquIQsFDI/view?usp=sharing",
+
+  accent: "200, 220, 80",
+  theme: {
+    buttonColor: "#c8dc50",
+    buttonTextColor: "#111111",
+    buttonGlow: "rgba(200, 220, 80, 0.45)",
+    lineColor: "#b8d070",
+    backHover: "#d9553a",
+    castHover: "#b8d070",
+    cardHover: "#b8d070",
+    playHover: "#dcec6c",
+    cautionColor: "#dce8a0",
+    textColor: "#eef3e4",
+    castRoleColor: "#8c9a78",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(4, 7, 20, 0.96) 0%, rgba(4, 7, 20, 0.5) 40%, transparent 66%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(200, 220, 80, 0.14) 0%, transparent 55%), linear-gradient(160deg, #14264a 0%, #04071a 100%)",
+    castBackground: "linear-gradient(180deg, #04071a 0%, #0a1330 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0a1330 0%, #14264a 60%, #1c3a3a 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797684689/wp2390526-hotarubi-no-mori-e-wallpapers_wtudno.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797684692/858991328923017899_qhnplv.jpg",
+
+// The Forest of Fireflies' Light
+trailers: [
+    { id: "zOc3pbvFAww", alt: "Hotarubi no Mori e Trailer", thumb: "https://img.youtube.com/vi/zOc3pbvFAww/hqdefault.jpg" },
+    { id: "uVPZwPJ80RQ", alt: "Japanese Movie Trailer", thumb: "https://img.youtube.com/vi/uVPZwPJ80RQ/hqdefault.jpg" }
+],
+  cast: [
+    { name: "Ayane Sakura",      role: "Hotaru Takegawa (voice)",     img: ayanesakura },
+    { name: "Koki Uchiyama",     role: "Gin (voice)",                 img: kokiuchiyama },
+    { name: "Izumi Sawada",      role: "Hotaru's Mother (voice)",     img: izumisawada },
+    { name: "Shinpachi Tsuji",   role: "Hotaru's Grandfather (voice)", img: shinpachitsuji },
+    { name: "Hayato Taya",       role: "Ryouta (voice)",              img: hayatotaya },
+    { name: "Kanehira Yamamoto", role: "Shadow (voice)",              img: kanehirayamamoto }
+  ]
+},
+
+
+myneighbortotoro: {
+  title: "My Neighbor Totoro",
+  director: "Hayao Miyazaki",
+  genres: ["Animation", "Fantasy", "Family", "Anime"],
+  pills: ["1988", "1H 26M", "IMDb 8.1", "G"],
+  overview:
+    "Two sisters, Satsuki and Mei, move to the countryside with their father to be closer to their ill mother. There they meet gentle forest spirits, including the huge and friendly Totoro, and find magic in the everyday.",
+  language: "Dual Audio (English, Japanese)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "",
+
+  accent: "92, 170, 78",
+  theme: {
+    buttonColor: "#4f9a3f",
+    buttonGlow: "rgba(92, 170, 78, 0.5)",
+    lineColor: "#f0d66a",
+    backHover: "#4f9a3f",
+    castHover: "#f0d66a",
+    cardHover: "#f0d66a",
+    playHover: "#6dbb58",
+    cautionColor: "#f4e39a",
+    textColor: "#eef6e8",
+    castRoleColor: "#9db596",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(6, 22, 20, 0.97) 0%, rgba(6, 22, 20, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(92, 170, 78, 0.22) 0%, transparent 55%), linear-gradient(160deg, #123a34 0%, #061614 100%)",
+    castBackground: "linear-gradient(180deg, #061614 0%, #0c2a25 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0c2a25 0%, #163f33 60%, #24502f 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797684663/wp3353929-my-neighbor-totoro-hd-wallpapers_fkscbu.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797684672/my_neighbor_totoro_1_q3npjg.jpg",
+
+ // My Neighbor Totoro
+trailers: [
+    { id: "92a7Hj0ijLs", alt: "Original Movie Trailer", thumb: "https://img.youtube.com/vi/92a7Hj0ijLs/hqdefault.jpg" },
+    { id: "HaLISMAGdOE", alt: "Official English Trailer", thumb: "https://img.youtube.com/vi/HaLISMAGdOE/hqdefault.jpg" }
+
+],
+  cast: [
+    { name: "Noriko Hidaka",     role: "Satsuki Kusakabe (voice)", img: norikohidaka },
+    { name: "Chika Sakamoto",    role: "Mei Kusakabe (voice)",     img: chikasakamoto },
+    { name: "Hitoshi Takagi",    role: "Totoro (voice)",           img: hitoshitakagi },
+    { name: "Shigesato Itoi",    role: "Tatsuo Kusakabe (voice)",  img: shigesatoitoi },
+    { name: "Sumi Shimamoto",    role: "Yasuko Kusakabe (voice)",  img: sumishimamoto },
+    { name: "Toshiyuki Amagasa", role: "Kanta Ogaki (voice)",      img: toshiyukiamagasa },
+    { name: "Tanie Kitabayashi", role: "Granny (voice)",           img: tanniekitabayashi }
+  ]
+},
+
+jujutsukaisen0: {
+  title: "Jujutsu Kaisen 0",
+  director: "Sunghoo Park",
+  genres: ["Animation", "Action", "Fantasy", "Anime"],
+  pills: ["2021", "1H 45M", "IMDb 7.6", "R"],
+  overview:
+    "Yuta Okkotsu is haunted by the cursed spirit of his childhood friend Rika. He enrolls at Tokyo Jujutsu High under Satoru Gojo, where he learns to control his power, and soon faces the sorcerer Suguru Geto and his army of curses.",
+  language: "Dual Audio (English, Japanese)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "",
+
+  accent: "240, 150, 40",
+  theme: {
+    buttonColor: "#f09628",
+    buttonTextColor: "#111111",
+    buttonGlow: "rgba(240, 150, 40, 0.5)",
+    lineColor: "#4aa8ff",
+    backHover: "#f09628",
+    castHover: "#4aa8ff",
+    cardHover: "#4aa8ff",
+    playHover: "#f5a846",
+    cautionColor: "#ff8a6a",
+    textColor: "#eef2fb",
+    castRoleColor: "#8f9bb8",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(4, 8, 26, 0.97) 0%, rgba(4, 8, 26, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(240, 150, 40, 0.2) 0%, transparent 55%), linear-gradient(160deg, #10224f 0%, #040a1a 100%)",
+    castBackground: "linear-gradient(180deg, #040a1a 0%, #0a1634 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0a1634 0%, #1a1c4a 60%, #3a1a3e 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797684759/Autumn_Leaves_Anime_Portrait_f1ejff_gbeu0p.png",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797684728/Jujutsu_Kaisen_0_sl6n5l.jpg",
+
+// Jujutsu Kaisen: Hidden Inventory / Premature Death
+trailers: [
+    { id: "X1ZWOFHHfW4", alt: "Official Trailer | TOHO Animation", thumb: "https://img.youtube.com/vi/X1ZWOFHHfW4/hqdefault.jpg" },
+    { id: "V6tZVo6JoPA", alt: "Official Movie Trailer", thumb: "https://img.youtube.com/vi/V6tZVo6JoPA/hqdefault.jpg" }
+],
+
+  cast: [
+    { name: "Megumi Ogata",     role: "Yuta Okkotsu (voice)",   img: megumiogata },
+    { name: "Kana Hanazawa",    role: "Rika Orimoto (voice)",   img: kanahanazawa },
+    { name: "Yuichi Nakamura",  role: "Satoru Gojo (voice)",    img: yuichinakamura },
+    { name: "Takahiro Sakurai", role: "Suguru Geto (voice)",    img: takahirosakurai },
+    { name: "Mikako Komatsu",   role: "Maki Zenin (voice)",     img: mikakokomatsu },
+    { name: "Koki Uchiyama",    role: "Toge Inumaki (voice)",   img: kokiuchiyama },
+    { name: "Tomokazu Sugita",  role: "Panda (voice)",          img: tomokazusugita }
+  ]
+},
 };
 
 })();
