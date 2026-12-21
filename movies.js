@@ -2391,7 +2391,7 @@ thesocialnetwork: {
     "As Harvard student Mark Zuckerberg creates the social networking site that would become Facebook, he is sued by the twins who claimed he stole their idea, and by the co-founder who was later squeezed out of the business.",
   language: "Dual Audio (English, Hindi)",
   caution: "Dual Audio is available when you download the movie",
-  watchLink: "https://drive.google.com/file/d/1uOczrytvN99uuTCy_Fe1ruzqEFopE-Hj/view?usp=sharing",
+  watchLink: "https://drive.google.com/file/d/1cWB11GSh86sPcSSWngNIwBxVPe1xU8ME/view?usp=sharing",
 
   accent: "74, 122, 156",
   theme: {
