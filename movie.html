@@ -463,8 +463,6 @@
 
         .close {
             position: absolute;
-            background: transparent;
-            border: 0;
             top: 20px;
             right: 30px;
             font-size: 45px;
@@ -1069,30 +1067,6 @@
                 width: 110px;
             }
         }
-    
-        /* Drive movie player on phones: the frame fills the screen, Drive centres the video inside it */
-        @media (max-width: 768px), (max-height: 500px) {
-            .popup.drive {
-                background: #1f1f1f;
-                flex-direction: column;
-                justify-content: flex-start;
-                padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
-            }
-            .popup.drive .close { position: static; align-self: flex-end; margin: 6px 14px; font-size: 28px; }
-            /* draw Drive's player on a bigger canvas, then shrink it to 75% so all its buttons fit */
-            .popup.drive #playerBox { display: block !important; position: relative; flex: 1; min-height: 0; width: 100%; overflow: hidden; }
-            .popup.drive iframe {
-                position: absolute;
-                top: 0;
-                left: 0;
-                width: 133.34%;
-                height: 133.34%;
-                aspect-ratio: auto;
-                border-radius: 0;
-                transform: scale(0.75);
-                transform-origin: 0 0;
-            }
-        }
     </style>
 </head>
 
@@ -1135,7 +1109,7 @@
                         </div>
 
                         <div class="button-group">
-                            <a class="watch_now" id="watchBtn" href="#" role="button">▶ Watch Now</a>
+                            <a class="watch_now" id="watchBtn" href="#" target="_blank" rel="noopener">▶ Watch Now</a>
                             <p class="caution" id="caution"></p>
                         </div>
                     </div>
@@ -1146,7 +1120,7 @@
 
             <!-- Video popup -->
             <div class="popup" id="popup">
-                <button class="close" type="button" onclick="closeVideo()" aria-label="Close video">✖</button>
+                <span class="close" onclick="closeVideo()">✖</span>
                 <div id="playerBox" style="display:contents"></div>
             </div>
         </section>
@@ -1232,19 +1206,6 @@
             return 'https://www.google.com/search?q=' + encodeURIComponent(name);
         }
 
-        // On Android, open Google Drive links in Chrome instead of the Drive app
-        // (the Drive app can't play some files, e.g. HEVC .mkv)
-        function chromeLink(url) {
-            if (!url || !/Android/i.test(navigator.userAgent)) return url;
-            if (!/(drive|docs)\.google\.com/.test(url)) return url;
-            try {
-                const u = new URL(url);
-                return 'intent://' + u.host + u.pathname + u.search +
-                    '#Intent;scheme=https;package=com.android.chrome;' +
-                    'S.browser_fallback_url=' + encodeURIComponent(url) + ';end';
-            } catch (e) { return url; }
-        }
-
         function el(tag, className, text) {
             const e = document.createElement(tag);
             if (className) e.className = className;
@@ -1293,17 +1254,8 @@
             $('overview').textContent = m.overview;
             $('language').textContent = 'Language: ' + m.language;
             $('caution').textContent = m.caution || '';
-            // Play Google Drive videos inside MovieLab instead of opening Drive
-            // or a new browser tab. The file must be shared as "Anyone with the link".
-            if (m.watchLink) {
-                $('watchBtn').href = '#';
-                $('watchBtn').addEventListener('click', function (e) {
-                    e.preventDefault();
-                    openDriveVideo(m.watchLink);
-                });
-            } else {
-                $('watchBtn').addEventListener('click', function (e) { e.preventDefault(); });
-            }
+            if (m.watchLink) $('watchBtn').href = m.watchLink;
+            else $('watchBtn').addEventListener('click', function (e) { e.preventDefault(); });
 
             m.pills.forEach(function (p) { $('pills').appendChild(el('span', 'pill', p)); });
 
@@ -1357,56 +1309,13 @@
             });
         }
 
-        // ===== 3. Video popup =====
+        // ===== 3. Trailer popup =====
         const popup = $('popup');
         const playerBox = $('playerBox');
-
-        // Convert a Google Drive share URL into its embeddable preview URL.
-      function getDrivePreviewUrl(url) {
-    try {
-        const parsed = new URL(url);
-
-        const match = parsed.pathname.match(/\/file\/d\/([^/]+)/);
-
-        const fileId = match
-            ? match[1]
-            : parsed.searchParams.get("id");
-
-        if (!fileId) return null;
-
-        return `https://drive.google.com/file/d/${encodeURIComponent(fileId)}/preview`;
-
-    } catch (error) {
-        console.error("Invalid video URL:", error);
-        return null;
-    }
-}
-        function openDriveVideo(url) {
-            const previewUrl = getDrivePreviewUrl(url);
-            if (!previewUrl) {
-                $('caution').textContent = 'This video link is not a supported Google Drive file link.';
-                return;
-            }
-
-            playerBox.textContent = '';
-            const frame = document.createElement('iframe');
-            // no "allow-popups": the pop-out button can't open the Drive app
-            frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-forms allow-presentation');
-            frame.src = previewUrl;
-            frame.title = 'Movie video player';
-            frame.setAttribute('allow', 'autoplay; encrypted-media; fullscreen; picture-in-picture');
-            frame.setAttribute('allowfullscreen', '');
-            frame.referrerPolicy = 'strict-origin-when-cross-origin';
-            playerBox.appendChild(frame);
-            popup.classList.add('drive');
-            popup.style.display = 'flex';
-            document.body.style.overflow = 'hidden';
-        }
 
         // A fresh iframe is made each time and removed on close, so the trailer
         // never adds entries to the browser history (that was breaking the Back arrow).
         function openVideo(videoId) {
-            popup.classList.remove('drive');
             playerBox.textContent = '';
             const f = document.createElement('iframe');
             f.setAttribute('allow', 'autoplay; encrypted-media');
@@ -1419,7 +1328,6 @@
         function closeVideo() {
             popup.style.display = 'none';
             playerBox.textContent = '';
-            document.body.style.overflow = '';
         }
 
         popup.onclick = function (e) {
