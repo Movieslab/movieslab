@@ -1079,7 +1079,19 @@
                 padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
             }
             .popup.drive .close { position: static; align-self: flex-end; margin: 6px 14px; font-size: 28px; }
-            .popup.drive iframe { flex: 1; min-height: 0; width: 100%; height: auto; aspect-ratio: auto; border-radius: 0; }
+            /* draw Drive's player on a bigger canvas, then shrink it to 75% so all its buttons fit */
+            .popup.drive #playerBox { display: block !important; position: relative; flex: 1; min-height: 0; width: 100%; overflow: hidden; }
+            .popup.drive iframe {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 133.34%;
+                height: 133.34%;
+                aspect-ratio: auto;
+                border-radius: 0;
+                transform: scale(0.75);
+                transform-origin: 0 0;
+            }
         }
     </style>
 </head>
