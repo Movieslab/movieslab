@@ -1069,6 +1069,17 @@
                 width: 110px;
             }
         }
+    
+        /* Drive movie player on phones (portrait and landscape): use the whole screen */
+        @media (max-width: 768px), (max-height: 500px) {
+            .popup.drive {
+                flex-direction: column;
+                justify-content: flex-start;
+                padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
+            }
+            .popup.drive .close { position: static; align-self: flex-end; margin: 4px 14px; font-size: 30px; }
+            .popup.drive iframe { flex: 1; min-height: 0; width: 100%; height: auto; aspect-ratio: auto; border-radius: 0; }
+        }
     </style>
 </head>
 
@@ -1366,12 +1377,15 @@
 
             playerBox.textContent = '';
             const frame = document.createElement('iframe');
+            // no "allow-popups": the pop-out button can't open the Drive app
+            frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-forms allow-presentation');
             frame.src = previewUrl;
             frame.title = 'Movie video player';
             frame.setAttribute('allow', 'autoplay; encrypted-media; fullscreen; picture-in-picture');
             frame.setAttribute('allowfullscreen', '');
             frame.referrerPolicy = 'strict-origin-when-cross-origin';
             playerBox.appendChild(frame);
+            popup.classList.add('drive');
             popup.style.display = 'flex';
             document.body.style.overflow = 'hidden';
         }
@@ -1379,6 +1393,7 @@
         // A fresh iframe is made each time and removed on close, so the trailer
         // never adds entries to the browser history (that was breaking the Back arrow).
         function openVideo(videoId) {
+            popup.classList.remove('drive');
             playerBox.textContent = '';
             const f = document.createElement('iframe');
             f.setAttribute('allow', 'autoplay; encrypted-media');
