@@ -1222,15 +1222,15 @@
         // On Android, open Google Drive links in Chrome instead of the Drive app
         // (the Drive app can't play some files, e.g. HEVC .mkv)
         function chromeLink(url) {
-            if (!url || !/Android/i.test(navigator.userAgent)) return url;
-            if (!/(drive|docs)\.google\.com/.test(url)) return url;
-            try {
-                const u = new URL(url);
-                return 'intent://' + u.host + u.pathname + u.search +
-                    '#Intent;scheme=https;package=com.android.chrome;' +
-                    'S.browser_fallback_url=' + encodeURIComponent(url) + ';end';
-            } catch (e) { return url; }
-        }
+            if (m.watchLink) {
+    const previewUrl = getDrivePreviewUrl(m.watchLink);
+
+    if (previewUrl) {
+        $('watchBtn').href = chromeLink(previewUrl);
+        $('watchBtn').target = '_blank';
+        $('watchBtn').rel = 'noopener noreferrer';
+    }
+}
 
         function el(tag, className, text) {
             const e = document.createElement(tag);
