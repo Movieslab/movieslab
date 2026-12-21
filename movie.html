@@ -1206,6 +1206,19 @@
             return 'https://www.google.com/search?q=' + encodeURIComponent(name);
         }
 
+        // On Android, open Google Drive links in Chrome instead of the Drive app
+        // (the Drive app can't play some files, e.g. HEVC .mkv)
+        function chromeLink(url) {
+            if (!url || !/Android/i.test(navigator.userAgent)) return url;
+            if (!/(drive|docs)\.google\.com/.test(url)) return url;
+            try {
+                const u = new URL(url);
+                return 'intent://' + u.host + u.pathname + u.search +
+                    '#Intent;scheme=https;package=com.android.chrome;' +
+                    'S.browser_fallback_url=' + encodeURIComponent(url) + ';end';
+            } catch (e) { return url; }
+        }
+
         function el(tag, className, text) {
             const e = document.createElement(tag);
             if (className) e.className = className;
@@ -1254,7 +1267,7 @@
             $('overview').textContent = m.overview;
             $('language').textContent = 'Language: ' + m.language;
             $('caution').textContent = m.caution || '';
-            if (m.watchLink) $('watchBtn').href = m.watchLink;
+            if (m.watchLink) $('watchBtn').href = chromeLink(m.watchLink);
             else $('watchBtn').addEventListener('click', function (e) { e.preventDefault(); });
 
             m.pills.forEach(function (p) { $('pills').appendChild(el('span', 'pill', p)); });
