@@ -468,7 +468,25 @@ const talulahriley       = "https://tse1.mm.bing.net/th?q=Talulah+Riley+actress+
 const josephgordonlevitt = "https://tse1.mm.bing.net/th?q=Joseph+Gordon+Levitt+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 const marioncotillard    = "https://tse1.mm.bing.net/th?q=Marion+Cotillard+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
 
-
+const helenhunt         = "https://tse1.mm.bing.net/th?q=Helen+Hunt+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const nicksearcy        = "https://tse1.mm.bing.net/th?q=Nick+Searcy+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const chrisnoth         = "https://tse1.mm.bing.net/th?q=Chris+Noth+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const lariwhite         = "https://tse1.mm.bing.net/th?q=Lari+White+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const jonvoight         = "https://tse1.mm.bing.net/th?q=Jon+Voight+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const emmanuellebeart   = "https://tse1.mm.bing.net/th?q=Emmanuelle+Beart+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const jeanreno          = "https://tse1.mm.bing.net/th?q=Jean+Reno+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const vingrhames        = "https://tse1.mm.bing.net/th?q=Ving+Rhames+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const kristinscottthomas = "https://tse1.mm.bing.net/th?q=Kristin+Scott+Thomas+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const vanessaredgrave   = "https://tse1.mm.bing.net/th?q=Vanessa+Redgrave+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const gabrielmacht      = "https://tse1.mm.bing.net/th?q=Gabriel+Macht+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const patrickjadams     = "https://tse1.mm.bing.net/th?q=Patrick+J+Adams+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const meghanmarkle      = "https://tse1.mm.bing.net/th?q=Meghan+Markle+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const sarahrafferty     = "https://tse1.mm.bing.net/th?q=Sarah+Rafferty+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const rickhoffman       = "https://tse1.mm.bing.net/th?q=Rick+Hoffman+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const ginatorres        = "https://tse1.mm.bing.net/th?q=Gina+Torres+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const wendellpierce     = "https://tse1.mm.bing.net/th?q=Wendell+Pierce+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const duleehill         = "https://tse1.mm.bing.net/th?q=Dule+Hill+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const amandaschull      = "https://tse1.mm.bing.net/th?q=Amanda+Schull+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
 // John Wick
 const michaelnyqvist  = "https://tse1.mm.bing.net/th?q=Michael+Nyqvist+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 const alfieallen      = "https://tse1.mm.bing.net/th?q=Alfie+Allen+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
@@ -485,7 +503,10 @@ const common            = "https://tse1.mm.bing.net/th?q=Common+rapper+actor+por
 const franconero        = "https://tse1.mm.bing.net/th?q=Franco+Nero+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 const peterstormare     = "https://tse1.mm.bing.net/th?q=Peter+Stormare+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 
-
+const paulapatton      = "https://tse1.mm.bing.net/th?q=Paula+Patton+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const vladimirmashkov  = "https://tse1.mm.bing.net/th?q=Vladimir+Mashkov+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const joshholloway     = "https://tse1.mm.bing.net/th?q=Josh+Holloway+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const anilkapoor       = "https://tse1.mm.bing.net/th?q=Anil+Kapoor+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 // John Wick: Chapter 3 - Parabellum
 const markdacascos    = "https://tse1.mm.bing.net/th?q=Mark+Dacascos+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 const asiakatedillon  = "https://tse1.mm.bing.net/th?q=Asia+Kate+Dillon+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
@@ -981,7 +1002,10 @@ const matthiasschoenaerts     = "https://tse1.mm.bing.net/th?q=Matthias+Schoenae
 const everidley               = "https://tse1.mm.bing.net/th?q=Eve+Ridley+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
 const davidkrumholtz          = "https://tse1.mm.bing.net/th?q=David+Krumholtz+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 const emilybeecham            = "https://tse1.mm.bing.net/th?q=Emily+Beecham+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
-
+const anthonymackie  = "https://tse1.mm.bing.net/th?q=Anthony+Mackie+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const letitiawright  = "https://tse1.mm.bing.net/th?q=Letitia+Wright+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const chadwickboseman = "https://tse1.mm.bing.net/th?q=Chadwick+Boseman+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const paulbettany    = "https://tse1.mm.bing.net/th?q=Paul+Bettany+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 // Wolf Man
 const christopherabbott       = "https://tse1.mm.bing.net/th?q=Christopher+Abbott+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 const juliagarner             = "https://tse1.mm.bing.net/th?q=Julia+Garner+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
@@ -993,7 +1017,11 @@ const robintunney    = "";   // Robin Tunney
 const timkang        = "";   // Tim Kang
 const owainyeoman    = "";   // Owain Yeoman
 const amandarighetti = ""; 
-
+const caileespaeny = "https://tse1.mm.bing.net/th?q=Cailee+Spaeny+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const davidjonsson = "https://tse1.mm.bing.net/th?q=David+Jonsson+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const archierenaux = "https://tse1.mm.bing.net/th?q=Archie+Renaux+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const spikefearn   = "https://tse1.mm.bing.net/th?q=Spike+Fearn+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const aileenwu     = "https://tse1.mm.bing.net/th?q=Aileen+Wu+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
 // Crime 101
 const barrykeoghan            = "https://tse1.mm.bing.net/th?q=Barry+Keoghan+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 const nicknolte               = "https://tse1.mm.bing.net/th?q=Nick+Nolte+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
@@ -1035,8 +1063,25 @@ const peterdinklage           = "https://tse1.mm.bing.net/th?q=Peter+Dinklage+ac
 const joshandresrivera        = "https://tse1.mm.bing.net/th?q=Josh+Andres+Rivera+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
 
 
+const ranbirkapoor    = "https://tse1.mm.bing.net/th?q=Ranbir+Kapoor+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const saipallavi      = "https://tse1.mm.bing.net/th?q=Sai+Pallavi+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const yash            = "https://tse1.mm.bing.net/th?q=Yash+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const sunnydeol       = "https://tse1.mm.bing.net/th?q=Sunny+Deol+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const ravidubey       = "https://tse1.mm.bing.net/th?q=Ravi+Dubey+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const arungovil       = "https://tse1.mm.bing.net/th?q=Arun+Govil+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const laradutta       = "https://tse1.mm.bing.net/th?q=Lara+Dutta+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const kajalaggarwal   = "https://tse1.mm.bing.net/th?q=Kajal+Aggarwal+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const rakulpreetsingh = "https://tse1.mm.bing.net/th?q=Rakul+Preet+Singh+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
 
 
+const hayleyatwell    = "https://tse1.mm.bing.net/th?q=Hayley+Atwell+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const seanharris      = "https://tse1.mm.bing.net/th?q=Sean+Harris+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const alecbaldwin     = "https://tse1.mm.bing.net/th?q=Alec+Baldwin+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const simonmcburney   = "https://tse1.mm.bing.net/th?q=Simon+McBurney+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const tomhollander    = "https://tse1.mm.bing.net/th?q=Tom+Hollander+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const michellemonaghan = "https://tse1.mm.bing.net/th?q=Michelle+Monaghan+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const vanessakirby    = "https://tse1.mm.bing.net/th?q=Vanessa+Kirby+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const pomklementieff  = "https://tse1.mm.bing.net/th?q=Pom+Klementieff+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
 // Clayface
 const tomrhysharries          = "https://ntvb.tmsimg.com/assets/assets/790509_v9_bb.jpg";
 const naomiackie              = "https://static.filmin.es/images/es/actor/24640/3/card_4_3.webp";
@@ -1045,7 +1090,14 @@ const daviddencik             = "https://images.aftonbladet-cdn.se/v2/images/797
 const joanaribeiro            = "https://ilarge.lisimg.com/image/19307268/971full-joana-ribeiro.jpg";
 
 
-
+const katherinewaterston = "https://tse1.mm.bing.net/th?q=Katherine+Waterston+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const dannymcbride       = "https://tse1.mm.bing.net/th?q=Danny+McBride+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const carmenejogo        = "https://tse1.mm.bing.net/th?q=Carmen+Ejogo+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const jussiesmollett     = "https://tse1.mm.bing.net/th?q=Jussie+Smollett+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const callihernandez     = "https://tse1.mm.bing.net/th?q=Callie+Hernandez+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const amyseimetz         = "https://tse1.mm.bing.net/th?q=Amy+Seimetz+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
+const doncheadle         = "https://tse1.mm.bing.net/th?q=Don+Cheadle+actor+portrait&w=500&h=500&c=7&rs=1&p=0";
+const danaigurira        = "https://tse1.mm.bing.net/th?q=Danai+Gurira+actress+portrait&w=500&h=500&c=7&rs=1&p=0";
 
 
 
@@ -1708,7 +1760,7 @@ deadpool2: {
     "After a personal tragedy, Wade Wilson forms the X-Force to protect a troubled young mutant from Cable, a brutal time-traveling soldier. Along the way he finds out what it takes to build a family, with plenty of gunfire and bad jokes.",
   language: "Dual Audio (English, Hindi)",
   caution: "Dual Audio is available when you download the movie",
-  watchLink: "https://drive.google.com/file/d/1T7BeA6eHpaDv949IkQpROXtbiU9cjp1r/view?usp=preview",
+  watchLink: "https://drive.google.com/file/d/1T7BeA6eHpaDv949IkQpROXtbiU9cjp1r/view?usp=sharing",
 
   accent: "200, 16, 46",
   theme: {
@@ -2020,7 +2072,7 @@ mastersoftheuniverse: {
     "Prince Adam must save his family and his world from the evil Skeletor. Teaming up with his closest allies, Teela and Duncan, also known as Man-At-Arms, he embraces his true destiny as He-Man, the most powerful man in the universe.",
   language: "Dual Audio (English, Hindi)",
   caution: "Dual Audio is available when you download the movie",
-  watchLink: "https://google.com/file/d/1Ih2fN6xiVMG2joDVBl_O15fblkmJGXPO/view?usp=sharing",
+  watchLink: "https://drive.google.com/file/d/1Ih2fN6xiVMG2joDVBl_O15fblkmJGXPO/view?usp=sharing",
 
   accent: "224, 72, 42",
   theme: {
@@ -2391,7 +2443,7 @@ thesocialnetwork: {
     "As Harvard student Mark Zuckerberg creates the social networking site that would become Facebook, he is sued by the twins who claimed he stole their idea, and by the co-founder who was later squeezed out of the business.",
   language: "Dual Audio (English, Hindi)",
   caution: "Dual Audio is available when you download the movie",
-  watchLink: "https://drive.google.com/file/d/1cWB11GSh86sPcSSWngNIwBxVPe1xU8ME/view?usp=sharing",
+  watchLink: "https://drive.google.com/file/d/1uOczrytvN99uuTCy_Fe1ruzqEFopE-Hj/view?usp=sharing",
 
   accent: "74, 122, 156",
   theme: {
@@ -8183,7 +8235,7 @@ thenotebook: {
   },
 
   hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797684668/wp2413473-the-notebook-wallpapers_aw76dz.jpg",
-  poster: "the_notebook_poster.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797684677/848084173623381148_l6pmij.jpg",
 
 trailers: [
     { id: "yDJIcYE32NU", alt: "Official Trailer", thumb: "https://img.youtube.com/vi/yDJIcYE32NU/hqdefault.jpg" },
@@ -8200,5 +8252,695 @@ trailers: [
     { name: "Sam Shepard",    role: "Frank Calhoun",        img: samshepard },
     { name: "Joan Allen",     role: "Anne Hamilton",        img: joanallen }
   ]
-}
+},
+
+alienCovenant: {
+  title: "Alien: Covenant",
+  director: "Ridley Scott",
+  genres: ["Sci-Fi", "Horror", "Thriller"],
+  pills: ["2017", "2H 2M", "IMDb 6.4", "R"],
+  overview:
+    "The crew of the colony ship Covenant lands on an uncharted paradise planet that turns out to be a dark, dangerous world. They meet David, the synthetic survivor of the Prometheus expedition, and find themselves hunted by a terrifying new threat.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1GxBeMq0lC1M5uvBmMrtvayHYlMKM_oif/view?usp=sharing",
+
+  accent: "74, 150, 190",
+  theme: {
+    buttonColor: "#3f86ad",
+    buttonGlow: "rgba(74, 150, 190, 0.5)",
+    lineColor: "#7fc4e6",
+    backHover: "#3f86ad",
+    castHover: "#7fc4e6",
+    cardHover: "#7fc4e6",
+    playHover: "#5aa6cf",
+    cautionColor: "#ff6b5a",
+    textColor: "#e3edf3",
+    castRoleColor: "#8ba2b0",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(4, 10, 16, 0.97) 0%, rgba(4, 10, 16, 0.6) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(74, 150, 190, 0.2) 0%, transparent 55%), linear-gradient(160deg, #14232e 0%, #04080c 100%)",
+    castBackground: "linear-gradient(180deg, #04080c 0%, #0b1822 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0b1822 0%, #14303f 60%, #1b4254 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797851372/341453_hwtdnx.jpg",
+  poster: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797851441/Alien__Covenant_2017_w4zoms.jpg",
+
+// Alien: Covenant
+trailers: [
+    { id: "svnAD0TApb8", alt: "Official Trailer | 20th Century FOX", thumb: "https://img.youtube.com/vi/svnAD0TApb8/hqdefault.jpg" },
+    { id: "H0VW6sg50Pk", alt: "Official Teaser Trailer | 20th Century FOX", thumb: "https://img.youtube.com/vi/H0VW6sg50Pk/hqdefault.jpg" }
+],
+  cast: [
+    { name: "Michael Fassbender", role: "David / Walter",   img: michaelfassbender },
+    { name: "Katherine Waterston", role: "Daniels",         img: katherinewaterston },
+    { name: "Billy Crudup",        role: "Oram",            img: billycrudup },
+    { name: "Danny McBride",       role: "Tennessee",       img: dannymcbride },
+    { name: "Demián Bichir",       role: "Lope",            img: demianbichir },
+    { name: "Carmen Ejogo",        role: "Karine",          img: carmenejogo },
+    { name: "Jussie Smollett",     role: "Ricks",           img: jussiesmollett },
+    { name: "Callie Hernandez",    role: "Upworth",         img: callihernandez },
+    { name: "Amy Seimetz",         role: "Faris",           img: amyseimetz }
+  ]
+},
+
+avengersEndgame: {
+  title: "Avengers: Endgame",
+  director: "Anthony Russo, Joe Russo",
+  genres: ["Action", "Adventure", "Sci-Fi"],
+  pills: ["2019", "3H 1M", "IMDb 8.4", "PG-13"],
+  overview:
+    "After Thanos wipes out half of all life, the remaining Avengers regroup to undo the damage. With the universe in ruins, they make one final stand to restore balance, whatever it costs them.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/17_SEq5V_JPB9ZtYpibqRs7y3S3May7Gu/view?usp=sharing",
+
+  accent: "150, 96, 232",
+  theme: {
+    buttonColor: "#8a54d8",
+    buttonGlow: "rgba(150, 96, 232, 0.55)",
+    lineColor: "#e8566a",
+    backHover: "#8a54d8",
+    castHover: "#e8566a",
+    cardHover: "#e8566a",
+    playHover: "#a678ee",
+    cautionColor: "#ff7a8a",
+    textColor: "#ece8fa",
+    castRoleColor: "#9a94bd",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(4, 3, 18, 0.97) 0%, rgba(4, 3, 18, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(150, 96, 232, 0.22) 0%, transparent 55%), linear-gradient(160deg, #1f1650 0%, #04030f 100%)",
+    castBackground: "linear-gradient(180deg, #04030f 0%, #0e0a2c 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0e0a2c 0%, #231552 60%, #3a1a5e 100%)"
+  },
+
+  hero: "https://res.cloudinary.com/dw3etjjn0/image/upload/v1797851872/1089104_s8k5h6.png",
+  poster: "",
+
+// Avengers: Endgame
+trailers: [
+    { id: "hA6hldpSTF8", alt: "Official Trailer 1 | Marvel Studios", thumb: "https://img.youtube.com/vi/hA6hldpSTF8/hqdefault.jpg" },
+    { id: "TcMBFSGVi1c", alt: "Official Trailer 2 | Marvel Studios", thumb: "https://img.youtube.com/vi/TcMBFSGVi1c/hqdefault.jpg" }
+],
+
+  cast: [
+    { name: "Robert Downey Jr.",  role: "Tony Stark / Iron Man",        img: robertdowneyjr },
+    { name: "Chris Evans",        role: "Steve Rogers / Captain America", img: chrisevans },
+    { name: "Chris Hemsworth",    role: "Thor",                         img: chrishemsworth },
+    { name: "Mark Ruffalo",       role: "Bruce Banner / Hulk",          img: markruffalo },
+    { name: "Scarlett Johansson", role: "Natasha Romanoff / Black Widow", img: scarlettjohansson },
+    { name: "Jeremy Renner",      role: "Clint Barton / Hawkeye",       img: jeremyrenner },
+    { name: "Paul Rudd",          role: "Scott Lang / Ant-Man",         img: paulrudd },
+    { name: "Brie Larson",        role: "Carol Danvers / Captain Marvel", img: brielarson },
+    { name: "Don Cheadle",        role: "James Rhodes / War Machine",   img: doncheadle },
+    { name: "Karen Gillan",       role: "Nebula",                       img: karengillan },
+    { name: "Danai Gurira",       role: "Okoye",                        img: danaigurira },
+    { name: "Bradley Cooper",     role: "Rocket (voice)",               img: bradleycooper },
+    { name: "Josh Brolin",        role: "Thanos",                       img: joshbrolin }
+  ]
+},
+castaway: {
+  title: "Cast Away",
+  director: "Robert Zemeckis",
+  genres: ["Adventure", "Drama"],
+  pills: ["2000", "2H 23M", "IMDb 7.8", "PG-13"],
+  overview:
+    "Systems analyst Chuck Noland is the lone survivor of a plane crash over the Pacific. Stranded on a deserted island, he must find a way to stay alive, hold on to his sanity and make it back to the woman he loves.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1ipkTdi97L5cfqqbGK-A_Y_aQ1_z_9Qv4/view?usp=drive_link",
+
+  accent: "58, 160, 170",
+  theme: {
+    buttonColor: "#2f9aa6",
+    buttonGlow: "rgba(58, 160, 170, 0.5)",
+    lineColor: "#d8b078",
+    backHover: "#2f9aa6",
+    castHover: "#d8b078",
+    cardHover: "#d8b078",
+    playHover: "#4ab8c4",
+    cautionColor: "#f0d49a",
+    textColor: "#eaf3f2",
+    castRoleColor: "#9db5b3",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(6, 20, 22, 0.97) 0%, rgba(6, 20, 22, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(58, 160, 170, 0.22) 0%, transparent 55%), linear-gradient(160deg, #123a40 0%, #061416 100%)",
+    castBackground: "linear-gradient(180deg, #061416 0%, #0d2a2e 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0d2a2e 0%, #1a3f40 60%, #4a3a28 100%)"
+  },
+
+  hero: "",
+  poster: "",
+
+// Cast Away (2000)
+trailers: [
+    { id: "4tVklCz2jcI", alt: "Official Trailer | 20th Century FOX", thumb: "https://img.youtube.com/vi/4tVklCz2jcI/hqdefault.jpg" },
+    { id: "4tVklCz2jcI", alt: "Cast Away #TBT Trailer", thumb: "https://img.youtube.com/vi/4tVklCz2jcI/hqdefault.jpg" }
+],
+
+  cast: [
+    { name: "Tom Hanks",  role: "Chuck Noland",       img: tomhanks },
+    { name: "Helen Hunt", role: "Kelly Frears",       img: helenhunt },
+    { name: "Nick Searcy", role: "Stan",              img: nicksearcy },
+    { name: "Chris Noth", role: "Jerry Lovett",       img: chrisnoth },
+    { name: "Lari White", role: "Bettina Peterson",   img: lariwhite }
+  ]
+},
+
+missionimpossible: {
+  title: "Mission: Impossible",
+  director: "Brian De Palma",
+  genres: ["Action", "Adventure", "Thriller"],
+  pills: ["1996", "1H 50M", "IMDb 7.2", "PG-13"],
+  overview:
+    "After a mission in Prague goes wrong, IMF agent Ethan Hunt is framed as a traitor. On the run, he must find the real mole and clear his name, with only a small team of outcasts to help him.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1KV79rU7vGCK3yDNRm-bkp_kj5DgOwlzj/view?usp=drive_link",
+
+  accent: "214, 40, 30",
+  theme: {
+    buttonColor: "#d62a1e",
+    buttonGlow: "rgba(214, 42, 30, 0.5)",
+    lineColor: "#5aa6b8",
+    backHover: "#d62a1e",
+    castHover: "#5aa6b8",
+    cardHover: "#5aa6b8",
+    playHover: "#ee4a3c",
+    cautionColor: "#ff9a8a",
+    textColor: "#eaf1f4",
+    castRoleColor: "#93a8b3",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(6, 14, 20, 0.97) 0%, rgba(6, 14, 20, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(214, 40, 30, 0.2) 0%, transparent 55%), linear-gradient(160deg, #12303a 0%, #060e14 100%)",
+    castBackground: "linear-gradient(180deg, #060e14 0%, #0d2029 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0d2029 0%, #1a3440 60%, #4a1e1a 100%)"
+  },
+
+  hero: "",
+  poster: "",
+
+// Mission: Impossible (1996)
+trailers: [
+    { id: "L8Pbjh4EZRk", alt: "Official Trailer | Paramount Pictures", thumb: "https://img.youtube.com/vi/L8Pbjh4EZRk/hqdefault.jpg" },
+    { id: "m31C9DofmSo", alt: "Classic Mission Impossible Trailer", thumb: "https://img.youtube.com/vi/m31C9DofmSo/hqdefault.jpg" }
+],
+
+  cast: [
+    { name: "Tom Cruise",          role: "Ethan Hunt",       img: tomcruise },
+    { name: "Jon Voight",          role: "Jim Phelps",       img: jonvoight },
+    { name: "Emmanuelle Béart",    role: "Claire Phelps",    img: emmanuellebeart },
+    { name: "Henry Czerny",        role: "Eugene Kittridge", img: henryczerny },
+    { name: "Jean Reno",           role: "Franz Krieger",    img: jeanreno },
+    { name: "Ving Rhames",         role: "Luther Stickell",  img: vingrhames },
+    { name: "Kristin Scott Thomas", role: "Sarah Davies",    img: kristinscottthomas },
+    { name: "Vanessa Redgrave",    role: "Max",              img: vanessaredgrave }
+  ]
+},
+
+suits: {
+  type: "series",
+  title: "Suits",
+  director: "",
+  genres: ["Drama", "Legal", "Comedy"],
+  pills: ["2011-2019", "9 Seasons", "IMDb 8.4", "TV-14"],
+  overview:
+    "Harvey Specter is New York's best closer, and Mike Ross is a brilliant college dropout with a photographic memory. When Harvey hires Mike as his associate, they keep a dangerous secret: Mike never went to law school.",
+  language: "English",
+
+  accent: "224, 74, 58",
+  theme: {
+    buttonColor: "#e04a3a",
+    buttonGlow: "rgba(224, 74, 58, 0.45)",
+    lineColor: "#6f9ad0",
+    backHover: "#e04a3a",
+    castHover: "#6f9ad0",
+    cardHover: "#6f9ad0",
+    playHover: "#f0604e",
+    cautionColor: "#ff9a8a",
+    textColor: "#e8eef7",
+    castRoleColor: "#8fa3bd",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(4, 8, 18, 0.95) 0%, rgba(8, 18, 38, 0.4) 40%, transparent 65%)",
+    infoBackground: "radial-gradient(ellipse at 88% 12%, rgba(111, 154, 208, 0.22) 0%, transparent 55%), linear-gradient(160deg, #14264a 0%, #0a1226 60%, #04070f 100%)",
+    castBackground: "linear-gradient(180deg, #04070f 0%, #0c1830 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0c1830 0%, #14264a 60%, #2a1a2e 100%)"
+  },
+
+  hero: "",
+  poster: "",
+
+  // 9 seasons (134 episodes). Paste the Drive link of each episode between its quotes.
+  seasons: [
+    { name: "Season 1", episodes: ["","","","","","","","","","","",""] },
+    { name: "Season 2", episodes: ["","","","","","","","","","","","","","","",""] },
+    { name: "Season 3", episodes: ["","","","","","","","","","","","","","","",""] },
+    { name: "Season 4", episodes: ["","","","","","","","","","","","","","","",""] },
+    { name: "Season 5", episodes: ["","","","","","","","","","","","","","","",""] },
+    { name: "Season 6", episodes: ["","","","","","","","","","","","","","","",""] },
+    { name: "Season 7", episodes: ["","","","","","","","","","","","","","","",""] },
+    { name: "Season 8", episodes: ["","","","","","","","","","","","","","","",""] },
+    { name: "Season 9", episodes: ["","","","","","","","",""," "] }
+  ],
+
+  cast: [
+    { name: "Gabriel Macht",   role: "Harvey Specter",   img: gabrielmacht },
+    { name: "Patrick J. Adams", role: "Mike Ross",       img: patrickjadams },
+    { name: "Meghan Markle",   role: "Rachel Zane",      img: meghanmarkle },
+    { name: "Sarah Rafferty",  role: "Donna Paulsen",    img: sarahrafferty },
+    { name: "Rick Hoffman",    role: "Louis Litt",       img: rickhoffman },
+    { name: "Gina Torres",     role: "Jessica Pearson",  img: ginatorres },
+    { name: "Wendell Pierce",  role: "Robert Zane",      img: wendellpierce },
+    { name: "Dulé Hill",       role: "Alex Williams",    img: duleehill },
+    { name: "Amanda Schull",   role: "Katrina Bennett",  img: amandaschull }
+  ]
+},
+missionimpossibleghostprotocol: {
+  title: "Mission: Impossible – Ghost Protocol",
+  director: "Brad Bird",
+  genres: ["Action", "Adventure", "Thriller"],
+  pills: ["2011", "2H 13M", "IMDb 7.4", "PG-13"],
+  overview:
+    "After the Kremlin is bombed and the IMF is blamed, Ethan Hunt and his small team are disavowed. With no backup, they must clear the agency's name and stop a nuclear attack, starting with a daring climb up the Burj Khalifa.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1fQt51LwTYJYLC7Jjwt_o-YMkBTShRop7/view?usp=drive_link",
+
+  accent: "232, 150, 40",
+  buttonTextColor: "#111111",
+  theme: {
+    buttonColor: "#e89628",
+    buttonTextColor: "#111111",
+    buttonGlow: "rgba(232, 150, 40, 0.5)",
+    lineColor: "#d62a1e",
+    backHover: "#e89628",
+    castHover: "#d62a1e",
+    cardHover: "#d62a1e",
+    playHover: "#f2aa4a",
+    cautionColor: "#ff8a6a",
+    textColor: "#f6ecde",
+    castRoleColor: "#b8a68e",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(22, 12, 4, 0.97) 0%, rgba(22, 12, 4, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(232, 150, 40, 0.22) 0%, transparent 55%), linear-gradient(160deg, #4a2c10 0%, #160c04 100%)",
+    castBackground: "linear-gradient(180deg, #160c04 0%, #2a1808 100%)",
+    reviewsBackground: "linear-gradient(180deg, #2a1808 0%, #4a2a10 60%, #5a1c14 100%)"
+  },
+
+  hero: "",
+  poster: "",
+
+// Mission: Impossible – Ghost Protocol
+trailers: [
+    { id: "m31C9DofmSo", alt: "Official Trailer 1 | Paramount Pictures", thumb: "https://img.youtube.com/vi/m31C9DofmSo/hqdefault.jpg" },
+    { id: "9aDxG6KZzbw", alt: "Official Trailer 2 | Mission Impossible", thumb: "https://img.youtube.com/vi/9aDxG6KZzbw/hqdefault.jpg" }
+],
+
+  cast: [
+    { name: "Tom Cruise",       role: "Ethan Hunt",       img: tomcruise },
+    { name: "Jeremy Renner",    role: "William Brandt",   img: jeremyrenner },
+    { name: "Simon Pegg",       role: "Benji Dunn",       img: simonpegg },
+    { name: "Paula Patton",     role: "Jane Carter",      img: paulapatton },
+    { name: "Michael Nyqvist",  role: "Kurt Hendricks",   img: michaelnyqvist },
+    { name: "Vladimir Mashkov", role: "Sidorov",          img: vladimirmashkov },
+    { name: "Josh Holloway",    role: "Hanaway",          img: joshholloway },
+    { name: "Anil Kapoor",      role: "Brij Nath",        img: anilkapoor },
+    { name: "Léa Seydoux",      role: "Sabine Moreau",    img: leaseydoux }
+  ]
+},
+ramayana: {
+  title: "Ramayana: Part 1",
+  director: "Nitesh Tiwari",
+  genres: ["Mythology", "Action", "Drama"],
+  pills: ["2026", "3H 15M", "IMDb —", "U"],
+  overview:
+    "The timeless epic of Prince Rama, who is exiled from his kingdom and sets out on a journey with his wife Sita and brother Lakshmana. When the demon king Ravana abducts Sita, Rama must gather allies and wage a righteous war to bring her home.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/12ey4HP3HZnywAdBnFKJwGLPMfCCebdP_/view?usp=sharing",
+
+  accent: "232, 130, 40",
+  theme: {
+    buttonColor: "#e88228",
+    buttonTextColor: "#111111",
+    buttonGlow: "rgba(232, 130, 40, 0.55)",
+    lineColor: "#f2c060",
+    backHover: "#e88228",
+    castHover: "#f2c060",
+    cardHover: "#f2c060",
+    playHover: "#f29a48",
+    cautionColor: "#ffd08a",
+    textColor: "#f8ecda",
+    castRoleColor: "#b8a07c",
+    titleFont: "'Cormorant Garamond', Georgia, serif",
+    heroOverlay: "linear-gradient(to top, rgba(20, 10, 4, 0.97) 0%, rgba(20, 10, 4, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(232, 130, 40, 0.25) 0%, transparent 55%), linear-gradient(160deg, #4a2810 0%, #160a04 100%)",
+    castBackground: "linear-gradient(180deg, #160a04 0%, #2c1608 100%)",
+    reviewsBackground: "linear-gradient(180deg, #2c1608 0%, #4a2610 60%, #5a3a1a 100%)"
+  },
+
+  hero: "",
+  poster: "",
+
+ // Ramayana (2026)
+trailers: [
+    { id: "1zip1rNaNYs", alt: "Official Trailer | Sony Pictures Entertainment", thumb: "https://img.youtube.com/vi/1zip1rNaNYs/hqdefault.jpg" },
+    { id: "llLHwxkZ02k", alt: "Official Hindi Trailer | Dharma Productions", thumb: "https://img.youtube.com/vi/llLHwxkZ02k/hqdefault.jpg" }
+],
+
+  cast: [
+    { name: "Ranbir Kapoor",   role: "Rama",       img: ranbirkapoor },
+    { name: "Sai Pallavi",     role: "Sita",       img: saipallavi },
+    { name: "Yash",            role: "Ravana",     img: yash },
+    { name: "Sunny Deol",      role: "Hanuman",    img: sunnydeol },
+    { name: "Ravi Dubey",      role: "Lakshmana",  img: ravidubey },
+    { name: "Arun Govil",      role: "Dasharatha", img: arungovil },
+    { name: "Lara Dutta",      role: "Kaikeyi",    img: laradutta },
+    { name: "Kajal Aggarwal",  role: "Mandodari",  img: kajalaggarwal },
+    { name: "Rakul Preet Singh", role: "Surpanakha", img: rakulpreetsingh }
+  ]
+},
+
+missionimpossiblerogueNation: {
+  title: "Mission: Impossible – Rogue Nation",
+  director: "Christopher McQuarrie",
+  genres: ["Action", "Adventure", "Thriller"],
+  pills: ["2015", "2H 11M", "IMDb 7.4", "PG-13"],
+  overview:
+    "With the IMF disbanded, Ethan Hunt goes rogue to take down the Syndicate, a deadly international network of highly skilled agents. Along the way he must trust Ilsa Faust, a mysterious operative who may be friend or foe.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1SY0haI_5S0MxMk5X6XZMNKytMbsvq5wq/view?usp=drive_link",
+
+  accent: "214, 48, 40",
+  theme: {
+    buttonColor: "#d63028",
+    buttonGlow: "rgba(214, 48, 40, 0.5)",
+    lineColor: "#7fb88a",
+    backHover: "#d63028",
+    castHover: "#7fb88a",
+    cardHover: "#7fb88a",
+    playHover: "#ee4a40",
+    cautionColor: "#ff9a8a",
+    textColor: "#eaf0f2",
+    castRoleColor: "#9aa8ae",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(8, 14, 18, 0.97) 0%, rgba(8, 14, 18, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(214, 48, 40, 0.2) 0%, transparent 55%), linear-gradient(160deg, #2a3a42 0%, #080e12 100%)",
+    castBackground: "linear-gradient(180deg, #080e12 0%, #16242b 100%)",
+    reviewsBackground: "linear-gradient(180deg, #16242b 0%, #2a4048 60%, #4a2a26 100%)"
+  },
+
+  hero: "",
+  poster: "",
+
+  trailers: [
+    { id: "", alt: "Official Trailer", thumb: "" },
+    { id: "", alt: "Teaser Trailer", thumb: "" },
+    { id: "", alt: "Trailer", thumb: "" }
+  ],
+
+  cast: [
+    { name: "Tom Cruise",       role: "Ethan Hunt",       img: tomcruise },
+    { name: "Rebecca Ferguson", role: "Ilsa Faust",       img: rebeccaferguson },
+    { name: "Jeremy Renner",    role: "William Brandt",   img: jeremyrenner },
+    { name: "Simon Pegg",       role: "Benji Dunn",       img: simonpegg },
+    { name: "Ving Rhames",      role: "Luther Stickell",  img: vingrhames },
+    { name: "Sean Harris",      role: "Solomon Lane",     img: seanharris },
+    { name: "Alec Baldwin",     role: "Alan Hunley",      img: alecbaldwin },
+    { name: "Simon McBurney",   role: "Atlee",            img: simonmcburney },
+    { name: "Tom Hollander",    role: "Prime Minister",   img: tomhollander }
+  ]
+},
+
+missionimpossiblefallout: {
+  title: "Mission: Impossible – Fallout",
+  director: "Christopher McQuarrie",
+  genres: ["Action", "Adventure", "Thriller"],
+  pills: ["2018", "2H 28M", "IMDb 7.7", "PG-13"],
+  overview:
+    "After a mission goes wrong, Ethan Hunt and his team race against time to stop the plutonium they failed to secure from falling into the wrong hands. With the CIA watching his every move, he is forced to trust a new partner.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "",
+
+  accent: "232, 110, 40",
+  theme: {
+    buttonColor: "#e86e28",
+    buttonTextColor: "#111111",
+    buttonGlow: "rgba(232, 110, 40, 0.5)",
+    lineColor: "#d8d8d8",
+    backHover: "#e86e28",
+    castHover: "#d8d8d8",
+    cardHover: "#d8d8d8",
+    playHover: "#f28a48",
+    cautionColor: "#ffb08a",
+    textColor: "#f2f2f2",
+    castRoleColor: "#a8a8a8",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(10, 10, 12, 0.97) 0%, rgba(10, 10, 12, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(232, 110, 40, 0.22) 0%, transparent 55%), linear-gradient(160deg, #34343a 0%, #0a0a0c 100%)",
+    castBackground: "linear-gradient(180deg, #0a0a0c 0%, #1c1c20 100%)",
+    reviewsBackground: "linear-gradient(180deg, #1c1c20 0%, #34343a 60%, #4a2c1a 100%)"
+  },
+
+  hero: "",
+  poster: "",
+
+  trailers: [
+    { id: "", alt: "Official Trailer", thumb: "" },
+    { id: "", alt: "Teaser Trailer", thumb: "" },
+    { id: "", alt: "Trailer", thumb: "" }
+  ],
+
+  cast: [
+    { name: "Tom Cruise",        role: "Ethan Hunt",        img: tomcruise },
+    { name: "Henry Cavill",      role: "August Walker",     img: henrycavill },
+    { name: "Ving Rhames",       role: "Luther Stickell",   img: vingrhames },
+    { name: "Simon Pegg",        role: "Benji Dunn",        img: simonpegg },
+    { name: "Rebecca Ferguson",  role: "Ilsa Faust",        img: rebeccaferguson },
+    { name: "Sean Harris",       role: "Solomon Lane",      img: seanharris },
+    { name: "Angela Bassett",    role: "Erika Sloane",      img: angelabassett },
+    { name: "Michelle Monaghan", role: "Julia Meade-Hunt",  img: michellemonaghan },
+    { name: "Vanessa Kirby",     role: "White Widow",       img: vanessakirby },
+    { name: "Alec Baldwin",      role: "Alan Hunley",       img: alecbaldwin }
+  ]
+},
+
+missionimpossibledeadreckoning: {
+  title: "Mission: Impossible – Dead Reckoning Part One",
+  director: "Christopher McQuarrie",
+  genres: ["Action", "Adventure", "Thriller"],
+  pills: ["2023", "2H 43M", "IMDb 7.7", "PG-13"],
+  overview:
+    "Ethan Hunt and his IMF team must track down a terrifying new weapon that threatens all of humanity before it falls into the wrong hands. With control of the future at stake, they face a mysterious enemy from his past.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "",
+
+  accent: "46, 110, 190",
+  theme: {
+    buttonColor: "#2e6ebe",
+    buttonGlow: "rgba(46, 110, 190, 0.55)",
+    lineColor: "#e02a2a",
+    backHover: "#2e6ebe",
+    castHover: "#e02a2a",
+    cardHover: "#e02a2a",
+    playHover: "#4a8ae0",
+    cautionColor: "#ff8a8a",
+    textColor: "#eaf1fa",
+    castRoleColor: "#8fa3bd",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(4, 10, 24, 0.97) 0%, rgba(4, 10, 24, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(46, 110, 190, 0.24) 0%, transparent 55%), linear-gradient(160deg, #1a3a68 0%, #040a18 100%)",
+    castBackground: "linear-gradient(180deg, #040a18 0%, #0c1a38 100%)",
+    reviewsBackground: "linear-gradient(180deg, #0c1a38 0%, #1a3a68 60%, #3a2030 100%)"
+  },
+
+  hero: "",
+  poster: "",
+
+  trailers: [
+    { id: "", alt: "Official Trailer", thumb: "" },
+    { id: "", alt: "Teaser Trailer", thumb: "" },
+    { id: "", alt: "Trailer", thumb: "" }
+  ],
+
+  cast: [
+    { name: "Tom Cruise",       role: "Ethan Hunt",        img: tomcruise },
+    { name: "Hayley Atwell",    role: "Grace",             img: hayleyatwell },
+    { name: "Ving Rhames",      role: "Luther Stickell",   img: vingrhames },
+    { name: "Simon Pegg",       role: "Benji Dunn",        img: simonpegg },
+    { name: "Rebecca Ferguson", role: "Ilsa Faust",        img: rebeccaferguson },
+    { name: "Vanessa Kirby",    role: "White Widow",       img: vanessakirby },
+    { name: "Esai Morales",     role: "Gabriel",           img: esaimorales },
+    { name: "Pom Klementieff",  role: "Paris",             img: pomklementieff },
+    { name: "Henry Czerny",     role: "Eugene Kittridge",  img: henryczerny },
+    { name: "Shea Whigham",     role: "Briggs",            img: sheawhigham }
+  ]
+},
+
+goodwillhunting: {
+  title: "Good Will Hunting",
+  director: "Gus Van Sant",
+  genres: ["Drama", "Romance"],
+  pills: ["1997", "2H 6M", "IMDb 8.3", "R"],
+  overview:
+    "Will Hunting, a janitor at MIT, has a gift for mathematics but needs help from a psychologist to find direction in his life. As he opens up to his therapist, his friends and a girl he loves, he has to decide what he really wants.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1UXUOpBl4kBvd-6jH1TgILqbyjN9OBu9_/view?usp=drive_link",
+
+  accent: "226, 150, 40",
+  theme: {
+    buttonColor: "#e29628",
+    buttonTextColor: "#111111",
+    buttonGlow: "rgba(226, 150, 40, 0.5)",
+    lineColor: "#f0c060",
+    backHover: "#e29628",
+    castHover: "#f0c060",
+    cardHover: "#f0c060",
+    playHover: "#f0aa48",
+    cautionColor: "#f4d49a",
+    textColor: "#f6ead8",
+    castRoleColor: "#b8a384",
+    titleFont: "'Cormorant Garamond', Georgia, serif",
+    heroOverlay: "linear-gradient(to top, rgba(22, 12, 4, 0.97) 0%, rgba(22, 12, 4, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(226, 150, 40, 0.24) 0%, transparent 55%), linear-gradient(160deg, #4a3010 0%, #160c04 100%)",
+    castBackground: "linear-gradient(180deg, #160c04 0%, #2a1a08 100%)",
+    reviewsBackground: "linear-gradient(180deg, #2a1a08 0%, #4a2e10 60%, #5a3c1a 100%)"
+  },
+
+  hero: "",
+  poster: "",
+
+  trailers: [
+    { id: "", alt: "Official Trailer", thumb: "" },
+    { id: "", alt: "Trailer", thumb: "" },
+    { id: "", alt: "Clip", thumb: "" }
+  ],
+
+  cast: [
+    { name: "Matt Damon",        role: "Will Hunting",       img: mattdamon },
+    { name: "Robin Williams",    role: "Sean Maguire",       img: robinwilliams },
+    { name: "Ben Affleck",       role: "Chuckie Sullivan",   img: benaffleck },
+    { name: "Minnie Driver",     role: "Skylar",             img: minniedriver },
+    { name: "Stellan Skarsgård", role: "Gerald Lambeau",     img: stellanskarsgard },
+    { name: "Casey Affleck",     role: "Morgan",             img: caseyaffleck }
+  ]
+},
+
+alienRomulus: {
+  title: "Alien: Romulus",
+  director: "Fede Álvarez",
+  genres: ["Sci-Fi", "Horror", "Thriller"],
+  pills: ["2024", "1H 59M", "IMDb 7.2", "R"],
+  overview:
+    "A group of young space colonizers scavenging a derelict space station comes face to face with the most terrifying life form in the universe. To survive, they must fight their way out as the horror spreads through the station.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1V_MNpogA3Cs7L84h-4NNNmdau-Lq9xvQ/view?usp=sharing",
+
+  accent: "214, 24, 24",
+  theme: {
+    buttonColor: "#d41818",
+    buttonGlow: "rgba(214, 24, 24, 0.55)",
+    lineColor: "#ff6a5a",
+    backHover: "#d41818",
+    castHover: "#ff6a5a",
+    cardHover: "#ff6a5a",
+    playHover: "#ee3a30",
+    cautionColor: "#ffb0a0",
+    textColor: "#f6e8e6",
+    castRoleColor: "#b08e8a",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(18, 2, 2, 0.97) 0%, rgba(18, 2, 2, 0.6) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(214, 24, 24, 0.26) 0%, transparent 55%), linear-gradient(160deg, #4a0a0a 0%, #120202 100%)",
+    castBackground: "linear-gradient(180deg, #120202 0%, #2a0606 100%)",
+    reviewsBackground: "linear-gradient(180deg, #2a0606 0%, #4a0c0c 60%, #5e1414 100%)"
+  },
+
+  hero: "",
+  poster: "",
+
+  trailers: [
+    { id: "", alt: "Official Trailer", thumb: "" },
+    { id: "", alt: "Teaser Trailer", thumb: "" },
+    { id: "", alt: "Trailer", thumb: "" }
+  ],
+
+  cast: [
+    { name: "Cailee Spaeny",   role: "Rain Carradine",  img: caileespaeny },
+    { name: "David Jonsson",   role: "Andy",            img: davidjonsson },
+    { name: "Archie Renaux",   role: "Tyler",           img: archierenaux },
+    { name: "Isabela Merced",  role: "Kay",             img: isabelamerced },
+    { name: "Spike Fearn",     role: "Bjorn",           img: spikefearn },
+    { name: "Aileen Wu",       role: "Navarro",         img: aileenwu }
+  ]
+},
+
+avengersInfinityWar: {
+  title: "Avengers: Infinity War",
+  director: "Anthony Russo, Joe Russo",
+  genres: ["Action", "Adventure", "Sci-Fi"],
+  pills: ["2018", "2H 29M", "IMDb 8.4", "PG-13"],
+  overview:
+    "The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe. He is collecting the six Infinity Stones to wipe out half of all life.",
+  language: "Dual Audio (English, Hindi)",
+  caution: "Dual Audio is available when you download the movie",
+  watchLink: "https://drive.google.com/file/d/1emsDdboVLTydCwXJvPIILnwSWCAALXjw/view?usp=sharing",
+
+  accent: "236, 120, 40",
+  theme: {
+    buttonColor: "#ec7828",
+    buttonTextColor: "#111111",
+    buttonGlow: "rgba(236, 120, 40, 0.55)",
+    lineColor: "#f2c04a",
+    backHover: "#ec7828",
+    castHover: "#f2c04a",
+    cardHover: "#f2c04a",
+    playHover: "#f29448",
+    cautionColor: "#ffc08a",
+    textColor: "#f6ece4",
+    castRoleColor: "#b8a090",
+    titleFont: "'Montserrat', 'Segoe UI', Arial, sans-serif",
+    heroOverlay: "linear-gradient(to top, rgba(14, 6, 14, 0.97) 0%, rgba(14, 6, 14, 0.58) 42%, transparent 70%)",
+    infoBackground: "radial-gradient(ellipse at 88% 110%, rgba(236, 120, 40, 0.26) 0%, transparent 55%), linear-gradient(160deg, #3a1228 0%, #0e060e 100%)",
+    castBackground: "linear-gradient(180deg, #0e060e 0%, #241028 100%)",
+    reviewsBackground: "linear-gradient(180deg, #241028 0%, #3a1a3a 60%, #5a2a1c 100%)"
+  },
+
+  hero: "",
+  poster: "",
+
+  trailers: [
+    { id: "", alt: "Official Trailer", thumb: "" },
+    { id: "", alt: "Teaser Trailer", thumb: "" },
+    { id: "", alt: "Final Trailer", thumb: "" }
+  ],
+
+  cast: [
+    { name: "Robert Downey Jr.",     role: "Tony Stark / Iron Man",           img: robertdowneyjr },
+    { name: "Chris Evans",           role: "Steve Rogers / Captain America",  img: chrisevans },
+    { name: "Chris Hemsworth",       role: "Thor",                            img: chrishemsworth },
+    { name: "Mark Ruffalo",          role: "Bruce Banner / Hulk",             img: markruffalo },
+    { name: "Scarlett Johansson",    role: "Natasha Romanoff / Black Widow",  img: scarlettjohansson },
+    { name: "Benedict Cumberbatch",  role: "Doctor Strange",                  img: benedictcumberbatch },
+    { name: "Tom Holland",           role: "Peter Parker / Spider-Man",       img: tomholland },
+    { name: "Chadwick Boseman",      role: "T'Challa / Black Panther",        img: chadwickboseman },
+    { name: "Chris Pratt",           role: "Peter Quill / Star-Lord",         img: chrispratt },
+    { name: "Zoe Saldaña",           role: "Gamora",                          img: zoesaldana },
+    { name: "Elizabeth Olsen",       role: "Wanda Maximoff",                  img: elizabetholsen },
+    { name: "Paul Bettany",          role: "Vision",                          img: paulbettany },
+    { name: "Don Cheadle",           role: "James Rhodes / War Machine",      img: doncheadle },
+    { name: "Anthony Mackie",        role: "Sam Wilson / Falcon",             img: anthonymackie },
+    { name: "Sebastian Stan",        role: "Bucky Barnes",                    img: sebastianstan },
+    { name: "Danai Gurira",          role: "Okoye",                           img: danaigurira },
+    { name: "Letitia Wright",        role: "Shuri",                           img: letitiawright },
+    { name: "Dave Bautista",         role: "Drax",                            img: davebautista },
+    { name: "Karen Gillan",          role: "Nebula",                          img: karengillan },
+    { name: "Josh Brolin",           role: "Thanos",                          img: joshbrolin }
+  ]
+},
 }
