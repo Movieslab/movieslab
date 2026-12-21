@@ -1070,24 +1070,16 @@
             }
         }
     
-        /* Drive movie player on phones: dark grey screen with the video box in the middle */
+        /* Drive movie player on phones: the frame fills the screen, Drive centres the video inside it */
         @media (max-width: 768px), (max-height: 500px) {
-            .popup.drive { background: #1f1f1f; }
-            .popup.drive .close {
-                top: calc(env(safe-area-inset-top, 0px) + 10px);
-                right: 14px;
-                font-size: 28px;
+            .popup.drive {
+                background: #1f1f1f;
+                flex-direction: column;
+                justify-content: flex-start;
+                padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
             }
-            .popup.drive iframe {
-                width: 89%;
-                /* in landscape, shrink so the box never gets taller than the screen */
-                width: min(89%, calc((100dvh - 110px) * 1.94));
-                height: auto;
-                aspect-ratio: 960 / 495;
-                border-radius: 0;
-                background: #000;
-                box-shadow: 0 0 30px rgba(0, 0, 0, 0.45);
-            }
+            .popup.drive .close { position: static; align-self: flex-end; margin: 6px 14px; font-size: 28px; }
+            .popup.drive iframe { flex: 1; min-height: 0; width: 100%; height: auto; aspect-ratio: auto; border-radius: 0; }
         }
     </style>
 </head>
