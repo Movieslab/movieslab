@@ -1708,7 +1708,7 @@ deadpool2: {
     "After a personal tragedy, Wade Wilson forms the X-Force to protect a troubled young mutant from Cable, a brutal time-traveling soldier. Along the way he finds out what it takes to build a family, with plenty of gunfire and bad jokes.",
   language: "Dual Audio (English, Hindi)",
   caution: "Dual Audio is available when you download the movie",
-  watchLink: "https://drive.google.com/file/d/1T7BeA6eHpaDv949IkQpROXtbiU9cjp1r/view?usp=sharing",
+  watchLink: "https://drive.google.com/file/d/1T7BeA6eHpaDv949IkQpROXtbiU9cjp1r/view?usp=preview",
 
   accent: "200, 16, 46",
   theme: {
