@@ -2020,7 +2020,7 @@ mastersoftheuniverse: {
     "Prince Adam must save his family and his world from the evil Skeletor. Teaming up with his closest allies, Teela and Duncan, also known as Man-At-Arms, he embraces his true destiny as He-Man, the most powerful man in the universe.",
   language: "Dual Audio (English, Hindi)",
   caution: "Dual Audio is available when you download the movie",
-  watchLink: "https://drive.google.com/file/d/1Ih2fN6xiVMG2joDVBl_O15fblkmJGXPO/view?usp=sharing",
+  watchLink: "https://google.com/file/d/1Ih2fN6xiVMG2joDVBl_O15fblkmJGXPO/view?usp=sharing",
 
   accent: "224, 72, 42",
   theme: {
