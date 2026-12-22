@@ -492,6 +492,48 @@
             #watchPopup .close { top: 6px; right: auto; left: 10px; font-size: 26px; background: rgba(0,0,0,.55); border-radius: 8px; padding: 0 8px; }
             #watchPopup .watch-full { top: 6px; left: 64px; padding: 5px 12px; font-size: 13px; }
         }
+
+        /* ===== custom movie player (<video> + own controls) ===== */
+        .vp video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; }
+        .vp:fullscreen { width: 100vw; height: 100vh; border-radius: 0; aspect-ratio: auto; }
+        .vp .ctl {
+            position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between;
+            background: linear-gradient(rgba(0,0,0,.6), transparent 22%, transparent 55%, rgba(0,0,0,.85));
+            transition: opacity .25s; color: #fff; font-family: inherit;
+        }
+        .vp.hide .ctl { opacity: 0; pointer-events: none; }
+        .vp.hide { cursor: none; }
+        .vp .vp-top { padding: 10px 14px 0 60px; font-size: 14px; opacity: .9; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .vp .vp-mid { display: flex; justify-content: center; align-items: center; gap: 34px; }
+        .vp .vp-bot { padding: 0 14px 10px; }
+        .vp button {
+            background: none; border: 0; color: #fff; cursor: pointer; font-size: 20px;
+            min-width: 40px; height: 40px; border-radius: 50%; padding: 0 6px; font-family: inherit;
+        }
+        .vp button:hover { background: rgba(255,255,255,.18); }
+        .vp .vp-big { font-size: 34px; width: 64px; height: 64px; background: rgba(0,0,0,.5); }
+        .vp .vp-skip { font-size: 15px; font-weight: 600; }
+        .vp .vp-row { display: flex; align-items: center; gap: 4px; }
+        .vp .vp-time { font-size: 13px; margin: 0 8px; white-space: nowrap; }
+        .vp .vp-sp { flex: 1; }
+        .vp .vp-speed { font-size: 14px; font-weight: 600; }
+        .vp input[type=range] { width: 100%; height: 18px; margin: 0; accent-color: var(--btn, #e50914); cursor: pointer; }
+        .vp .vp-vol { width: 80px; }
+        .vp .vp-load {
+            position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+            background: rgba(0,0,0,.65); padding: 8px 16px; border-radius: 20px; font-size: 14px; display: none; pointer-events: none;
+        }
+        .vp.busy .vp-load { display: block; }
+        .vp .vp-note { position: absolute; left: 50%; top: 14%; transform: translateX(-50%); background: rgba(0,0,0,.75); padding: 6px 14px; border-radius: 8px; font-size: 13px; display: none; }
+        .watch-full { display: none; }
+        #watchPopup.fb .watch-full { display: block; }
+        @media (pointer: coarse) { .vp .vp-vol { display: none; } }
+        @media (max-width: 600px) {
+            .vp .vp-mid { gap: 22px; }
+            .vp .vp-big { width: 54px; height: 54px; font-size: 28px; }
+            .vp button { min-width: 36px; height: 36px; font-size: 18px; }
+            .vp .vp-time { font-size: 12px; margin: 0 4px; }
+        }
         .watch-fallback {
             position: absolute;
             bottom: 14px;
@@ -1244,8 +1286,7 @@
     <!-- movies.js must load BEFORE the script below -->
     <script src="movies.js"></script>
     <script src="anime.js"></script>
-
-    <script>
+ <script>
         // ===== 1. Find the movie from the URL: movie.html?id=oppenheimer =====
         const movieId = new URLSearchParams(location.search).get('id');
         const movie = (typeof movies !== 'undefined' && movies[movieId]) ? movies[movieId]
@@ -1389,8 +1430,16 @@
         function openWatch(url) {
             const id = driveId(url);
             if (!id || !/google\.com/.test(url)) { window.open(url, '_blank', 'noopener'); return; } // not a Drive link
+            $('watchOpen').href = chromeLink(url);
+            $('watchPopup').style.display = 'flex';
+            buildPlayer(id);
+        }
+
+        /* Drive's own player inside the page (used when the custom player can't play the file) */
+        function driveFrame(id) {
             const box = $('watchBox');
             box.textContent = '';
+            $('watchPopup').classList.add('fb');
             const f = document.createElement('iframe');
             f.setAttribute('allow', 'autoplay; fullscreen; encrypted-media');
             f.setAttribute('allowfullscreen', '');
@@ -1399,21 +1448,140 @@
             fr.className = 'watch-frame';
             fr.appendChild(f);
             box.appendChild(fr);
-            $('watchOpen').href = chromeLink(url);
-            $('watchPopup').style.display = 'flex';
         }
 
-        function watchFull() {
-            const p = $('watchPopup');
-            const go = p.requestFullscreen || p.webkitRequestFullscreen;
-            if (!go) return;
-            const r = go.call(p);
-            Promise.resolve(r).then(function () {
-                try { screen.orientation.lock('landscape').catch(function () {}); } catch (e) {}
-            }).catch(function () {});
+        /* Custom player: plain <video> + our own responsive controls */
+        function buildPlayer(id) {
+            const box = $('watchBox');
+            box.textContent = '';
+            $('watchPopup').classList.remove('fb');
+
+            const vp = document.createElement('div');
+            vp.className = 'watch-frame vp busy';
+            vp.innerHTML =
+                '<video playsinline preload="auto"></video>' +
+                '<div class="vp-load">Loading…</div><div class="vp-note"></div>' +
+                '<div class="ctl">' +
+                  '<div class="vp-top"></div>' +
+                  '<div class="vp-mid">' +
+                    '<button class="vp-skip" data-a="back" aria-label="Back 10 seconds">↺10</button>' +
+                    '<button class="vp-big" data-a="play" aria-label="Play or pause">▶</button>' +
+                    '<button class="vp-skip" data-a="fwd" aria-label="Forward 10 seconds">10↻</button>' +
+                  '</div>' +
+                  '<div class="vp-bot">' +
+                    '<input class="vp-seek" type="range" min="0" max="1000" value="0" step="1">' +
+                    '<div class="vp-row">' +
+                      '<button data-a="play2">▶</button>' +
+                      '<span class="vp-time">0:00 / 0:00</span><span class="vp-sp"></span>' +
+                      '<button class="vp-speed" data-a="speed">1x</button>' +
+                      '<button data-a="mute">🔊</button>' +
+                      '<input class="vp-vol" type="range" min="0" max="1" step="0.05" value="1">' +
+                      '<button data-a="full">⛶</button>' +
+                    '</div>' +
+                  '</div>' +
+                '</div>';
+            box.appendChild(vp);
+
+            const v = vp.querySelector('video');
+            const q = function (c) { return vp.querySelector(c); };
+            const seek = q('.vp-seek'), time = q('.vp-time'), note = q('.vp-note');
+            const speeds = [1, 1.25, 1.5, 2, 0.75];
+            let si = 0, hideT = 0, dead = false, dragging = false;
+
+            const fmt = function (t) {
+                if (!isFinite(t)) return '0:00';
+                t = Math.floor(t);
+                const h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60), s2 = t % 60;
+                return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(s2).padStart(2, '0');
+            };
+            const say = function (t) { note.textContent = t; note.style.display = 'block'; setTimeout(function () { note.style.display = 'none'; }, 2500); };
+            const wake = function () {
+                vp.classList.remove('hide');
+                clearTimeout(hideT);
+                if (!v.paused) hideT = setTimeout(function () { vp.classList.add('hide'); }, 3000);
+            };
+            const toggle = function () { if (v.paused) v.play().catch(function () {}); else v.pause(); };
+            const skip = function (d) { v.currentTime = Math.max(0, Math.min(v.duration || 1e9, v.currentTime + d)); say((d > 0 ? '+' : '') + d + 's'); };
+            const sync = function () {
+                const icon = v.paused ? '▶' : '⏸';
+                q('.vp-big').textContent = icon; q('[data-a=play2]').textContent = icon;
+                wake();
+            };
+            const fail = function () {            // can't stream it directly -> use Drive's own player
+                if (dead) return; dead = true;
+                clearTimeout(timer);
+                v.pause(); v.removeAttribute('src'); v.load();
+                driveFrame(id);
+            };
+
+            q('.vp-top').textContent = ($('movieTitle') && $('movieTitle').textContent) || '';
+            v.src = 'https://drive.usercontent.google.com/download?id=' + id + '&export=download&confirm=t';
+            const timer = setTimeout(function () { if (v.readyState < 2) fail(); }, 20000);
+
+            v.addEventListener('error', fail);
+            v.addEventListener('loadedmetadata', function () { clearTimeout(timer); });
+            v.addEventListener('canplay', function () { vp.classList.remove('busy'); });
+            v.addEventListener('waiting', function () { vp.classList.add('busy'); });
+            v.addEventListener('playing', function () { vp.classList.remove('busy'); sync(); });
+            v.addEventListener('pause', sync);
+            v.addEventListener('play', sync);
+            v.addEventListener('timeupdate', function () {
+                if (!dragging && v.duration) seek.value = v.currentTime / v.duration * 1000;
+                time.textContent = fmt(v.currentTime) + ' / ' + fmt(v.duration);
+            });
+            v.addEventListener('ended', function () { vp.classList.remove('hide'); });
+
+            seek.addEventListener('input', function () { dragging = true; if (v.duration) v.currentTime = seek.value / 1000 * v.duration; });
+            seek.addEventListener('change', function () { dragging = false; });
+            q('.vp-vol').addEventListener('input', function (e) { v.volume = +e.target.value; v.muted = v.volume === 0; });
+
+            vp.addEventListener('click', function (e) {
+                const b = e.target.closest('button');
+                if (!b) {                                         // tap on the picture
+                    if (e.target.closest('input')) return;
+                    if (vp.classList.contains('hide')) { wake(); return; }
+                    const r = vp.getBoundingClientRect(), x = (e.clientX - r.left) / r.width;
+                    const now = Date.now();
+                    if (now - (vp._last || 0) < 300) { skip(x < .4 ? -10 : x > .6 ? 10 : 0); vp._last = 0; return; }   // double tap
+                    vp._last = now;
+                    setTimeout(function () { if (vp._last === now) { vp._last = 0; toggle(); } }, 310);
+                    return;
+                }
+                const a = b.dataset.a;
+                if (a === 'play' || a === 'play2') toggle();
+                else if (a === 'back') skip(-10);
+                else if (a === 'fwd') skip(10);
+                else if (a === 'speed') { si = (si + 1) % speeds.length; v.playbackRate = speeds[si]; b.textContent = speeds[si] + 'x'; }
+                else if (a === 'mute') { v.muted = !v.muted; b.textContent = v.muted ? '🔇' : '🔊'; }
+                else if (a === 'full') {
+                    if (document.fullscreenElement) { document.exitFullscreen(); return; }
+                    const go = vp.requestFullscreen || vp.webkitRequestFullscreen;
+                    if (go) Promise.resolve(go.call(vp)).then(function () {
+                        try { screen.orientation.lock('landscape').catch(function () {}); } catch (err) {}
+                    }).catch(function () {});
+                    else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen();   // iPhone
+                }
+                wake();
+            });
+            vp.addEventListener('mousemove', wake);
+            vp._keys = function (e) {
+                if (e.key === ' ') { e.preventDefault(); toggle(); }
+                else if (e.key === 'ArrowLeft') skip(-10);
+                else if (e.key === 'ArrowRight') skip(10);
+                else if (e.key === 'f') q('[data-a=full]').click();
+                else if (e.key === 'm') q('[data-a=mute]').click();
+                else return;
+                wake();
+            };
+            document.addEventListener('keydown', vp._keys);
+            vp._off = function () { document.removeEventListener('keydown', vp._keys); };
+            v.play().catch(function () { vp.classList.remove('busy'); });   // autoplay may be blocked; the user can tap play
         }
 
         function closeWatch() {
+            const _vp = document.querySelector('#watchBox .vp');
+            if (_vp) { const _v = _vp.querySelector('video'); if (_v) { _v.pause(); _v.removeAttribute('src'); _v.load(); } if (_vp._off) _vp._off(); }
+            $('watchPopup').classList.remove('fb');
             try { if (document.fullscreenElement) document.exitFullscreen(); } catch (e) {}
             try { screen.orientation.unlock(); } catch (e) {}
             $('watchPopup').style.display = 'none';
@@ -1517,6 +1685,7 @@
                     return;
                 }
                 arr.slice().reverse().forEach(function (r) {
+                    const item = el('div', 'r-item');
                     const item = el('div', 'r-item');
                     const head = el('div', 'r-item-head');
                     head.appendChild(el('span', 'r-item-name', r.name));
