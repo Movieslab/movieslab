@@ -462,14 +462,22 @@
         }
 
         /* in-page movie player (Google Drive preview) */
-        /* player is always an exact 16:9 box, so Drive's controls never stretch */
-        #watchPopup iframe {
+        /* Movie player. The frame is an exact 16:9 box. On touch screens Drive's own
+           controls are very large, so the iframe is drawn --k times bigger and scaled
+           back down, which makes the controls look normal size. Change --k to tune. */
+        .watch-frame {
+            --k: 1;
+            position: relative; overflow: hidden; background: #000; border-radius: 10px;
             width: min(94vw, calc((100vh - 110px) * 16 / 9));
             width: min(94vw, calc((100dvh - 110px) * 16 / 9));
-            height: auto;
             aspect-ratio: 16 / 9;
-            border: none; border-radius: 10px; background: #000;
         }
+        #watchPopup .watch-frame iframe {
+            position: absolute; top: 0; left: 0; border: 0; background: #000;
+            width: calc(100% * var(--k)); height: calc(100% * var(--k));
+            transform: scale(calc(1 / var(--k))); transform-origin: 0 0;
+        }
+        @media (pointer: coarse) { .watch-frame { --k: 2; } }
         #watchPopup .close { z-index: 5; }
         .watch-full {
             position: absolute; top: 18px; left: 24px; z-index: 5;
@@ -479,7 +487,7 @@
         .watch-full:hover { background: rgba(255,255,255,.28); }
         /* phone turned sideways: use the whole screen */
         @media (orientation: landscape) and (max-height: 600px) {
-            #watchPopup iframe { width: 100vw; width: 100dvw; height: 100vh; height: 100dvh; aspect-ratio: auto; border-radius: 0; }
+            .watch-frame { width: 100vw; width: 100dvw; height: 100vh; height: 100dvh; aspect-ratio: auto; border-radius: 0; }
             #watchPopup .watch-fallback { display: none; }
             #watchPopup .close { top: 6px; right: auto; left: 10px; font-size: 26px; background: rgba(0,0,0,.55); border-radius: 8px; padding: 0 8px; }
             #watchPopup .watch-full { top: 6px; left: 64px; padding: 5px 12px; font-size: 13px; }
@@ -1072,7 +1080,7 @@
                 aspect-ratio: 16 / 9;
             }
 
-            #watchPopup iframe { width: 100vw; width: 100dvw; height: auto; aspect-ratio: 16 / 9; border-radius: 0; }
+            .watch-frame { width: 100vw; width: 100dvw; border-radius: 0; }
 
             .close {
                 top: 14px;
@@ -1387,7 +1395,10 @@
             f.setAttribute('allow', 'autoplay; fullscreen; encrypted-media');
             f.setAttribute('allowfullscreen', '');
             f.src = 'https://drive.google.com/file/d/' + id + '/preview';
-            box.appendChild(f);
+            const fr = document.createElement('div');
+            fr.className = 'watch-frame';
+            fr.appendChild(f);
+            box.appendChild(fr);
             $('watchOpen').href = chromeLink(url);
             $('watchPopup').style.display = 'flex';
         }
