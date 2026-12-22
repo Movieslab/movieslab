@@ -461,6 +461,40 @@
             border-radius: 10px;
         }
 
+        /* in-page movie player (Google Drive preview) */
+        /* player is always an exact 16:9 box, so Drive's controls never stretch */
+        #watchPopup iframe {
+            width: min(94vw, calc((100vh - 110px) * 16 / 9));
+            width: min(94vw, calc((100dvh - 110px) * 16 / 9));
+            height: auto;
+            aspect-ratio: 16 / 9;
+            border: none; border-radius: 10px; background: #000;
+        }
+        #watchPopup .close { z-index: 5; }
+        .watch-full {
+            position: absolute; top: 18px; left: 24px; z-index: 5;
+            background: rgba(255,255,255,.14); color: #fff; border: 0;
+            padding: 9px 16px; border-radius: 8px; font-size: 15px; cursor: pointer;
+        }
+        .watch-full:hover { background: rgba(255,255,255,.28); }
+        /* phone turned sideways: use the whole screen */
+        @media (orientation: landscape) and (max-height: 600px) {
+            #watchPopup iframe { width: 100vw; width: 100dvw; height: 100vh; height: 100dvh; aspect-ratio: auto; border-radius: 0; }
+            #watchPopup .watch-fallback { display: none; }
+            #watchPopup .close { top: 6px; right: auto; left: 10px; font-size: 26px; background: rgba(0,0,0,.55); border-radius: 8px; padding: 0 8px; }
+            #watchPopup .watch-full { top: 6px; left: 64px; padding: 5px 12px; font-size: 13px; }
+        }
+        .watch-fallback {
+            position: absolute;
+            bottom: 14px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 14px;
+            color: #bbb;
+        }
+        .watch-fallback a { color: #fff; text-decoration: underline; }
+
         .close {
             position: absolute;
             top: 20px;
@@ -1038,6 +1072,8 @@
                 aspect-ratio: 16 / 9;
             }
 
+            #watchPopup iframe { width: 100vw; width: 100dvw; height: auto; aspect-ratio: 16 / 9; border-radius: 0; }
+
             .close {
                 top: 14px;
                 right: 18px;
@@ -1123,6 +1159,14 @@
                 <span class="close" onclick="closeVideo()">✖</span>
                 <div id="playerBox" style="display:contents"></div>
             </div>
+
+            <!-- Movie player: plays the Google Drive video inside this page -->
+            <div class="popup" id="watchPopup">
+                <span class="close" onclick="closeWatch()">✖</span>
+                <button class="watch-full" type="button" onclick="watchFull()">⛶ Full screen</button>
+                <div id="watchBox" style="display:contents"></div>
+                <p class="watch-fallback">Video not loading? <a id="watchOpen" href="#" target="_blank" rel="noopener">Open it in the browser</a></p>
+            </div>
         </section>
 
         <!-- SECTION 3: CAST -->
@@ -1206,6 +1250,19 @@
             return 'https://www.google.com/search?q=' + encodeURIComponent(name);
         }
 
+        // On Android, open Google Drive links in Chrome instead of the Drive app
+        // (the Drive app cannot play some files, e.g. HEVC .mkv, but Chrome can).
+        function chromeLink(url) {
+            if (!url || !/Android/i.test(navigator.userAgent)) return url;
+            if (!/(drive|docs)\.google\.com/.test(url)) return url;
+            try {
+                var u = new URL(url);
+                return 'intent://' + u.host + u.pathname + u.search +
+                       '#Intent;scheme=https;package=com.android.chrome;' +
+                       'S.browser_fallback_url=' + encodeURIComponent(url) + ';end';
+            } catch (e) { return url; }
+        }
+
         function el(tag, className, text) {
             const e = document.createElement(tag);
             if (className) e.className = className;
@@ -1254,8 +1311,12 @@
             $('overview').textContent = m.overview;
             $('language').textContent = 'Language: ' + m.language;
             $('caution').textContent = m.caution || '';
-            if (m.watchLink) $('watchBtn').href = m.watchLink;
-            else $('watchBtn').addEventListener('click', function (e) { e.preventDefault(); });
+            if (m.watchLink) $('watchBtn').href = chromeLink(m.watchLink);
+            // Watch Now plays the movie inside this page (no new tab, no Drive app)
+            $('watchBtn').addEventListener('click', function (e) {
+                e.preventDefault();
+                if (m.watchLink) openWatch(m.watchLink);
+            });
 
             m.pills.forEach(function (p) { $('pills').appendChild(el('span', 'pill', p)); });
 
@@ -1308,6 +1369,49 @@
                 $('castList').appendChild(a);
             });
         }
+
+        // ===== 2b. Movie player (Google Drive "preview" embed, plays in the page) =====
+        function driveId(url) {
+            const a = String(url).match(/\/d\/([\w-]+)/);
+            if (a) return a[1];
+            const b = String(url).match(/[?&]id=([\w-]+)/);
+            return b ? b[1] : null;
+        }
+
+        function openWatch(url) {
+            const id = driveId(url);
+            if (!id || !/google\.com/.test(url)) { window.open(url, '_blank', 'noopener'); return; } // not a Drive link
+            const box = $('watchBox');
+            box.textContent = '';
+            const f = document.createElement('iframe');
+            f.setAttribute('allow', 'autoplay; fullscreen; encrypted-media');
+            f.setAttribute('allowfullscreen', '');
+            f.src = 'https://drive.google.com/file/d/' + id + '/preview';
+            box.appendChild(f);
+            $('watchOpen').href = chromeLink(url);
+            $('watchPopup').style.display = 'flex';
+        }
+
+        function watchFull() {
+            const p = $('watchPopup');
+            const go = p.requestFullscreen || p.webkitRequestFullscreen;
+            if (!go) return;
+            const r = go.call(p);
+            Promise.resolve(r).then(function () {
+                try { screen.orientation.lock('landscape').catch(function () {}); } catch (e) {}
+            }).catch(function () {});
+        }
+
+        function closeWatch() {
+            try { if (document.fullscreenElement) document.exitFullscreen(); } catch (e) {}
+            try { screen.orientation.unlock(); } catch (e) {}
+            $('watchPopup').style.display = 'none';
+            $('watchBox').textContent = '';
+        }
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') { closeWatch(); closeVideo(); }
+        });
 
         // ===== 3. Trailer popup =====
         const popup = $('popup');
