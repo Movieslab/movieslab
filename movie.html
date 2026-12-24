@@ -1093,7 +1093,6 @@
 
         .dp-box {
             position: relative;
-            width: min(94vw, calc((100vh - 110px) * 16 / 9));
             width: min(94vw, calc((100dvh - 110px) * 16 / 9));
             aspect-ratio: 16 / 9;
             background: #000;
@@ -1281,20 +1280,23 @@
 
         /* Fill the whole screen: full screen mode, and phones held sideways */
         .dp.dp-fs { gap: 0; background: #000; }
-        .dp.dp-fs .dp-box { width: 100vw; height: 100vh; width: 100dvw; height: 100dvh; aspect-ratio: auto; border-radius: 0; }
+        .dp.dp-fs .dp-box { width: 100dvw; height: 100dvh; aspect-ratio: auto; border-radius: 0; }
         .dp.dp-fs .dp-top { top: 6px; left: 6px; right: auto; flex-direction: row; gap: 6px; }
+        .dp:fullscreen { gap: 0; background: #000; }
+        .dp:fullscreen .dp-box { width: 100dvw; height: 100dvh; aspect-ratio: auto; border-radius: 0; }
+        .dp:fullscreen .dp-top { top: 6px; left: 6px; right: auto; flex-direction: row; gap: 6px; }
         .dp.dp-fs .dp-btn { font-size: 11px; padding: 6px 9px; }
         .dp.dp-fs .dp-x { font-size: 13px; padding: 5px 9px; }
         .dp.dp-fs .dp-help { position: absolute; top: 12px; left: 150px; font-size: 11px; }
         .dp.dp-fs.pa-idle .dp-top, .dp.dp-fs.pa-idle .dp-help { opacity: 0; pointer-events: none; }
 
         @media (max-width: 768px) and (orientation: portrait) {
-            .dp-box { width: 100vw; border-radius: 0; }
+            .dp-box { width: 100dvw; border-radius: 0; }
         }
 
         @media (orientation: landscape) and (max-height: 600px) {
             .dp { gap: 0; background: #000; }
-            .dp .dp-box { width: 100vw; height: 100vh; width: 100dvw; height: 100dvh; aspect-ratio: auto; border-radius: 0; }
+            .dp .dp-box { width: 100dvw; height: 100dvh; aspect-ratio: auto; border-radius: 0; }
             .dp .dp-top { top: 6px; left: 6px; right: auto; flex-direction: row; gap: 6px; }
             .dp .dp-btn { font-size: 11px; padding: 6px 9px; }
             .dp .dp-x { font-size: 13px; padding: 5px 9px; }
@@ -1657,8 +1659,10 @@
             dpBox.textContent = '';
             const frame = el('div', 'frame');
             const f = document.createElement('iframe');
-            f.setAttribute('allow', 'autoplay; fullscreen; encrypted-media');
-            f.setAttribute('allowfullscreen', '');
+            // No "allowfullscreen" and no "fullscreen" permission: Drive's own
+            // full-screen button must not work (it breaks the layout on phones).
+            // The page's own Full screen button is used instead.
+            f.setAttribute('allow', 'autoplay; encrypted-media');
             f.src = 'https://drive.google.com/file/d/' + s.id + '/preview';
             frame.appendChild(f);
             dpBox.appendChild(frame);
@@ -1849,7 +1853,12 @@
             if (!dpNow || e.ctrlKey || e.metaKey || e.altKey) return;
             const k = dpNow.video ? dpNow.keys : null;
             const key = e.key.toLowerCase();
-            if (key === 'escape') { if (!fsElement()) closePlayer(); }
+            if (key === 'escape') {
+                // Esc leaves full screen first; a second Esc closes the player.
+                if (fsElement()) exitFs();
+                else if (dp.classList.contains('dp-fs')) dp.classList.remove('dp-fs');
+                else closePlayer();
+            }
             else if (key === 'f') toggleFs();
             else if (!k) return;
             else if (key === ' ' || e.code === 'Space') k.toggle();
