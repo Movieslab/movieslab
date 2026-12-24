@@ -1136,6 +1136,23 @@
 
         .dp-help:hover { color: #fff; }
 
+        /* Note shown only with Drive's own player */
+        .dp-note { display: none; color: #9a9a9a; font-size: 12px; text-align: center; pointer-events: none; z-index: 6; }
+        .dp.dp-b .dp-note { display: block; }
+        @keyframes dpNoteOut { to { opacity: 0; } }
+
+        .pa-speed {
+            background: rgba(0, 0, 0, .55);
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, .35);
+            border-radius: 8px;
+            padding: 6px 4px;
+            font: inherit;
+            font-size: 13px;
+            cursor: pointer;
+        }
+        .pa-speed option { background: #111; color: #fff; }
+
         /* Drive's own player (Player B) */
         .dp .frame { position: absolute; inset: 0; overflow: hidden; background: #000; }
         .dp .frame iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
@@ -1153,7 +1170,7 @@
         /* My own player (Player A) */
         .pa { position: absolute; inset: 0; color: #fff; }
         .pa video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; }
-        .pa-tap { position: absolute; inset: 0; cursor: pointer; }
+        .pa-tap { position: absolute; inset: 0; cursor: pointer; touch-action: manipulation; }
 
         .pa-loading {
             position: absolute;
@@ -1192,6 +1209,9 @@
 
         .pa-ui { position: absolute; inset: 0; pointer-events: none; transition: opacity .25s; }
         .pa-ui > * { pointer-events: auto; }
+        /* gaps between the centre buttons still count as the picture */
+        .pa-ui > .pa-center { pointer-events: none; }
+        .pa-center button { pointer-events: auto; }
 
         .pa-center {
             position: absolute;
@@ -1275,7 +1295,7 @@
 
         /* controls hidden (after 3s of playing, or after a tap) */
         .dp.pa-idle .pa-ui { opacity: 0; }
-        .dp.pa-idle .pa-ui > * { pointer-events: none; }
+        .dp.pa-idle .pa-ui, .dp.pa-idle .pa-ui * { pointer-events: none; }
         .dp.pa-idle .pa-tap { cursor: none; }
 
         /* Fill the whole screen: full screen mode, and phones held sideways */
@@ -1288,6 +1308,7 @@
         .dp.dp-fs .dp-btn { font-size: 11px; padding: 6px 9px; }
         .dp.dp-fs .dp-x { font-size: 13px; padding: 5px 9px; }
         .dp.dp-fs .dp-help { position: absolute; top: 12px; left: 150px; font-size: 11px; }
+        .dp.dp-fs .dp-note { position: absolute; top: 40px; left: 8px; font-size: 11px; color: #fff; background: rgba(0, 0, 0, .6); padding: 3px 8px; border-radius: 50px; animation: dpNoteOut .4s 6s forwards; }
         .dp.dp-fs.pa-idle .dp-top, .dp.dp-fs.pa-idle .dp-help { opacity: 0; pointer-events: none; }
 
         @media (max-width: 768px) and (orientation: portrait) {
@@ -1301,6 +1322,7 @@
             .dp .dp-btn { font-size: 11px; padding: 6px 9px; }
             .dp .dp-x { font-size: 13px; padding: 5px 9px; }
             .dp .dp-help { position: absolute; top: 12px; left: 150px; font-size: 11px; }
+            .dp .dp-note { position: absolute; top: 40px; left: 8px; font-size: 11px; color: #fff; background: rgba(0, 0, 0, .6); padding: 3px 8px; border-radius: 50px; animation: dpNoteOut .4s 6s forwards; }
             .dp.pa-idle .dp-top, .dp.pa-idle .dp-help { opacity: 0; pointer-events: none; }
         }
 
@@ -1452,6 +1474,7 @@
         </div>
         <div class="dp-box" id="dpBox"></div>
         <a class="dp-help" id="dpHelp" href="#" target="_blank" rel="noopener">Video not loading? Open in browser</a>
+        <div class="dp-note">Tap the video to show or hide Drive's controls.</div>
     </div>
 
     <!-- movies.js must load BEFORE the script below -->
@@ -1642,7 +1665,7 @@
             }
             dpBox.textContent = '';   // removes the video or the iframe
             if (fsElement()) exitFs();
-            dp.classList.remove('open', 'dp-fs', 'pa-idle');
+            dp.classList.remove('open', 'dp-fs', 'pa-idle', 'dp-b');
             document.documentElement.style.overflow = '';
         }
 
@@ -1656,6 +1679,7 @@
                 s.video = null;
             }
             dp.classList.remove('pa-idle');
+            dp.classList.add('dp-b');   // shows the "Tap the video…" note
             dpBox.textContent = '';
             const frame = el('div', 'frame');
             const f = document.createElement('iframe');
@@ -1687,7 +1711,9 @@
                 '<div class="pa-row">' +
                 '<span class="pa-time"><span class="pa-cur">0:00</span> / <span class="pa-dur">0:00</span></span>' +
                 '<span class="pa-gap"></span>' +
-                '<button type="button" class="pa-speed" aria-label="Playback speed">1x</button>' +
+                '<select class="pa-speed" aria-label="Playback speed">' +
+                '<option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option>' +
+                '<option value="1.5">1.5x</option><option value="2">2x</option></select>' +
                 '<button type="button" class="pa-mute" aria-label="Mute">🔊</button>' +
                 '<input type="range" class="pa-vol" min="0" max="1" step="0.05" value="1" aria-label="Volume">' +
                 '<button type="button" class="pa-drive" title="Use Google Drive\'s player">Drive</button>' +
@@ -1698,9 +1724,9 @@
             const wrap = q('.pa'), v = q('video'), seek = q('.pa-seek'), vol = q('.pa-vol');
             const playBtn = q('.pa-play'), speedBtn = q('.pa-speed'), muteBtn = q('.pa-mute');
             const live = function () { return dpNow === s && s.video === v; };
-            const speeds = [1, 1.25, 1.5, 2, 0.5, 0.75];
             let dragging = false, hideT = 0, tapT = 0, lastTap = 0, flashT = 0;
             s.video = v;
+            dp.classList.remove('dp-b');
 
             // video events are ignored once this video has been closed or replaced
             function on(e, fn) { v.addEventListener(e, function () { if (live()) fn(); }); }
@@ -1719,10 +1745,10 @@
             function skip(d) {
                 const max = isFinite(v.duration) ? v.duration : Infinity;
                 v.currentTime = Math.max(0, Math.min(max, v.currentTime + d));
-                const f = q(d < 0 ? '.pa-flash.l' : '.pa-flash.r');
-                f.classList.add('on');
+                q('.pa-flash.l').classList.toggle('on', d < 0);
+                q('.pa-flash.r').classList.toggle('on', d > 0);
                 clearTimeout(flashT);
-                flashT = later(function () { if (live()) { q('.pa-flash.l').classList.remove('on'); q('.pa-flash.r').classList.remove('on'); } }, 500);
+                flashT = later(function () { if (live()) { q('.pa-flash.l').classList.remove('on'); q('.pa-flash.r').classList.remove('on'); } }, 2500);
                 showUi();
             }
             function paint() {
@@ -1753,6 +1779,7 @@
             ['playing', 'canplay', 'seeked'].forEach(function (e) {
                 on(e, function () { loading(false); });
             });
+            on('playing', showUi);   // the 3 second auto-hide counts from when the picture really starts
             on('timeupdate', paint);
             on('durationchange', paint);
             on('volumechange', paintVol);
@@ -1760,14 +1787,19 @@
             on('pause', function () { playBtn.textContent = '▶'; showUi(); });
             on('ended', function () { playBtn.textContent = '▶'; showUi(); });
 
-            // tap = show/hide controls, double-tap left/right = skip 10s
+            // One tap on the picture only shows or hides the controls; it never plays or pauses.
+            // It runs 300 ms later, and only if no second tap came.
+            // Double tap: left 40% = back 10s, right 40% = forward 10s, centre = play/pause.
             q('.pa-tap').addEventListener('click', function (e) {
                 const now = Date.now();
                 if (now - lastTap < 300) {
                     clearTimeout(tapT);
                     lastTap = 0;
                     const r = this.getBoundingClientRect();
-                    skip(e.clientX - r.left < r.width / 2 ? -10 : 10);
+                    const x = (e.clientX - r.left) / r.width;
+                    if (x < 0.4) skip(-10);
+                    else if (x > 0.6) skip(10);
+                    else toggle();
                 } else {
                     lastTap = now;
                     tapT = later(toggleUi, 300);
@@ -1779,11 +1811,7 @@
             playBtn.addEventListener('click', toggle);
             q('.pa-back').addEventListener('click', function () { skip(-10); });
             q('.pa-fwd').addEventListener('click', function () { skip(10); });
-            speedBtn.addEventListener('click', function () {
-                const r = speeds[(speeds.indexOf(v.playbackRate) + 1) % speeds.length];
-                v.playbackRate = r;
-                speedBtn.textContent = r + 'x';
-            });
+            speedBtn.addEventListener('change', function () { v.playbackRate = Number(speedBtn.value); showUi(); });
             muteBtn.addEventListener('click', mute);
             vol.addEventListener('input', function () { v.volume = Number(vol.value); v.muted = v.volume === 0; });
             q('.pa-drive').addEventListener('click', function () { playerB(s); });
